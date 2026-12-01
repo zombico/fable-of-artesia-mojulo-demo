@@ -134,6 +134,20 @@
         {
           "id": "gate-n",
           "to": "ceres-l1-level-lagoona-4"
+        },
+        {
+          "id": "on",
+          "to": "ceres-l1-level-lagoona-6"
+        }
+      ]
+    },
+    {
+      "title": "The Storm Drake's lair",
+      "ref": "ceres-l1-level-lagoona-6",
+      "exits": [
+        {
+          "id": "back",
+          "to": "ceres-l1-level-lagoona-5"
         }
       ]
     }
@@ -162,8 +176,11 @@
   "shell": "play",
   "ui": {
     "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
       "tokens": {
         "ink": "#122229",
         "panel": "#fff9f3",
@@ -274,7 +291,7 @@
             "say": "The false prince cast her out of the kingdom."
           },
           {
-            "say": "Now she rides home: to free the dragons one by one, gather their shards, and reform the Amber."
+            "say": "Now she comes home alone, in an exile's cloak, with only her sword: to free the dragons one by one, gather their shards, and reform the Amber."
           }
         ],
         "next": [

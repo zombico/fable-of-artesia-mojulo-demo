@@ -187,7 +187,8 @@
             "say": "Foes hold the shore road",
             "foes": {
               "grunt": 2,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-spear": 2
             },
             "pace": "peak"
           },
@@ -213,7 +214,8 @@
             "kind": "fight",
             "say": "The first zone's captain holds the drowned ruins",
             "foes": {
-              "elite": 1
+              "elite": 1,
+              "skeleton": 2
             },
             "pace": "peak",
             "opens": true
@@ -252,7 +254,8 @@
             "say": "A band camps beside the road across the dune plains",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-brawler": 2
             },
             "pace": "tension"
           },
@@ -293,7 +296,8 @@
             "say": "A band camps beside the road across the reed flats",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "centaur": 1
             },
             "pace": "tension"
           },
@@ -319,7 +323,8 @@
             "say": "Foes hold the lagoon town",
             "foes": {
               "grunt": 2,
-              "elite": 1
+              "elite": 1,
+              "goblin-shield": 2
             },
             "pace": "peak",
             "opens": true
@@ -344,9 +349,6 @@
             ],
             "kind": "climax",
             "say": "What holds the storm reef waits before its keep",
-            "foes": {
-              "dragon-storm": 1
-            },
             "pace": "peak"
           }
         ]
@@ -1237,7 +1239,7 @@
         ]
       },
       {
-        "on": "arrive:ceres-l1-level-athlan-0",
+        "on": "arrive:ceres-l1-level-lagoona-6",
         "do": "move",
         "target": "hero",
         "to": [
@@ -1253,6 +1255,7 @@
     "lights": [
       {
         "who": "ramba",
+        "joins": "reached-harbour",
         "leaves": "ramba-falls"
       },
       {
@@ -1355,19 +1358,97 @@
           "strike": "blade-hit"
         },
         "on": {
-          "door": "latch"
+          "door": "latch",
+          "alarm": "roar-lion"
         },
         "steps": {
           "gain": 0.15
         },
         "mix": {
           "space": "open"
+        },
+        "foes": {
+          "grunt": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "harrier": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "elite": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "boss": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-spear": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "skeleton": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-brawler": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "centaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-shield": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "minotaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-skulker": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "manticore": {
+            "attack": "roar-lion",
+            "hurt": "roar-lion-short"
+          },
+          "goblin-slinger": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-stomper": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
         }
       }
     },
     "soundtrack": {
       "score": {
         "mood": "plains",
+        "game": 1351865672
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
         "game": 1351865672
       }
     }
@@ -1409,21 +1490,6 @@
         "radius": 2.5
       },
       {
-        "kind": "collect",
-        "into": "bag",
-        "pickups": [
-          {
-            "item": "storm-shard",
-            "at": [
-              60,
-              -276,
-              15.366
-            ],
-            "radius": 1.6
-          }
-        ]
-      },
-      {
         "kind": "pins",
         "slice": "pins"
       }
@@ -1433,7 +1499,7 @@
     },
     "arrive": [
       "ceres-l1-level-lagoona-4",
-      "ceres-l1-level-athlan-0"
+      "ceres-l1-level-lagoona-6"
     ],
     "title": "Fable of Artesia",
     "name": "Lagoona"
@@ -1441,8 +1507,11 @@
   "manaHud": {
     "rows": "events",
     "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
       "tokens": {
         "ink": "#122229",
         "panel": "#fff9f3",
@@ -1454,8 +1523,11 @@
   },
   "mapUi": {
     "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
       "tokens": {
         "ink": "#122229",
         "panel": "#fff9f3",

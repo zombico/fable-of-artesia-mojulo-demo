@@ -187,7 +187,8 @@
             "say": "Foes hold the shore road",
             "foes": {
               "grunt": 2,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-spear": 2
             },
             "pace": "peak"
           },
@@ -213,7 +214,8 @@
             "kind": "fight",
             "say": "The first zone's captain holds the drowned ruins",
             "foes": {
-              "elite": 1
+              "elite": 1,
+              "skeleton": 2
             },
             "pace": "peak",
             "opens": true
@@ -252,7 +254,8 @@
             "say": "A band camps beside the road across the dune plains",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-brawler": 2
             },
             "pace": "tension"
           },
@@ -293,7 +296,8 @@
             "say": "A band camps beside the road across the reed flats",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "centaur": 1
             },
             "pace": "tension"
           },
@@ -319,7 +323,8 @@
             "say": "Foes hold the lagoon town",
             "foes": {
               "grunt": 2,
-              "elite": 1
+              "elite": 1,
+              "goblin-shield": 2
             },
             "pace": "peak",
             "opens": true
@@ -344,9 +349,6 @@
             ],
             "kind": "climax",
             "say": "What holds the storm reef waits before its keep",
-            "foes": {
-              "dragon-storm": 1
-            },
             "pace": "peak"
           }
         ]
@@ -582,6 +584,31 @@
         "stagger": "stagger",
         "topple": "knockedOutDown",
         "getup": "knockedOutUp"
+      }
+    },
+    "foe-grunt": {
+      "heroRef": "ceres-l1-foes-grunt",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
       }
     },
     "rhayu": {
@@ -887,6 +914,12 @@
           "stride": 1.6,
           "drawn": "hero",
           "sheathed": "hero-sheathed"
+        },
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
         }
       },
       "body": {
@@ -1221,6 +1254,13 @@
               "deg": -28
             }
           ]
+        },
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
         }
       },
       "transform": {
@@ -1401,6 +1441,214 @@
       }
     },
     {
+      "id": "foe-grunt-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          108,
+          -60,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "foe-grunt-2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          105.5,
+          -60,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
       "id": "rhayu",
       "rule": {
         "type": "static",
@@ -1530,7 +1778,85 @@
           1.1
         ]
       }
-    ]
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "once": true,
+        "emit": {
+          "type": "bag"
+        }
+      },
+      {
+        "on": "key",
+        "key": "x",
+        "once": true,
+        "emit": {
+          "type": "quick-item"
+        }
+      }
+    ],
+    "grammar": {
+      "hearts": {
+        "var": "hp",
+        "per": 4,
+        "max": 5
+      },
+      "slots": [
+        {
+          "id": "item",
+          "name": "Healing draught",
+          "keys": "X",
+          "var": "held:bag:healing-draught",
+          "icon": "potion"
+        },
+        {
+          "id": "sprint",
+          "name": "Sprint",
+          "icon": "dash",
+          "keys": "F",
+          "pad": "LT"
+        },
+        {
+          "id": "lock",
+          "name": "Lock on",
+          "icon": "target",
+          "keys": "C",
+          "pad": "R3"
+        }
+      ],
+      "theme": {
+        "from": {
+          "name": "Fable of Artesia's look",
+          "from": "storybook"
+        },
+        "overlay": "none",
+        "tokens": {
+          "ink": "#122229",
+          "panel": "#fff9f3",
+          "line": "#a8c2d0",
+          "accent": "#c83a38",
+          "accent2": "#786000"
+        }
+      },
+      "places": [
+        {
+          "name": "The harbour village",
+          "box": [
+            0,
+            -120,
+            120,
+            0
+          ]
+        }
+      ],
+      "goal": [
+        118.5,
+        -60
+      ],
+      "objective": "Defeat the foes that hold the way"
+    }
   },
   "lock": true,
   "play": {
@@ -1585,6 +1911,11 @@
         "lines": [
           "Oil for the beacon? Take this cask, and mind the reef road."
         ]
+      },
+      {
+        "id": "bag",
+        "kind": "inventory",
+        "title": "Bag"
       }
     ],
     "cues": [
@@ -2346,6 +2677,24 @@
         "then": {
           "emit": "folk-say:folk-adeeba67"
         }
+      },
+      {
+        "id": "open-bag",
+        "when": {
+          "on": "bag"
+        },
+        "then": {
+          "open": "bag"
+        }
+      },
+      {
+        "id": "quick-item",
+        "when": {
+          "on": "quick-item"
+        },
+        "then": {
+          "use": "healing draught"
+        }
       }
     ],
     "scenes": [
@@ -2675,6 +3024,7 @@
     "lights": [
       {
         "who": "ramba",
+        "joins": "reached-harbour",
         "leaves": "ramba-falls"
       },
       {
@@ -2691,11 +3041,11 @@
       "campaign": "campaign",
       "levels": {
         "coast-road": "ceres-l1-level-coast-road-0",
-        "lagoona": "ceres-l1-level-lagoona-5",
-        "athlan": "ceres-l1-level-athlan-5",
-        "letzo": "ceres-l1-level-letzo-5",
-        "khabar": "ceres-l1-level-khabar-5",
-        "imperial-city": "ceres-l1-level-imperial-city-5"
+        "lagoona": "ceres-l1-level-lagoona-6",
+        "athlan": "ceres-l1-level-athlan-6",
+        "letzo": "ceres-l1-level-letzo-6",
+        "khabar": "ceres-l1-level-khabar-6",
+        "imperial-city": "ceres-l1-level-imperial-city-6"
       }
     },
     "ui": {
@@ -2764,6 +3114,25 @@
         "layout": "proposed",
         "wireframes": "proposed"
       }
+    },
+    "items": {
+      "healing draught": {
+        "name": "Healing draught",
+        "icon": "potion",
+        "about": "Restores two hearts",
+        "kind": "consumable",
+        "use": [
+          {
+            "add": "hp",
+            "by": 8,
+            "max": 20
+          },
+          {
+            "say": "Healing draught: 2 hearts restored",
+            "as": "toast"
+          }
+        ]
+      }
     }
   },
   "audio": {
@@ -2779,19 +3148,97 @@
           "strike": "blade-hit"
         },
         "on": {
-          "door": "latch"
+          "door": "latch",
+          "alarm": "roar-lion"
         },
         "steps": {
           "gain": 0.15
         },
         "mix": {
           "space": "open"
+        },
+        "foes": {
+          "grunt": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "harrier": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "elite": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "boss": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-spear": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "skeleton": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-brawler": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "centaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-shield": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "minotaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-skulker": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "manticore": {
+            "attack": "roar-lion",
+            "hurt": "roar-lion-short"
+          },
+          "goblin-slinger": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-stomper": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
         }
       }
     },
     "soundtrack": {
       "score": {
         "mood": "plains",
+        "game": 1351865672
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
         "game": 1351865672
       }
     }
@@ -2813,6 +3260,12 @@
     "levelRef": "ceres-l1-level-lagoona-0",
     "mechanics": [
       {
+        "kind": "fail-on-death",
+        "startHp": 20,
+        "hits": 2,
+        "bar": true
+      },
+      {
         "kind": "reach-exit",
         "exit": "gate-e",
         "at": [
@@ -2820,7 +3273,11 @@
           -60,
           0.179
         ],
-        "radius": 2.5
+        "radius": 2.5,
+        "holds": {
+          "who": "foe-*",
+          "count": 2
+        }
       },
       {
         "kind": "reach-exit",
@@ -2830,7 +3287,15 @@
           -60,
           0.033
         ],
-        "radius": 1.2
+        "radius": 1.2,
+        "holds": {
+          "who": "foe-*",
+          "count": 2
+        }
+      },
+      {
+        "kind": "bag",
+        "slice": "bag"
       },
       {
         "kind": "pins",
@@ -2846,24 +3311,13 @@
     "title": "Fable of Artesia",
     "name": "Lagoona"
   },
-  "manaHud": {
-    "rows": "events",
-    "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
-      "tokens": {
-        "ink": "#122229",
-        "panel": "#fff9f3",
-        "line": "#a8c2d0",
-        "accent": "#c83a38",
-        "accent2": "#786000"
-      }
-    }
-  },
   "mapUi": {
     "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
       "tokens": {
         "ink": "#122229",
         "panel": "#fff9f3",

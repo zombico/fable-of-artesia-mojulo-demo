@@ -187,7 +187,8 @@
             "say": "Foes hold the shore road",
             "foes": {
               "grunt": 2,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-spear": 2
             },
             "pace": "peak"
           },
@@ -213,7 +214,8 @@
             "kind": "fight",
             "say": "The first zone's captain holds the drowned ruins",
             "foes": {
-              "elite": 1
+              "elite": 1,
+              "skeleton": 2
             },
             "pace": "peak",
             "opens": true
@@ -252,7 +254,8 @@
             "say": "A band camps beside the road across the dune plains",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "goblin-brawler": 2
             },
             "pace": "tension"
           },
@@ -293,7 +296,8 @@
             "say": "A band camps beside the road across the reed flats",
             "foes": {
               "grunt": 3,
-              "harrier": 1
+              "harrier": 1,
+              "centaur": 1
             },
             "pace": "tension"
           },
@@ -319,7 +323,8 @@
             "say": "Foes hold the lagoon town",
             "foes": {
               "grunt": 2,
-              "elite": 1
+              "elite": 1,
+              "goblin-shield": 2
             },
             "pace": "peak",
             "opens": true
@@ -344,9 +349,6 @@
             ],
             "kind": "climax",
             "say": "What holds the storm reef waits before its keep",
-            "foes": {
-              "dragon-storm": 1
-            },
             "pace": "peak"
           }
         ]
@@ -468,6 +470,124 @@
         "squat": "Jump_Start",
         "sprint": "Sprint_Loop",
         "guard": "walk"
+      }
+    },
+    "foe-grunt": {
+      "heroRef": "ceres-l1-foes-grunt",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
+      }
+    },
+    "foe-elite": {
+      "heroRef": "ceres-l1-foes-elite",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
+      }
+    },
+    "foe-harrier": {
+      "heroRef": "ceres-l1-foes-harrier",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "jotaroPoint",
+        "swing_forward": "jotaroPoint",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk",
+        "throw": "throwOverhand"
+      }
+    },
+    "foe-centaur": {
+      "heroRef": "ceres-l1-foes-centaur",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
+      },
+      "taur": {
+        "heroRef": "ceres-l1-foes-centaur-taur",
+        "walker": true,
+        "clips": {
+          "forward": "trot",
+          "walk": "walk",
+          "turn": "walk",
+          "strafe": "trot",
+          "idle": "relax",
+          "stun": "flinch"
+        },
+        "moves": {
+          "stagger": "flinch",
+          "topple": "fall",
+          "getup": "rise"
+        }
       }
     },
     "hero~parade": {
@@ -758,6 +878,12 @@
           "stride": 1.6,
           "drawn": "hero",
           "sheathed": "hero-sheathed"
+        },
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
         }
       },
       "body": {
@@ -1092,6 +1218,13 @@
               "deg": -28
             }
           ]
+        },
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
         }
       },
       "transform": {
@@ -1127,6 +1260,1214 @@
           "hero": "hero~exile",
           "hero-sheathed": "hero-sheathed~exile"
         }
+      }
+    },
+    {
+      "id": "foe-grunt-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180,
+          -132,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-grunt-2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180.773,
+          -129.622,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-grunt-3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          177.977,
+          -130.531,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-grunt-4",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          177.977,
+          -133.469,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-grunt-5",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180.773,
+          -134.378,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-elite-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "guard",
+          "aggressiveness": "relentless",
+          "rank": "elite",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 2.8,
+        "sightRange": 14,
+        "sightCone": 0.6,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.6,
+            "strikeDamage": 10,
+            "strikeDur": 1.233,
+            "strikeContact": [
+              0.5405,
+              0.6216
+            ],
+            "swing": "cleave",
+            "art": "wild",
+            "figure": "foe-elite",
+            "zone": {
+              "id": "body",
+              "band": [
+                0.595,
+                1.445
+              ]
+            },
+            "strikeLunge": 1.2,
+            "strikeLungeStop": 0.75
+          }
+        ],
+        "foe": {
+          "move": "patrol",
+          "stretch": 10,
+          "drop": 1,
+          "patrol": {
+            "calm": 4
+          },
+          "stomp": "blow"
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.84,
+        "collideRadius": 0.345,
+        "collideHeight": 1.894,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-elite",
+        "hittable": true,
+        "hp": 180,
+        "poise": 2,
+        "radius": 0.345,
+        "egg": {
+          "a": 0.402,
+          "c": 0.947,
+          "cz": 0.947
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "scale": 1.15,
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180,
+          -132,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-elite-2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "guard",
+          "aggressiveness": "relentless",
+          "rank": "elite",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 2.8,
+        "sightRange": 14,
+        "sightCone": 0.6,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.6,
+            "strikeDamage": 10,
+            "strikeDur": 1.233,
+            "strikeContact": [
+              0.5405,
+              0.6216
+            ],
+            "swing": "cleave",
+            "art": "wild",
+            "figure": "foe-elite",
+            "zone": {
+              "id": "body",
+              "band": [
+                0.595,
+                1.445
+              ]
+            },
+            "strikeLunge": 1.2,
+            "strikeLungeStop": 0.75
+          }
+        ],
+        "foe": {
+          "move": "patrol",
+          "stretch": 10,
+          "drop": 1,
+          "patrol": {
+            "calm": 4
+          },
+          "stomp": "blow"
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.84,
+        "collideRadius": 0.345,
+        "collideHeight": 1.894,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-elite",
+        "hittable": true,
+        "hp": 180,
+        "poise": 2,
+        "radius": 0.345,
+        "egg": {
+          "a": 0.402,
+          "c": 0.947,
+          "cz": 0.947
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "scale": 1.15,
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          177.5,
+          -132,
+          4.376
+        ],
+        "heading": -0.727
+      }
+    },
+    {
+      "id": "foe-grunt-6",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180,
+          -204,
+          9.573
+        ],
+        "heading": 0.418
+      }
+    },
+    {
+      "id": "foe-grunt-7",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          178.75,
+          -201.835,
+          9.573
+        ],
+        "heading": 0.418
+      }
+    },
+    {
+      "id": "foe-grunt-8",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          178.75,
+          -206.165,
+          9.573
+        ],
+        "heading": 0.418
+      }
+    },
+    {
+      "id": "foe-harrier-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "sentry",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran"
+        },
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.095,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "weapon": {
+        "fireClass": "lob",
+        "damage": 10,
+        "throw": {
+          "dur": 1.167,
+          "release": 0.6,
+          "clip": true,
+          "ai": true
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-harrier",
+        "hittable": true,
+        "hp": 30,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.547,
+          "cz": 0.547
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180,
+          -204,
+          9.573
+        ],
+        "heading": 0.418
+      }
+    },
+    {
+      "id": "foe-centaur-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": false,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-centaur",
+            "zone": {
+              "id": "high",
+              "band": [
+                0.935,
+                1.785
+              ]
+            },
+            "words": {
+              "neutral": "chop",
+              "left": "chop",
+              "right": "chop",
+              "forward": "chop",
+              "back": "cleave"
+            },
+            "aim": {
+              "pitch": 75.8,
+              "height": 1.36,
+              "sink": 0.06,
+              "bend": 8
+            },
+            "strikeLunge": 0.8,
+            "strikeLungeStop": 0.75
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 2.322,
+        "gaitFit": true,
+        "clash": false,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-centaur",
+        "hittable": true,
+        "hp": 60,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 1.161,
+          "cz": 1.161
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          180,
+          -204,
+          9.573
+        ],
+        "heading": 0.418
       }
     },
     {
@@ -1256,13 +2597,92 @@
           4.606
         ]
       }
-    ]
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "once": true,
+        "emit": {
+          "type": "bag"
+        }
+      },
+      {
+        "on": "key",
+        "key": "x",
+        "once": true,
+        "emit": {
+          "type": "quick-item"
+        }
+      }
+    ],
+    "grammar": {
+      "hearts": {
+        "var": "hp",
+        "per": 4,
+        "max": 5
+      },
+      "slots": [
+        {
+          "id": "item",
+          "name": "Healing draught",
+          "keys": "X",
+          "var": "held:bag:healing-draught",
+          "icon": "potion"
+        },
+        {
+          "id": "sprint",
+          "name": "Sprint",
+          "icon": "dash",
+          "keys": "F",
+          "pad": "LT"
+        },
+        {
+          "id": "lock",
+          "name": "Lock on",
+          "icon": "target",
+          "keys": "C",
+          "pad": "R3"
+        }
+      ],
+      "theme": {
+        "from": {
+          "name": "Fable of Artesia's look",
+          "from": "storybook"
+        },
+        "overlay": "none",
+        "tokens": {
+          "ink": "#122229",
+          "panel": "#fff9f3",
+          "line": "#a8c2d0",
+          "accent": "#c83a38",
+          "accent2": "#786000"
+        }
+      },
+      "places": [
+        {
+          "name": "The reed flats",
+          "box": [
+            120,
+            -240,
+            240,
+            -120
+          ]
+        }
+      ],
+      "goal": [
+        121.5,
+        -180
+      ],
+      "objective": "Follow the way on"
+    }
   },
   "lock": true,
   "play": {
     "lights": [
       {
         "who": "ramba",
+        "joins": "reached-harbour",
         "leaves": "ramba-falls"
       },
       {
@@ -1350,7 +2770,53 @@
         "layout": "proposed",
         "wireframes": "proposed"
       }
-    }
+    },
+    "items": {
+      "healing draught": {
+        "name": "Healing draught",
+        "icon": "potion",
+        "about": "Restores two hearts",
+        "kind": "consumable",
+        "use": [
+          {
+            "add": "hp",
+            "by": 8,
+            "max": 20
+          },
+          {
+            "say": "Healing draught: 2 hearts restored",
+            "as": "toast"
+          }
+        ]
+      }
+    },
+    "menus": [
+      {
+        "id": "bag",
+        "kind": "inventory",
+        "title": "Bag"
+      }
+    ],
+    "cues": [
+      {
+        "id": "open-bag",
+        "when": {
+          "on": "bag"
+        },
+        "then": {
+          "open": "bag"
+        }
+      },
+      {
+        "id": "quick-item",
+        "when": {
+          "on": "quick-item"
+        },
+        "then": {
+          "use": "healing draught"
+        }
+      }
+    ]
   },
   "audio": {
     "sfx": {
@@ -1365,19 +2831,97 @@
           "strike": "blade-hit"
         },
         "on": {
-          "door": "latch"
+          "door": "latch",
+          "alarm": "roar-lion"
         },
         "steps": {
           "gain": 0.15
         },
         "mix": {
           "space": "open"
+        },
+        "foes": {
+          "grunt": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "harrier": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "elite": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "boss": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-spear": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "skeleton": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-brawler": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "centaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-shield": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "minotaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-skulker": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "manticore": {
+            "attack": "roar-lion",
+            "hurt": "roar-lion-short"
+          },
+          "goblin-slinger": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-stomper": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
         }
       }
     },
     "soundtrack": {
       "score": {
         "mood": "plains",
+        "game": 1351865672
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
         "game": 1351865672
       }
     }
@@ -1406,6 +2950,12 @@
   "game": {
     "levelRef": "ceres-l1-level-lagoona-3",
     "mechanics": [
+      {
+        "kind": "fail-on-death",
+        "startHp": 20,
+        "hits": 2,
+        "bar": true
+      },
       {
         "kind": "reach-exit",
         "exit": "gate-w",
@@ -1437,6 +2987,10 @@
         "radius": 2.5
       },
       {
+        "kind": "bag",
+        "slice": "bag"
+      },
+      {
         "kind": "pins",
         "slice": "pins"
       }
@@ -1452,24 +3006,13 @@
     "title": "Fable of Artesia",
     "name": "Lagoona"
   },
-  "manaHud": {
-    "rows": "events",
-    "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
-      "tokens": {
-        "ink": "#122229",
-        "panel": "#fff9f3",
-        "line": "#a8c2d0",
-        "accent": "#c83a38",
-        "accent2": "#786000"
-      }
-    }
-  },
   "mapUi": {
     "theme": {
-      "name": "Fable of Artesia's look",
-      "from": "storybook",
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
       "tokens": {
         "ink": "#122229",
         "panel": "#fff9f3",
