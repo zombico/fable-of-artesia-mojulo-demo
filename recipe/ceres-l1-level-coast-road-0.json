@@ -1505,11 +1505,6 @@
           },
           {
             "spawn": "foe-grunt-3"
-          },
-          {
-            "say": "2 more are coming",
-            "as": "banner",
-            "ttl": 3
           }
         ]
       },
