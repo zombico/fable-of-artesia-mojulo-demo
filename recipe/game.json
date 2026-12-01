@@ -1,0 +1,293 @@
+{
+  "kind": "game",
+  "title": "Fable of Artesia · Level 1: Lagoona",
+  "store": {
+    "slices": [
+      {
+        "name": "hero",
+        "kind": "character"
+      },
+      {
+        "name": "gear",
+        "kind": "inventory"
+      },
+      {
+        "name": "campaign",
+        "kind": "progression"
+      },
+      {
+        "name": "bag",
+        "kind": "inventory",
+        "init": {
+          "items": {
+            "healing draught": 1
+          }
+        }
+      },
+      {
+        "name": "story",
+        "kind": "flags"
+      },
+      {
+        "name": "atlas",
+        "kind": "flags"
+      },
+      {
+        "name": "pins",
+        "kind": "flags"
+      }
+    ]
+  },
+  "levels": [
+    {
+      "title": "The coast road",
+      "ref": "ceres-l1-level-coast-road-0",
+      "exits": [
+        {
+          "id": "on",
+          "to": "ceres-l1-level-lagoona-0"
+        }
+      ]
+    },
+    {
+      "title": "The harbour village",
+      "ref": "ceres-l1-level-lagoona-0",
+      "exits": [
+        {
+          "id": "gate-e",
+          "to": "ceres-l1-level-lagoona-1"
+        },
+        {
+          "id": "back",
+          "to": "ceres-l1-level-coast-road-0"
+        }
+      ]
+    },
+    {
+      "title": "The shore road and the drowned ruins",
+      "ref": "ceres-l1-level-lagoona-1",
+      "exits": [
+        {
+          "id": "gate-b-w",
+          "to": "ceres-l1-level-lagoona-0"
+        },
+        {
+          "id": "gate-c-s",
+          "to": "ceres-l1-level-lagoona-2"
+        },
+        {
+          "id": "gate-b-s",
+          "to": "ceres-l1-level-lagoona-3"
+        }
+      ]
+    },
+    {
+      "title": "The dune plains",
+      "ref": "ceres-l1-level-lagoona-2",
+      "exits": [
+        {
+          "id": "gate-n",
+          "to": "ceres-l1-level-lagoona-1"
+        },
+        {
+          "id": "gate-w",
+          "to": "ceres-l1-level-lagoona-3"
+        }
+      ]
+    },
+    {
+      "title": "The reed flats",
+      "ref": "ceres-l1-level-lagoona-3",
+      "exits": [
+        {
+          "id": "gate-e",
+          "to": "ceres-l1-level-lagoona-2"
+        },
+        {
+          "id": "gate-w",
+          "to": "ceres-l1-level-lagoona-4"
+        },
+        {
+          "id": "gate-n",
+          "to": "ceres-l1-level-lagoona-1"
+        }
+      ]
+    },
+    {
+      "title": "The lagoon town",
+      "ref": "ceres-l1-level-lagoona-4",
+      "exits": [
+        {
+          "id": "gate-e",
+          "to": "ceres-l1-level-lagoona-3"
+        },
+        {
+          "id": "gate-s",
+          "to": "ceres-l1-level-lagoona-5"
+        }
+      ]
+    },
+    {
+      "title": "The storm reef",
+      "ref": "ceres-l1-level-lagoona-5",
+      "exits": [
+        {
+          "id": "gate-n",
+          "to": "ceres-l1-level-lagoona-4"
+        }
+      ]
+    }
+  ],
+  "atlas": {
+    "slice": "atlas",
+    "shape": "chain",
+    "rings": [
+      [
+        "ceres-l1-level-coast-road-0"
+      ],
+      [
+        "ceres-l1-level-lagoona-0"
+      ]
+    ]
+  },
+  "allow_unaudited": true,
+  "theme": {
+    "bg": "#f8ece1",
+    "panel": "#fff9f3",
+    "line": "#a8c2d0",
+    "ink": "#122229",
+    "accent": "#c83a38",
+    "accent2": "#786000"
+  },
+  "shell": "play",
+  "ui": {
+    "theme": {
+      "name": "Fable of Artesia's look",
+      "from": "storybook",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    }
+  },
+  "wardrobe": [
+    {
+      "id": "parade",
+      "name": "Parade Dress"
+    },
+    {
+      "id": "tidewalker",
+      "name": "Tidewalker",
+      "unlock": {
+        "has": "storm-shard",
+        "slice": "bag"
+      }
+    },
+    {
+      "id": "pilgrim",
+      "name": "Pilgrim",
+      "unlock": {
+        "has": "venom-shard",
+        "slice": "bag"
+      }
+    },
+    {
+      "id": "frostguard",
+      "name": "Frostguard",
+      "unlock": {
+        "has": "rime-shard",
+        "slice": "bag"
+      }
+    },
+    {
+      "id": "sandrunner",
+      "name": "Sandrunner",
+      "unlock": {
+        "has": "ember-shard",
+        "slice": "bag"
+      }
+    },
+    {
+      "id": "exile",
+      "name": "Exile",
+      "unlock": {
+        "flag": "ramba-falls",
+        "slice": "story"
+      }
+    }
+  ],
+  "flow": {
+    "start": "opening",
+    "home": "levels",
+    "steps": {
+      "levels": {
+        "kind": "screen",
+        "screen": "levels",
+        "on": {
+          "pick": "$picked"
+        }
+      },
+      "play": {
+        "kind": "level",
+        "level": "$any",
+        "on": {
+          "won": [
+            {
+              "when": "complete",
+              "go": "result"
+            },
+            "$travel",
+            "result"
+          ],
+          "lost": "result",
+          "left": "result"
+        }
+      },
+      "result": {
+        "kind": "screen",
+        "screen": "result",
+        "on": {
+          "next": "$next",
+          "again": "$again",
+          "home": "levels"
+        }
+      },
+      "opening": {
+        "kind": "cutscene",
+        "slides": [
+          {
+            "say": "Ceres. A kingdom kept by its dragons, and its dragons kept by the Royal Amber."
+          },
+          {
+            "say": "Artesia, chief of the royal guard and second in line to the throne, kept its peace."
+          },
+          {
+            "say": "Then the wizard Olric took the Amber, and with it the dragons."
+          },
+          {
+            "say": "He shut the prince, her brother, in a prison of crystal, and set a facsimile of him on the throne."
+          },
+          {
+            "say": "The false prince cast her out of the kingdom."
+          },
+          {
+            "say": "Now she rides home: to free the dragons one by one, gather their shards, and reform the Amber."
+          }
+        ],
+        "next": [
+          "$continue",
+          "$first"
+        ]
+      }
+    }
+  },
+  "music": {
+    "victory": "ceres-l1-cue-victory",
+    "defeat": "ceres-l1-cue-defeat",
+    "menu": "ceres-l1-cue-menu"
+  },
+  "contractVersion": 1
+}

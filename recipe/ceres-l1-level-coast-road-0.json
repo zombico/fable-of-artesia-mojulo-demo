@@ -1,0 +1,1304 @@
+{
+  "kind": "map",
+  "level": {
+    "seed": 5671,
+    "grid": {
+      "tile": 24,
+      "plan": {
+        "size": 5,
+        "rows": [
+          "A"
+        ],
+        "route": [
+          "A"
+        ],
+        "key": {
+          "A": {
+            "name": "the coast road",
+            "fill": "through",
+            "ride": "up"
+          }
+        }
+      }
+    },
+    "geocube": {
+      "from": "island-noon",
+      "palette": {
+        "intent": "the meadow card's own: lime grass under a clear blue sky, violet in the shade, a red and a gold for what matters",
+        "heat": 0.1,
+        "weight": -0.4,
+        "activity": 0.6,
+        "lock": {
+          "ground": "#70b038",
+          "foliage": "#60a43a",
+          "sky": "#78b0ec",
+          "rock": "#b4b2b0",
+          "soil": "#ceac78",
+          "bark": "#705a52",
+          "accent": "#c83a38",
+          "accent2": "#e2ba2c"
+        },
+        "hues": {},
+        "seed": 3451848
+      },
+      "biocube": "coast",
+      "light": {
+        "outsideFog": 0.375,
+        "sky": {
+          "zenith": "#286cdc",
+          "horizon": "#badef4",
+          "fog": "#b4d8f0"
+        }
+      }
+    },
+    "hour": "noon",
+    "sketch": {
+      "scenario": {
+        "beats": [
+          {
+            "id": "controls",
+            "at": "A",
+            "kind": "arrival",
+            "say": "The coast road",
+            "teach": [
+              "dismount",
+              "move",
+              "look",
+              "jump",
+              "sprint"
+            ],
+            "pace": "calm"
+          },
+          {
+            "id": "ambush",
+            "at": "A",
+            "tile": [
+              2,
+              3
+            ],
+            "kind": "fight",
+            "say": "An ambush on the coast road",
+            "foes": {
+              "grunt": 1
+            },
+            "teach": "strike",
+            "pace": "tension"
+          },
+          {
+            "id": "ambush-rest",
+            "at": "A",
+            "tile": [
+              2,
+              3
+            ],
+            "kind": "fight",
+            "say": "More come on the coast road",
+            "foes": {
+              "grunt": 2
+            },
+            "teach": [
+              "lock",
+              "dodge"
+            ],
+            "pace": "peak",
+            "opens": true,
+            "after": "ambush"
+          },
+          {
+            "id": "road-on",
+            "at": "A",
+            "tile": [
+              2,
+              4
+            ],
+            "kind": "traverse",
+            "say": "Follow Rhayu to the harbour village",
+            "pace": "calm"
+          }
+        ]
+      },
+      "cliffs": true,
+      "segments": {
+        "A": {
+          "status": "approved",
+          "height": [
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0"
+          ]
+        }
+      }
+    },
+    "far": true,
+    "shrubs": {
+      "count": 5
+    },
+    "zone": "A"
+  },
+  "title": "Fable of Artesia · The coast road",
+  "figures": {
+    "hero": {
+      "heroRef": "ceres-l1-hero-equipped",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed": {
+      "heroRef": "ceres-l1-hero-sheathed",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "rhayu": {
+      "heroRef": "ceres-l1-cast-rhayu",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      }
+    },
+    "hero~parade": {
+      "heroRef": "ceres-l1-hero-equipped-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~tidewalker": {
+      "heroRef": "ceres-l1-hero-equipped-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~pilgrim": {
+      "heroRef": "ceres-l1-hero-equipped-skin-pilgrim",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~frostguard": {
+      "heroRef": "ceres-l1-hero-equipped-skin-frostguard",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~sandrunner": {
+      "heroRef": "ceres-l1-hero-equipped-skin-sandrunner",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~exile": {
+      "heroRef": "ceres-l1-hero-equipped-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed~parade": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~tidewalker": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~pilgrim": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-pilgrim",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~frostguard": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-frostguard",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~sandrunner": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-sandrunner",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~exile": {
+      "heroRef": "ceres-l1-hero-sheathed-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 5.5,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 7.45,
+        "jumpWindup": 0.075,
+        "stride": 3.3,
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3,
+        "accel": 30,
+        "decel": 40,
+        "faceRate": 18.8496,
+        "stamina": true,
+        "boostSpeed": 7.5,
+        "boostMax": 6,
+        "boostRegen": 1.5,
+        "overheatRegen": 1,
+        "boostUnlockFrac": 1,
+        "dodge": true,
+        "dodgeDur": 0.3667,
+        "dodgeSpeed": 6.5,
+        "dodgeBoostCost": 1,
+        "dodgeOverheat": false,
+        "dodgeCooldown": 0.2,
+        "gravity": 22,
+        "fallGravity": 32,
+        "maxFall": 25,
+        "coyote": 0.1,
+        "buffer": 0.1333,
+        "airControl": 0.85,
+        "jumpCut": 4.47,
+        "strikeContact": [
+          0.2963,
+          0.4074
+        ],
+        "combo": 1,
+        "hitstop": {
+          "base": 3,
+          "perMs": 0.5,
+          "max": 10
+        },
+        "guard": {
+          "move": 0.5,
+          "push": 1.5,
+          "stun": 0.2,
+          "parry": 0.1333,
+          "riposte": 0.6667
+        },
+        "move": "camera",
+        "combat": {
+          "near": 10,
+          "far": 15,
+          "linger": 3,
+          "speed": 2.4,
+          "stride": 1.6,
+          "drawn": "hero",
+          "sheathed": "hero-sheathed"
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero-sheathed",
+        "layers": {
+          "combat": [
+            {
+              "pivot": "lumbar",
+              "chain": [
+                "torso",
+                "neck",
+                "head",
+                "jaw",
+                "clavicleR",
+                "upperArmR",
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR",
+                "shoulderFoldR",
+                "clavicleL",
+                "upperArmL",
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL",
+                "shoulderFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -8
+            },
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 40
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 45
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 25
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 30
+            },
+            {
+              "pivot": "thighR",
+              "chain": [
+                "shankR",
+                "kneeFoldR",
+                "footR",
+                "toesR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -9
+            },
+            {
+              "pivot": "thighL",
+              "chain": [
+                "shankL",
+                "kneeFoldL",
+                "footL",
+                "toesL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 9
+            }
+          ],
+          "surrender": [
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -80
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -85
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 80
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 85
+            },
+            {
+              "pivot": "neck",
+              "chain": [
+                "head",
+                "jaw"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -28
+            }
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          12,
+          -60,
+          1.283
+        ],
+        "heading": 0
+      },
+      "skins": {
+        "parade": {
+          "hero": "hero~parade",
+          "hero-sheathed": "hero-sheathed~parade"
+        },
+        "tidewalker": {
+          "hero": "hero~tidewalker",
+          "hero-sheathed": "hero-sheathed~tidewalker"
+        },
+        "pilgrim": {
+          "hero": "hero~pilgrim",
+          "hero-sheathed": "hero-sheathed~pilgrim"
+        },
+        "frostguard": {
+          "hero": "hero~frostguard",
+          "hero-sheathed": "hero-sheathed~frostguard"
+        },
+        "sandrunner": {
+          "hero": "hero~sandrunner",
+          "hero-sheathed": "hero-sheathed~sandrunner"
+        },
+        "exile": {
+          "hero": "hero~exile",
+          "hero-sheathed": "hero-sheathed~exile"
+        }
+      }
+    },
+    {
+      "id": "rhayu",
+      "rule": {
+        "type": "static",
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "rhayu"
+      },
+      "transform": {
+        "pos": [
+          85.6,
+          -60,
+          -0.122
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "ramba",
+      "rule": {
+        "type": "ai",
+        "mind": {
+          "motivation": "escort",
+          "aggressiveness": "passive"
+        },
+        "trail": true,
+        "escort": "hero",
+        "followDist": 0.7,
+        "flank": 0.45,
+        "eye": 1.35,
+        "stride": 1,
+        "collideRadius": 0.02,
+        "collideHeight": 0.02,
+        "step": 0.3,
+        "turn": 6,
+        "speed": 5.5
+      },
+      "team": "party",
+      "dormant": true,
+      "body": {
+        "type": "mesh",
+        "orb": true,
+        "color": "#8cc8ff",
+        "radius": 0.08,
+        "marker": false
+      },
+      "transform": {
+        "pos": [
+          11.3,
+          -59.55,
+          2.633
+        ],
+        "heading": 0
+      }
+    },
+    {
+      "id": "amara",
+      "rule": {
+        "type": "ai",
+        "mind": {
+          "motivation": "escort",
+          "aggressiveness": "passive"
+        },
+        "trail": true,
+        "escort": "hero",
+        "followDist": 0.7,
+        "flank": -0.45,
+        "eye": 1.35,
+        "stride": 1,
+        "collideRadius": 0.02,
+        "collideHeight": 0.02,
+        "step": 0.3,
+        "turn": 6,
+        "speed": 5.5
+      },
+      "team": "party",
+      "dormant": true,
+      "body": {
+        "type": "mesh",
+        "orb": true,
+        "color": "#ffb43c",
+        "radius": 0.08,
+        "marker": false
+      },
+      "transform": {
+        "pos": [
+          11.3,
+          -60.45,
+          2.633
+        ],
+        "heading": 0
+      }
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 8.45,
+    "height": 2.948,
+    "lookH": 1.1,
+    "lead": 1.5,
+    "steer": "orbit",
+    "mouseLook": true,
+    "lockTrack": true
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W A S D  move · mouse  look · Space  jump · click  strike · F  sprint (stamina) · F F  dodge · C  lock on",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ],
+    "reactions": [
+      {
+        "on": "arrive:ceres-l1-level-lagoona-0",
+        "do": "move",
+        "target": "hero",
+        "to": [
+          104,
+          -60,
+          1.246
+        ]
+      }
+    ]
+  },
+  "lock": true,
+  "play": {
+    "lights": [
+      {
+        "who": "ramba",
+        "leaves": "ramba-falls"
+      },
+      {
+        "who": "amara",
+        "joins": "freed-amara"
+      }
+    ],
+    "carry": "story",
+    "quests": [
+      {
+        "id": "the-road-in",
+        "name": "The road in",
+        "starts": "met-rhayu",
+        "steps": [
+          {
+            "log": "Follow Rhayu to the harbour village",
+            "done": "reached-harbour"
+          }
+        ]
+      }
+    ],
+    "spots": [
+      {
+        "id": "start",
+        "at": [
+          12,
+          -60,
+          1.283
+        ]
+      },
+      {
+        "id": "exit",
+        "at": [
+          108,
+          -60,
+          0.201
+        ]
+      },
+      {
+        "id": "ambush",
+        "at": [
+          84,
+          -60,
+          -0.122
+        ]
+      },
+      {
+        "id": "ambush-rest",
+        "at": [
+          84,
+          -60,
+          -0.122
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "rhayu-thanks",
+        "when": {
+          "on": "won:ambush-rest"
+        },
+        "sets": [
+          "met-rhayu"
+        ],
+        "beats": [
+          {
+            "line": {
+              "who": "rhayu",
+              "say": "Gone, all of them. I owe you my life, and my cart."
+            }
+          },
+          {
+            "line": {
+              "who": "rhayu",
+              "say": "I am Rhayu, a merchant of the harbour village. Goblins never came down the coast before the dragons turned."
+            }
+          },
+          {
+            "line": {
+              "who": "rhayu",
+              "say": "The village is just along the road. Come, I will take you there."
+            }
+          },
+          {
+            "do": {
+              "walk": {
+                "who": "rhayu",
+                "to": "exit",
+                "find": true
+              }
+            }
+          }
+        ],
+        "names": {
+          "rhayu": "Rhayu"
+        }
+      }
+    ],
+    "ui": {
+      "ask": {},
+      "seed": 1751951414,
+      "guide": {
+        "register": 0,
+        "stop": "modern",
+        "dials": {
+          "type": "system",
+          "frame": "none",
+          "plate": "clear",
+          "surface": "overlay",
+          "layout": "fluid",
+          "motion": "ease",
+          "sound": "silent",
+          "cursor": "system",
+          "light": "unlit"
+        },
+        "font": "system",
+        "tokens": {
+          "accent": "#5fb0ff",
+          "accent2": "#e8b96a",
+          "ink": "#ffffff",
+          "bg": "#0b1220",
+          "panel": "#0c101a",
+          "line": "#2a3b58"
+        },
+        "border": null,
+        "pixel": 0,
+        "pace": "scan",
+        "sources": {
+          "register": "default",
+          "tokens": "default",
+          "dials": {
+            "type": "register",
+            "frame": "register",
+            "plate": "register",
+            "surface": "register",
+            "layout": "register",
+            "motion": "register",
+            "sound": "register",
+            "cursor": "register",
+            "light": "register"
+          },
+          "font": "register",
+          "border": "default",
+          "pixel": "default",
+          "pace": "default"
+        }
+      },
+      "motion": {
+        "snap": 3,
+        "punch": 10,
+        "roll": 13,
+        "shake": 11,
+        "pulse": 45,
+        "hold-fade": 58,
+        "slide": 9,
+        "sway": 117
+      },
+      "status": {
+        "guide": "proposed",
+        "motion": "proposed",
+        "parts": "proposed",
+        "layout": "proposed",
+        "wireframes": "proposed"
+      }
+    }
+  },
+  "audio": {
+    "sfx": {
+      "sheet": {
+        "style": "mouth",
+        "slots": {
+          "step": "step-grass",
+          "jump": "jump",
+          "land": "land",
+          "dodge": "dodge",
+          "swing": "blade-swing",
+          "strike": "blade-hit"
+        },
+        "on": {
+          "door": "latch"
+        },
+        "steps": {
+          "gain": 0.15
+        },
+        "mix": {
+          "space": "open"
+        }
+      }
+    },
+    "soundtrack": {
+      "score": {
+        "mood": "wayfarer",
+        "game": 1351865672
+      }
+    }
+  },
+  "fxStyle": {
+    "register": "anime",
+    "look": "isekai",
+    "flavor": "action",
+    "fidelity": "era",
+    "trail": 0,
+    "trailColor": [
+      0.784,
+      0.227,
+      0.22
+    ]
+  },
+  "figureGrade": "play",
+  "mounts": [
+    {
+      "beside": 0,
+      "coat": "grey",
+      "name": "Seimos",
+      "call": true,
+      "ridden": true
+    }
+  ],
+  "game": {
+    "levelRef": "ceres-l1-level-coast-road-0",
+    "mechanics": [
+      {
+        "kind": "reach-exit",
+        "exit": "on",
+        "at": [
+          108,
+          -60,
+          0.201
+        ],
+        "radius": 2.5
+      },
+      {
+        "kind": "pins",
+        "slice": "pins"
+      }
+    ],
+    "fall": {
+      "mode": "respawn"
+    },
+    "arrive": [
+      "ceres-l1-level-lagoona-0"
+    ],
+    "title": "Fable of Artesia",
+    "name": "The coast road"
+  },
+  "manaHud": {
+    "rows": "events",
+    "theme": {
+      "name": "Fable of Artesia's look",
+      "from": "storybook",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    }
+  },
+  "mapUi": {
+    "theme": {
+      "name": "Fable of Artesia's look",
+      "from": "storybook",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    },
+    "pins": "coast-road"
+  },
+  "castLight": {
+    "cube": {
+      "from": "island-noon",
+      "palette": {
+        "intent": "the meadow card's own: lime grass under a clear blue sky, violet in the shade, a red and a gold for what matters",
+        "heat": 0.1,
+        "weight": -0.4,
+        "activity": 0.6,
+        "lock": {
+          "ground": "#70b038",
+          "foliage": "#60a43a",
+          "sky": "#78b0ec",
+          "rock": "#b4b2b0",
+          "soil": "#ceac78",
+          "bark": "#705a52",
+          "accent": "#c83a38",
+          "accent2": "#e2ba2c"
+        },
+        "hues": {},
+        "seed": 3451848
+      },
+      "biocube": "coast",
+      "light": {
+        "outsideFog": 0.375,
+        "sky": {
+          "zenith": "#286cdc",
+          "horizon": "#badef4",
+          "fog": "#b4d8f0"
+        }
+      }
+    },
+    "hour": "noon"
+  },
+  "toon": {
+    "ink": {
+      "only": "bodies",
+      "lines": false,
+      "color": "#241a22",
+      "widthAbs": 0.006
+    }
+  }
+}
