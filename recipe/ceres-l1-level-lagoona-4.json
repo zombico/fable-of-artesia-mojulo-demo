@@ -160,7 +160,7 @@
             "kind": "fight",
             "say": "Foes on the way out of the harbour village",
             "foes": {
-              "grunt": 2
+              "grunt": 4
             },
             "pace": "peak",
             "opens": true
@@ -186,7 +186,7 @@
             "kind": "fight",
             "say": "Foes hold the shore road",
             "foes": {
-              "grunt": 2,
+              "grunt": 4,
               "harrier": 1,
               "goblin-spear": 2
             },
@@ -253,7 +253,7 @@
             "kind": "fight",
             "say": "A band camps beside the road across the dune plains",
             "foes": {
-              "grunt": 3,
+              "grunt": 5,
               "harrier": 1,
               "goblin-brawler": 2
             },
@@ -280,7 +280,7 @@
             "kind": "fight",
             "say": "A band holds the short way from the shore road up to the reed flats",
             "foes": {
-              "grunt": 5,
+              "grunt": 7,
               "elite": 2
             },
             "pace": "tension"
@@ -295,7 +295,7 @@
             "kind": "fight",
             "say": "A band camps beside the road across the reed flats",
             "foes": {
-              "grunt": 3,
+              "grunt": 5,
               "harrier": 1,
               "centaur": 1
             },
@@ -322,7 +322,7 @@
             "kind": "fight",
             "say": "Foes hold the lagoon town",
             "foes": {
-              "grunt": 2,
+              "grunt": 4,
               "elite": 1,
               "goblin-shield": 2
             },
@@ -1538,14 +1538,13 @@
         "collideRadius": 0.3,
         "collideHeight": 1.088,
         "gaitFit": true,
-        "clash": false,
         "topple": false
       },
       "body": {
         "type": "figure-rig",
         "figure": "foe-grunt",
         "hittable": true,
-        "hp": 60,
+        "hp": 50,
         "poise": 2,
         "radius": 0.3,
         "egg": {
@@ -1642,14 +1641,116 @@
         "collideRadius": 0.3,
         "collideHeight": 1.088,
         "gaitFit": true,
-        "clash": false,
         "topple": false
       },
       "body": {
         "type": "figure-rig",
         "figure": "foe-grunt",
         "hittable": true,
-        "hp": 60,
+        "hp": 50,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          60,
+          -177.5,
+          11.839
+        ],
+        "heading": 0
+      }
+    },
+    {
+      "id": "foe-grunt-3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 50,
         "poise": 2,
         "radius": 0.3,
         "egg": {
@@ -1679,6 +1780,109 @@
         "pos": [
           57.5,
           -180,
+          11.839
+        ],
+        "heading": 0
+      }
+    },
+    {
+      "id": "foe-grunt-4",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight"
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 50,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          60,
+          -182.5,
           11.839
         ],
         "heading": 0
@@ -1742,7 +1946,6 @@
         "collideRadius": 0.345,
         "collideHeight": 1.894,
         "gaitFit": true,
-        "clash": false,
         "topple": false
       },
       "body": {
@@ -1848,14 +2051,13 @@
         "collideRadius": 0.3,
         "collideHeight": 1.023,
         "gaitFit": true,
-        "clash": false,
         "topple": false
       },
       "body": {
         "type": "figure-rig",
         "figure": "foe-goblin-shield",
         "hittable": true,
-        "hp": 60,
+        "hp": 50,
         "poise": 2,
         "radius": 0.3,
         "egg": {
@@ -1953,14 +2155,13 @@
         "collideRadius": 0.3,
         "collideHeight": 1.023,
         "gaitFit": true,
-        "clash": false,
         "topple": false
       },
       "body": {
         "type": "figure-rig",
         "figure": "foe-goblin-shield",
         "hittable": true,
-        "hp": 60,
+        "hp": 50,
         "poise": 2,
         "radius": 0.3,
         "egg": {
@@ -3282,7 +3483,7 @@
         "radius": 2.5,
         "holds": {
           "who": "foe-*",
-          "count": 5
+          "count": 7
         }
       },
       {
