@@ -4323,7 +4323,7 @@ function buildRulesPlatform(E) {
       }
       e.pounding = !!e.pound;
     }
-    let wmX = 0, wmY = 0, wmMag = 0;
+    let wmX = 0, wmY = 0, wmMag = 0, cutIn = null;
     if (worldMove) {
       const side = clamp(input.strafe + input.turn, -1, 1);
       if (laneMove) {
@@ -4334,6 +4334,10 @@ function buildRulesPlatform(E) {
         wmX = wf[0] * input.forward + wr[0] * side; wmY = wf[1] * input.forward + wr[1] * side;
       }
       wmMag = Math.min(1, Math.hypot(wmX, wmY));
+      // (the stick as the player pressed it, on the screen: which cut a strike takes, combat-melee.js, W a thrust, S the
+      // great cleave, A and D the side cuts. Under world movement the stick is only ever a push forward, so every held
+      // direction was the thrust and no side cut played; read against the facing, the cuts turned with the hero)
+      cutIn = [input.forward, side];
       turnAmt = 0;
       // (a moveset's move, committed, holds the facing it was taken at: the stick turns the body again once it ends)
       // (and in the air after a launch the hero is turned to the foe it threw, combat-melee.js `mvThrown`)
@@ -4582,6 +4586,7 @@ function buildRulesPlatform(E) {
       r, t, space, ascend, descend, eye, speed, boostSpeed, strafe, hasGauge, probe, f, rt, ctl, sideIn, lookMode,
       charging, jumped, dodging: false, tackling: false, kneeling: false, swinging: false, boosting: false,
       activeCfg: null, strideLen: 0, moveH: wmH,   // (the stick's world heading under world or camera movement, else null)
+      cutIn,   // (the stick as pressed, [forward, right], under world or camera movement; else null: the body's own read)
     };
     runPhase('maneuver', e, input, dt, world, ctx);   // dodge + tackle (ms pack)
     const dodging = ctx.dodging, tackling = ctx.tackling;
@@ -8325,9 +8330,12 @@ function buildCombatMelee(E) {
       // boost/dodge direction pick). sideIn > 0 = right; forward > 0 = W (thrust) / < 0 = S
       // (the great cleave → the topple swing). No direction held = the standing overhead cross.
       // Missing clips degrade to swing_neutral in the renderer (__clipLookup).
-      const swingDir = Math.abs(sideIn) > Math.abs(input.forward)
-        ? (sideIn > 0 ? 'right' : 'left')
-        : (input.forward < -1e-3 ? 'back' : input.forward > 1e-3 ? 'forward' : 'neutral');
+      // (under world or camera movement, the stick as pressed, rules-platform.js `cutIn`: every direction its own cut
+      // there too)
+      const cutF = ctx.cutIn ? ctx.cutIn[0] : input.forward, cutS = ctx.cutIn ? ctx.cutIn[1] : sideIn;
+      const swingDir = Math.abs(cutS) > Math.abs(cutF)
+        ? (cutS > 0 ? 'right' : 'left')
+        : (cutF < -1e-3 ? 'back' : cutF > 1e-3 ? 'forward' : 'neutral');
       const comboClick = comboDepth > 0 && (e.comboT || 0) > 0 && swingDir !== e.lastSwingDir;
       if (e.swingT == null && fireEdge && (((e.strikeCdT || 0) > 0 && !comboClick) || (e.readyT || 0) > 0)) {
         // spent — the click is eaten: the melee cooldown (combo click excepted), OR the
