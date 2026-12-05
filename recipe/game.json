@@ -139,6 +139,9 @@
       "credits"
     ],
     "credits": {},
+    "end": {
+      "text": "The storm drake is free"
+    },
     "stage": {
       "composition": "hero-pose",
       "subjects": [
@@ -197,7 +200,7 @@
           "won": [
             {
               "when": "complete",
-              "go": "end"
+              "go": "ending"
             },
             "$travel",
             "result"
@@ -221,6 +224,59 @@
         "on": {
           "done": "credits"
         }
+      },
+      "ending": {
+        "kind": "cinematic",
+        "slides": [
+          {
+            "say": "The chains break. The storm drake, first of the bound dragons of Ceres, climbs free into the storm.",
+            "plate": {
+              "hour": "storm",
+              "far": {
+                "kind": "citadel",
+                "at": 0.35,
+                "size": 0.18
+              },
+              "ranks": 2,
+              "sea": true,
+              "ground": "rock",
+              "stage": "shore",
+              "dragons": 1,
+              "figure": {
+                "kind": "guard",
+                "at": -0.4,
+                "size": 0.4,
+                "who": "hero",
+                "view": "back-three-quarter",
+                "ref": "sk_gyuts0ynug-hero-equipped"
+              }
+            }
+          },
+          {
+            "say": "The road to the citadel goes on. This is the end of the demo: thank you for playing.",
+            "plate": {
+              "hour": "dusk",
+              "far": {
+                "kind": "citadel",
+                "at": 0.1,
+                "size": 0.4
+              },
+              "ranks": 2,
+              "road": true,
+              "wood": true,
+              "stage": "road",
+              "figure": {
+                "kind": "guard",
+                "at": -0.15,
+                "size": 0.26,
+                "who": "hero",
+                "view": "back-three-quarter",
+                "ref": "sk_gyuts0ynug-hero-equipped"
+              }
+            }
+          }
+        ],
+        "next": "end"
       },
       "opening": {
         "kind": "cutscene",

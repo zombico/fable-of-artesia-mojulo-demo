@@ -1,4 +1,6 @@
-# Fable of Artesia · Level 1: Lagoona
+# Fable of Artesia
+
+A playable demo: Lagoona, the first region, from the coast road to its dragon.
 
 **[Play in the browser](https://zombico.github.io/fable-of-artesia-mojulo-demo/)**
 
@@ -13,21 +15,23 @@ on the horizon.
 - Ramba, a fairy who joins her and follows as a light; villagers with their own lines, which change as the story moves.
 - A world map with pins and radar: the places ahead named from afar before they are reached.
 - Under the reef, a short cave: goblins in its hall, a healing draught in a niche, and the storm drake in its lair.
-  Bring it down to free the storm shard; its blows can bring her down too.
+  Its name is called as she comes in, its health runs along the foot of the screen in three phases, and each blow it
+  lands takes a whole heart: drink the draught (X) mid-fight. Bring it down to free the storm shard.
+- After the dragon, a short ending, then the end card and the credits.
 
-It opens on a start screen (press any key, then Start, Levels, Options, Credits) before any level loads.
+It opens on a start screen (press any key, then start, levels, options, credits) before any level loads.
 
 Plays on desktop with a keyboard and mouse or a gamepad; the controls are shown in the game.
 
 <sub>Made with [mojulo](https://github.com/zombico/mojulo): 3.2.0 and the unreleased work after it (the
-`1203-artesia-v3` branch, 06ea3d60e).</sub>
+`1203-artesia-v3` branch, 1fc1e5976).</sub>
 
 ---
 
 ## Provenance
 
 - game ref: `sk_gyuts0ynug-game`
-- manifest sha256/16: `b22eec575d3d6c7b`
+- manifest sha256/16: `6f2d8200c24501d2`
 - levels: 5 minted level worlds (one `recipe/<ref>.json` each)
 
 ## How to play
@@ -57,7 +61,7 @@ same game, byte-for-byte where it matters.
 
 ## Files
 
-- `assets/` — 59 files, 179 MB
-- `recipe/` — 6 files, 510 KB
+- `assets/` — 61 files, 181 MB
+- `recipe/` — 6 files, 514 KB
 - `levels/` — 5 files, 80 MB
-- `game.html` — 449 KB
+- `game.html` — 451 KB

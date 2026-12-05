@@ -6,6 +6,9 @@
   body{margin:0;background:#0b1220;color:#cfe3ff;font:13px/1.4 system-ui,sans-serif;display:flex;flex-direction:column;align-items:center}
   #wrap{position:relative;width:1120px;height:780px;max-width:100%;aspect-ratio:1120 / 780;overflow:hidden}
   #wrap .mana-root{position:absolute}
+  /* a MISSION (channels/mission.js) is played, and its HUD and screens are laid over the window: the page fills it, as
+     a toured page does, where its game names no screen of its own (a screen holds its own frame, below) */
+  html,body{height:100%;overflow:hidden}#wrap{width:100vw;height:100vh;height:100dvh;max-width:none;aspect-ratio:auto}
   canvas{display:block;width:100%;height:100%}
   .hud{position:absolute;left:8px;top:8px;display:flex;gap:6px;flex-wrap:wrap}
   .hud button{color:#9cc4ff;background:rgba(11,18,32,.6);border:1px solid #24324a;border-radius:5px;padding:4px 10px;cursor:pointer;font:inherit}
@@ -17272,7 +17275,7 @@ const __gRadar = function radarMarks(pos, heading, things, cfg) {
 window.__mojHudGrammar = (function hudGrammarPage(cfg, ui, spec, css) {
   const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
   const root = document.createElement('div'); root.className = 'moj-hg'; (document.getElementById('wrap') || document.body).appendChild(root);
-  const S = { hud: { hearts: cfg.hearts.max, heartsMax: cfg.hearts.max, stamina: 100, spent: false, heading: 0, markers: [], objective: cfg.objective || '', slots: [], moments: [], lock: [], radar: [], north: 0, radarOn: false } };
+  const S = { hud: { hearts: cfg.hearts.max, heartsMax: cfg.hearts.max, stamina: 100, spent: false, heading: 0, markers: [], objective: cfg.objective || '', slots: [], moments: [], lock: [], radar: [], north: 0, radarOn: false, boss: { on: false } } };
   // (a point of the world on the HUD, 0..1 of its frame, or null behind the camera)
   let pv = null;
   const onScreen = (x, y, z) => { if (typeof camera === 'undefined' || typeof THREE === 'undefined') return null; pv = pv || new THREE.Vector3(); camera.updateMatrixWorld(); pv.set(x, y, z).project(camera); if (pv.z >= 1) return null; const r = (v) => Math.round(v * 1000) / 1000; return { x: r(pv.x * 0.5 + 0.5), y: r(-pv.y * 0.5 + 0.5) }; };
@@ -17336,6 +17339,8 @@ window.__mojHudGrammar = (function hudGrammarPage(cfg, ui, spec, css) {
     }
     const slots = cfg.slots.filter((s) => cfg.body.indexOf(s.id) < 0).map((s) => { const n = s.var ? Number(vars[s.var]) : NaN; return { name: s.name, key: (pad ? s.pad : s.keys) || '', count: Number.isFinite(n) ? String(n) : '', active: s.id === 'weapon', disabled: s.var ? !(n > 0) : false }; });
     if (JSON.stringify(slots) !== JSON.stringify(S.hud.slots)) S.hud.slots = slots;
+    // (the boss standing, met: its name and health)
+    if (cfg.boss && W) { const Bs = W.bosses || {}, k = Object.keys(Bs).find((id) => !Bs[id].down), b = k ? Bs[k] : null, nb = b ? { on: true, name: b.name, hp: Math.max(0, b.hp), hpMax: b.hpMax || 1, phases: Math.max(1, b.phases || 1) } : { on: false }; if (JSON.stringify(nb) !== JSON.stringify(S.hud.boss)) S.hud.boss = nb; }
     requestAnimationFrame(step);
   }
   requestAnimationFrame(step);

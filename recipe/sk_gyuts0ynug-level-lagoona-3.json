@@ -2136,6 +2136,54 @@
     }
   },
   "title": "The Storm Drake's lair",
+  "play": {
+    "items": {
+      "healing draught": {
+        "name": "Healing draught",
+        "icon": "potion",
+        "about": "Restores two hearts",
+        "kind": "consumable",
+        "use": [
+          {
+            "add": "hp",
+            "by": 8,
+            "max": 20
+          },
+          {
+            "say": "Healing draught: 2 hearts restored",
+            "as": "toast"
+          }
+        ]
+      }
+    },
+    "menus": [
+      {
+        "id": "bag",
+        "kind": "inventory",
+        "title": "Bag"
+      }
+    ],
+    "cues": [
+      {
+        "id": "open-bag",
+        "when": {
+          "on": "bag"
+        },
+        "then": {
+          "open": "bag"
+        }
+      },
+      {
+        "id": "quick-item",
+        "when": {
+          "on": "quick-item"
+        },
+        "then": {
+          "use": "healing draught"
+        }
+      }
+    ]
+  },
   "audio": {
     "sfx": {
       "sheet": {
@@ -4450,6 +4498,107 @@
         "text": "W / S  run · Z  walk · A / D  turn · Space  jump · F  sprint (stamina) · F F  dodge · click  strike",
         "slot": "bottom",
         "ttl": 12
+      },
+      {
+        "on": "boss:met:foe-boss-1",
+        "text": "The Storm Drake",
+        "slot": "center",
+        "ttl": 2.6
+      }
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "once": true,
+        "emit": {
+          "type": "bag"
+        }
+      },
+      {
+        "on": "key",
+        "key": "x",
+        "once": true,
+        "emit": {
+          "type": "quick-item"
+        }
+      }
+    ],
+    "grammar": {
+      "hearts": {
+        "var": "hp",
+        "per": 4,
+        "max": 5
+      },
+      "slots": [
+        {
+          "id": "weapon",
+          "name": "Sword",
+          "keys": "click",
+          "pad": "X"
+        },
+        {
+          "id": "sidearm",
+          "name": "Bow",
+          "keys": "Q",
+          "pad": "B"
+        },
+        {
+          "id": "item",
+          "name": "Healing draught",
+          "keys": "X",
+          "var": "held:bag:healing-draught",
+          "icon": "potion"
+        },
+        {
+          "id": "guard",
+          "name": "Guard",
+          "icon": "shield",
+          "keys": "Shift",
+          "pad": "LB"
+        },
+        {
+          "id": "sprint",
+          "name": "Sprint",
+          "icon": "dash",
+          "keys": "F",
+          "pad": "LT"
+        },
+        {
+          "id": "lock",
+          "name": "Lock on",
+          "icon": "target",
+          "keys": "C",
+          "pad": "R3"
+        }
+      ],
+      "theme": {
+        "from": {
+          "name": "Fable of Artesia's look",
+          "from": "storybook"
+        },
+        "overlay": "none",
+        "tokens": {
+          "ink": "#122229",
+          "panel": "#fff9f3",
+          "line": "#a8c2d0",
+          "accent": "#c83a38",
+          "accent2": "#786000"
+        }
+      },
+      "objective": "Defeat the foes that hold the way",
+      "boss": true
+    },
+    "reactions": [
+      {
+        "on": "hit:hero",
+        "match": {
+          "by": "foe-boss-1"
+        },
+        "do": "inc",
+        "var": "hp",
+        "by": -2,
+        "min": 0
       }
     ]
   },
@@ -4483,6 +4632,10 @@
             "radius": 1.6
           }
         ]
+      },
+      {
+        "kind": "bag",
+        "slice": "bag"
       }
     ],
     "fall": {
@@ -4519,22 +4672,5 @@
       0.22
     ]
   },
-  "figureGrade": "play",
-  "manaHud": {
-    "rows": "events",
-    "theme": {
-      "from": {
-        "name": "Fable of Artesia's look",
-        "from": "storybook"
-      },
-      "overlay": "none",
-      "tokens": {
-        "ink": "#122229",
-        "panel": "#fff9f3",
-        "line": "#a8c2d0",
-        "accent": "#c83a38",
-        "accent2": "#786000"
-      }
-    }
-  }
+  "figureGrade": "play"
 }
