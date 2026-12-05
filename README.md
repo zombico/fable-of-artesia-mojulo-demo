@@ -15,17 +15,19 @@ on the horizon.
 - Under the reef, a short cave: goblins in its hall, a healing draught in a niche, and the storm drake in its lair.
   Bring it down to free the storm shard; its blows can bring her down too.
 
+It opens on a start screen (press any key, then Start, Levels, Options, Credits) before any level loads.
+
 Plays on desktop with a keyboard and mouse or a gamepad; the controls are shown in the game.
 
 <sub>Made with [mojulo](https://github.com/zombico/mojulo): 3.2.0 and the unreleased work after it (the
-`1203-artesia-v3` branch, 892015c97).</sub>
+`1203-artesia-v3` branch, 06ea3d60e).</sub>
 
 ---
 
 ## Provenance
 
 - game ref: `sk_gyuts0ynug-game`
-- manifest sha256/16: `e51095243f2966c9`
+- manifest sha256/16: `b22eec575d3d6c7b`
 - levels: 5 minted level worlds (one `recipe/<ref>.json` each)
 
 ## How to play
@@ -55,7 +57,7 @@ same game, byte-for-byte where it matters.
 
 ## Files
 
-- `assets/` — 58 files, 181 MB
-- `game.html` — 433 KB
-- `recipe/` — 6 files, 509 KB
+- `assets/` — 59 files, 179 MB
+- `recipe/` — 6 files, 510 KB
 - `levels/` — 5 files, 80 MB
+- `game.html` — 449 KB

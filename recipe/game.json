@@ -102,11 +102,6 @@
       ]
     }
   ],
-  "music": {
-    "victory": "sk_gyuts0ynug-cue-victory",
-    "defeat": "sk_gyuts0ynug-cue-defeat",
-    "menu": "sk_gyuts0ynug-cue-menu"
-  },
   "theme": {
     "bg": "#f8ece1",
     "panel": "#fff9f3",
@@ -117,15 +112,82 @@
   },
   "shell": "play",
   "final": "sk_gyuts0ynug-level-lagoona-3",
+  "ui": {
+    "theme": {
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    }
+  },
+  "front": {
+    "press": "Press any key",
+    "tagline": "Free the bound dragons of Ceres",
+    "menu": [
+      "continue",
+      "play",
+      "levels",
+      "options",
+      "credits"
+    ],
+    "credits": {},
+    "stage": {
+      "composition": "hero-pose",
+      "subjects": [
+        "sk_gyuts0ynug-hero-equipped"
+      ]
+    }
+  },
   "flow": {
-    "start": "opening",
-    "home": "levels",
+    "start": "attract",
+    "home": "title",
     "steps": {
+      "attract": {
+        "kind": "screen",
+        "screen": "attract",
+        "on": {
+          "press": "title"
+        }
+      },
+      "title": {
+        "kind": "screen",
+        "screen": "title",
+        "on": {
+          "continue": "$continue",
+          "play": "opening",
+          "levels": "levels",
+          "options": "options",
+          "credits": "credits"
+        }
+      },
+      "options": {
+        "kind": "screen",
+        "screen": "options",
+        "on": {
+          "back": "title"
+        }
+      },
       "levels": {
         "kind": "screen",
         "screen": "levels",
         "on": {
-          "pick": "$picked"
+          "pick": "$picked",
+          "back": "title"
+        }
+      },
+      "credits": {
+        "kind": "screen",
+        "screen": "credits",
+        "on": {
+          "done": "title"
         }
       },
       "play": {
@@ -135,7 +197,7 @@
           "won": [
             {
               "when": "complete",
-              "go": "result"
+              "go": "end"
             },
             "$travel",
             "result"
@@ -150,7 +212,14 @@
         "on": {
           "next": "$next",
           "again": "$again",
-          "home": "levels"
+          "home": "title"
+        }
+      },
+      "end": {
+        "kind": "screen",
+        "screen": "end",
+        "on": {
+          "done": "credits"
         }
       },
       "opening": {
@@ -202,28 +271,14 @@
             }
           }
         ],
-        "next": [
-          "$continue",
-          "$first"
-        ]
+        "next": "$first"
       }
     }
   },
-  "ui": {
-    "theme": {
-      "from": {
-        "name": "Fable of Artesia's look",
-        "from": "storybook"
-      },
-      "overlay": "none",
-      "tokens": {
-        "ink": "#122229",
-        "panel": "#fff9f3",
-        "line": "#a8c2d0",
-        "accent": "#c83a38",
-        "accent2": "#786000"
-      }
-    }
+  "music": {
+    "victory": "sk_gyuts0ynug-cue-victory",
+    "defeat": "sk_gyuts0ynug-cue-defeat",
+    "menu": "sk_gyuts0ynug-cue-menu"
   },
   "contractVersion": 1
 }
