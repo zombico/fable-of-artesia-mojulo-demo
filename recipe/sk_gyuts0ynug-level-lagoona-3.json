@@ -1,0 +1,4540 @@
+{
+  "kind": "dungeon",
+  "chambers": [
+    {
+      "id": "lair",
+      "at": [
+        0,
+        0
+      ],
+      "radius": 28,
+      "height": 22
+    },
+    {
+      "id": "mouth",
+      "at": [
+        0,
+        98
+      ],
+      "radius": 8,
+      "height": 8
+    },
+    {
+      "id": "hall",
+      "at": [
+        0,
+        62
+      ],
+      "radius": 13,
+      "height": 10
+    },
+    {
+      "id": "niche",
+      "at": [
+        -25,
+        62
+      ],
+      "radius": 6,
+      "height": 7
+    }
+  ],
+  "tunnels": [
+    {
+      "from": "mouth",
+      "to": "hall",
+      "radius": 2.6
+    },
+    {
+      "from": "hall",
+      "to": "niche",
+      "radius": 2.2
+    },
+    {
+      "from": "hall",
+      "to": "lair",
+      "radius": 3.2
+    }
+  ],
+  "colliders": [
+    {
+      "min": [
+        27.6,
+        -1,
+        -2
+      ],
+      "max": [
+        29.6,
+        1,
+        22
+      ]
+    },
+    {
+      "min": [
+        27.53,
+        1,
+        -2
+      ],
+      "max": [
+        29.53,
+        3,
+        22
+      ]
+    },
+    {
+      "min": [
+        27.32,
+        2.98,
+        -2
+      ],
+      "max": [
+        29.32,
+        4.98,
+        22
+      ]
+    },
+    {
+      "min": [
+        26.98,
+        4.95,
+        -2
+      ],
+      "max": [
+        28.98,
+        6.95,
+        22
+      ]
+    },
+    {
+      "min": [
+        26.49,
+        6.88,
+        -2
+      ],
+      "max": [
+        28.49,
+        8.88,
+        22
+      ]
+    },
+    {
+      "min": [
+        25.88,
+        8.78,
+        -2
+      ],
+      "max": [
+        27.88,
+        10.78,
+        22
+      ]
+    },
+    {
+      "min": [
+        25.13,
+        10.63,
+        -2
+      ],
+      "max": [
+        27.13,
+        12.63,
+        22
+      ]
+    },
+    {
+      "min": [
+        24.25,
+        12.43,
+        -2
+      ],
+      "max": [
+        26.25,
+        14.43,
+        22
+      ]
+    },
+    {
+      "min": [
+        23.25,
+        14.16,
+        -2
+      ],
+      "max": [
+        25.25,
+        16.16,
+        22
+      ]
+    },
+    {
+      "min": [
+        22.14,
+        15.81,
+        -2
+      ],
+      "max": [
+        24.14,
+        17.81,
+        22
+      ]
+    },
+    {
+      "min": [
+        20.91,
+        17.38,
+        -2
+      ],
+      "max": [
+        22.91,
+        19.38,
+        22
+      ]
+    },
+    {
+      "min": [
+        19.57,
+        18.87,
+        -2
+      ],
+      "max": [
+        21.57,
+        20.87,
+        22
+      ]
+    },
+    {
+      "min": [
+        18.14,
+        20.25,
+        -2
+      ],
+      "max": [
+        20.14,
+        22.25,
+        22
+      ]
+    },
+    {
+      "min": [
+        16.61,
+        21.54,
+        -2
+      ],
+      "max": [
+        18.61,
+        23.54,
+        22
+      ]
+    },
+    {
+      "min": [
+        14.99,
+        22.71,
+        -2
+      ],
+      "max": [
+        16.99,
+        24.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        13.3,
+        23.77,
+        -2
+      ],
+      "max": [
+        15.3,
+        25.77,
+        22
+      ]
+    },
+    {
+      "min": [
+        11.54,
+        24.71,
+        -2
+      ],
+      "max": [
+        13.54,
+        26.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        9.71,
+        25.52,
+        -2
+      ],
+      "max": [
+        11.71,
+        27.52,
+        22
+      ]
+    },
+    {
+      "min": [
+        7.84,
+        26.2,
+        -2
+      ],
+      "max": [
+        9.84,
+        28.2,
+        22
+      ]
+    },
+    {
+      "min": [
+        5.92,
+        26.75,
+        -2
+      ],
+      "max": [
+        7.92,
+        28.75,
+        22
+      ]
+    },
+    {
+      "min": [
+        3.97,
+        27.17,
+        -2
+      ],
+      "max": [
+        5.97,
+        29.17,
+        22
+      ]
+    },
+    {
+      "min": [
+        -5.97,
+        27.17,
+        -2
+      ],
+      "max": [
+        -3.97,
+        29.17,
+        22
+      ]
+    },
+    {
+      "min": [
+        -7.92,
+        26.75,
+        -2
+      ],
+      "max": [
+        -5.92,
+        28.75,
+        22
+      ]
+    },
+    {
+      "min": [
+        -9.84,
+        26.2,
+        -2
+      ],
+      "max": [
+        -7.84,
+        28.2,
+        22
+      ]
+    },
+    {
+      "min": [
+        -11.71,
+        25.52,
+        -2
+      ],
+      "max": [
+        -9.71,
+        27.52,
+        22
+      ]
+    },
+    {
+      "min": [
+        -13.54,
+        24.71,
+        -2
+      ],
+      "max": [
+        -11.54,
+        26.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        -15.3,
+        23.77,
+        -2
+      ],
+      "max": [
+        -13.3,
+        25.77,
+        22
+      ]
+    },
+    {
+      "min": [
+        -16.99,
+        22.71,
+        -2
+      ],
+      "max": [
+        -14.99,
+        24.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        -18.61,
+        21.54,
+        -2
+      ],
+      "max": [
+        -16.61,
+        23.54,
+        22
+      ]
+    },
+    {
+      "min": [
+        -20.14,
+        20.25,
+        -2
+      ],
+      "max": [
+        -18.14,
+        22.25,
+        22
+      ]
+    },
+    {
+      "min": [
+        -21.57,
+        18.87,
+        -2
+      ],
+      "max": [
+        -19.57,
+        20.87,
+        22
+      ]
+    },
+    {
+      "min": [
+        -22.91,
+        17.38,
+        -2
+      ],
+      "max": [
+        -20.91,
+        19.38,
+        22
+      ]
+    },
+    {
+      "min": [
+        -24.14,
+        15.81,
+        -2
+      ],
+      "max": [
+        -22.14,
+        17.81,
+        22
+      ]
+    },
+    {
+      "min": [
+        -25.25,
+        14.16,
+        -2
+      ],
+      "max": [
+        -23.25,
+        16.16,
+        22
+      ]
+    },
+    {
+      "min": [
+        -26.25,
+        12.43,
+        -2
+      ],
+      "max": [
+        -24.25,
+        14.43,
+        22
+      ]
+    },
+    {
+      "min": [
+        -27.13,
+        10.63,
+        -2
+      ],
+      "max": [
+        -25.13,
+        12.63,
+        22
+      ]
+    },
+    {
+      "min": [
+        -27.88,
+        8.78,
+        -2
+      ],
+      "max": [
+        -25.88,
+        10.78,
+        22
+      ]
+    },
+    {
+      "min": [
+        -28.49,
+        6.88,
+        -2
+      ],
+      "max": [
+        -26.49,
+        8.88,
+        22
+      ]
+    },
+    {
+      "min": [
+        -28.98,
+        4.95,
+        -2
+      ],
+      "max": [
+        -26.98,
+        6.95,
+        22
+      ]
+    },
+    {
+      "min": [
+        -29.32,
+        2.98,
+        -2
+      ],
+      "max": [
+        -27.32,
+        4.98,
+        22
+      ]
+    },
+    {
+      "min": [
+        -29.53,
+        1,
+        -2
+      ],
+      "max": [
+        -27.53,
+        3,
+        22
+      ]
+    },
+    {
+      "min": [
+        -29.6,
+        -1,
+        -2
+      ],
+      "max": [
+        -27.6,
+        1,
+        22
+      ]
+    },
+    {
+      "min": [
+        -29.53,
+        -3,
+        -2
+      ],
+      "max": [
+        -27.53,
+        -1,
+        22
+      ]
+    },
+    {
+      "min": [
+        -29.32,
+        -4.98,
+        -2
+      ],
+      "max": [
+        -27.32,
+        -2.98,
+        22
+      ]
+    },
+    {
+      "min": [
+        -28.98,
+        -6.95,
+        -2
+      ],
+      "max": [
+        -26.98,
+        -4.95,
+        22
+      ]
+    },
+    {
+      "min": [
+        -28.49,
+        -8.88,
+        -2
+      ],
+      "max": [
+        -26.49,
+        -6.88,
+        22
+      ]
+    },
+    {
+      "min": [
+        -27.88,
+        -10.78,
+        -2
+      ],
+      "max": [
+        -25.88,
+        -8.78,
+        22
+      ]
+    },
+    {
+      "min": [
+        -27.13,
+        -12.63,
+        -2
+      ],
+      "max": [
+        -25.13,
+        -10.63,
+        22
+      ]
+    },
+    {
+      "min": [
+        -26.25,
+        -14.43,
+        -2
+      ],
+      "max": [
+        -24.25,
+        -12.43,
+        22
+      ]
+    },
+    {
+      "min": [
+        -25.25,
+        -16.16,
+        -2
+      ],
+      "max": [
+        -23.25,
+        -14.16,
+        22
+      ]
+    },
+    {
+      "min": [
+        -24.14,
+        -17.81,
+        -2
+      ],
+      "max": [
+        -22.14,
+        -15.81,
+        22
+      ]
+    },
+    {
+      "min": [
+        -22.91,
+        -19.38,
+        -2
+      ],
+      "max": [
+        -20.91,
+        -17.38,
+        22
+      ]
+    },
+    {
+      "min": [
+        -21.57,
+        -20.87,
+        -2
+      ],
+      "max": [
+        -19.57,
+        -18.87,
+        22
+      ]
+    },
+    {
+      "min": [
+        -20.14,
+        -22.25,
+        -2
+      ],
+      "max": [
+        -18.14,
+        -20.25,
+        22
+      ]
+    },
+    {
+      "min": [
+        -18.61,
+        -23.54,
+        -2
+      ],
+      "max": [
+        -16.61,
+        -21.54,
+        22
+      ]
+    },
+    {
+      "min": [
+        -16.99,
+        -24.71,
+        -2
+      ],
+      "max": [
+        -14.99,
+        -22.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        -15.3,
+        -25.77,
+        -2
+      ],
+      "max": [
+        -13.3,
+        -23.77,
+        22
+      ]
+    },
+    {
+      "min": [
+        -13.54,
+        -26.71,
+        -2
+      ],
+      "max": [
+        -11.54,
+        -24.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        -11.71,
+        -27.52,
+        -2
+      ],
+      "max": [
+        -9.71,
+        -25.52,
+        22
+      ]
+    },
+    {
+      "min": [
+        -9.84,
+        -28.2,
+        -2
+      ],
+      "max": [
+        -7.84,
+        -26.2,
+        22
+      ]
+    },
+    {
+      "min": [
+        -7.92,
+        -28.75,
+        -2
+      ],
+      "max": [
+        -5.92,
+        -26.75,
+        22
+      ]
+    },
+    {
+      "min": [
+        -5.97,
+        -29.17,
+        -2
+      ],
+      "max": [
+        -3.97,
+        -27.17,
+        22
+      ]
+    },
+    {
+      "min": [
+        -3.99,
+        -29.44,
+        -2
+      ],
+      "max": [
+        -1.99,
+        -27.44,
+        22
+      ]
+    },
+    {
+      "min": [
+        -2,
+        -29.58,
+        -2
+      ],
+      "max": [
+        0,
+        -27.58,
+        22
+      ]
+    },
+    {
+      "min": [
+        0,
+        -29.58,
+        -2
+      ],
+      "max": [
+        2,
+        -27.58,
+        22
+      ]
+    },
+    {
+      "min": [
+        1.99,
+        -29.44,
+        -2
+      ],
+      "max": [
+        3.99,
+        -27.44,
+        22
+      ]
+    },
+    {
+      "min": [
+        3.97,
+        -29.17,
+        -2
+      ],
+      "max": [
+        5.97,
+        -27.17,
+        22
+      ]
+    },
+    {
+      "min": [
+        5.92,
+        -28.75,
+        -2
+      ],
+      "max": [
+        7.92,
+        -26.75,
+        22
+      ]
+    },
+    {
+      "min": [
+        7.84,
+        -28.2,
+        -2
+      ],
+      "max": [
+        9.84,
+        -26.2,
+        22
+      ]
+    },
+    {
+      "min": [
+        9.71,
+        -27.52,
+        -2
+      ],
+      "max": [
+        11.71,
+        -25.52,
+        22
+      ]
+    },
+    {
+      "min": [
+        11.54,
+        -26.71,
+        -2
+      ],
+      "max": [
+        13.54,
+        -24.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        13.3,
+        -25.77,
+        -2
+      ],
+      "max": [
+        15.3,
+        -23.77,
+        22
+      ]
+    },
+    {
+      "min": [
+        14.99,
+        -24.71,
+        -2
+      ],
+      "max": [
+        16.99,
+        -22.71,
+        22
+      ]
+    },
+    {
+      "min": [
+        16.61,
+        -23.54,
+        -2
+      ],
+      "max": [
+        18.61,
+        -21.54,
+        22
+      ]
+    },
+    {
+      "min": [
+        18.14,
+        -22.25,
+        -2
+      ],
+      "max": [
+        20.14,
+        -20.25,
+        22
+      ]
+    },
+    {
+      "min": [
+        19.57,
+        -20.87,
+        -2
+      ],
+      "max": [
+        21.57,
+        -18.87,
+        22
+      ]
+    },
+    {
+      "min": [
+        20.91,
+        -19.38,
+        -2
+      ],
+      "max": [
+        22.91,
+        -17.38,
+        22
+      ]
+    },
+    {
+      "min": [
+        22.14,
+        -17.81,
+        -2
+      ],
+      "max": [
+        24.14,
+        -15.81,
+        22
+      ]
+    },
+    {
+      "min": [
+        23.25,
+        -16.16,
+        -2
+      ],
+      "max": [
+        25.25,
+        -14.16,
+        22
+      ]
+    },
+    {
+      "min": [
+        24.25,
+        -14.43,
+        -2
+      ],
+      "max": [
+        26.25,
+        -12.43,
+        22
+      ]
+    },
+    {
+      "min": [
+        25.13,
+        -12.63,
+        -2
+      ],
+      "max": [
+        27.13,
+        -10.63,
+        22
+      ]
+    },
+    {
+      "min": [
+        25.88,
+        -10.78,
+        -2
+      ],
+      "max": [
+        27.88,
+        -8.78,
+        22
+      ]
+    },
+    {
+      "min": [
+        26.49,
+        -8.88,
+        -2
+      ],
+      "max": [
+        28.49,
+        -6.88,
+        22
+      ]
+    },
+    {
+      "min": [
+        26.98,
+        -6.95,
+        -2
+      ],
+      "max": [
+        28.98,
+        -4.95,
+        22
+      ]
+    },
+    {
+      "min": [
+        27.32,
+        -4.98,
+        -2
+      ],
+      "max": [
+        29.32,
+        -2.98,
+        22
+      ]
+    },
+    {
+      "min": [
+        27.53,
+        -3,
+        -2
+      ],
+      "max": [
+        29.53,
+        -1,
+        22
+      ]
+    },
+    {
+      "min": [
+        7.6,
+        97,
+        -2
+      ],
+      "max": [
+        9.6,
+        99,
+        8
+      ]
+    },
+    {
+      "min": [
+        7.38,
+        98.91,
+        -2
+      ],
+      "max": [
+        9.38,
+        100.91,
+        8
+      ]
+    },
+    {
+      "min": [
+        6.75,
+        100.73,
+        -2
+      ],
+      "max": [
+        8.75,
+        102.73,
+        8
+      ]
+    },
+    {
+      "min": [
+        5.72,
+        102.36,
+        -2
+      ],
+      "max": [
+        7.72,
+        104.36,
+        8
+      ]
+    },
+    {
+      "min": [
+        4.36,
+        103.72,
+        -2
+      ],
+      "max": [
+        6.36,
+        105.72,
+        8
+      ]
+    },
+    {
+      "min": [
+        2.73,
+        104.75,
+        -2
+      ],
+      "max": [
+        4.73,
+        106.75,
+        8
+      ]
+    },
+    {
+      "min": [
+        0.91,
+        105.38,
+        -2
+      ],
+      "max": [
+        2.91,
+        107.38,
+        8
+      ]
+    },
+    {
+      "min": [
+        -1,
+        105.6,
+        -2
+      ],
+      "max": [
+        1,
+        107.6,
+        8
+      ]
+    },
+    {
+      "min": [
+        -2.91,
+        105.38,
+        -2
+      ],
+      "max": [
+        -0.91,
+        107.38,
+        8
+      ]
+    },
+    {
+      "min": [
+        -4.73,
+        104.75,
+        -2
+      ],
+      "max": [
+        -2.73,
+        106.75,
+        8
+      ]
+    },
+    {
+      "min": [
+        -6.36,
+        103.72,
+        -2
+      ],
+      "max": [
+        -4.36,
+        105.72,
+        8
+      ]
+    },
+    {
+      "min": [
+        -7.72,
+        102.36,
+        -2
+      ],
+      "max": [
+        -5.72,
+        104.36,
+        8
+      ]
+    },
+    {
+      "min": [
+        -8.75,
+        100.73,
+        -2
+      ],
+      "max": [
+        -6.75,
+        102.73,
+        8
+      ]
+    },
+    {
+      "min": [
+        -9.38,
+        98.91,
+        -2
+      ],
+      "max": [
+        -7.38,
+        100.91,
+        8
+      ]
+    },
+    {
+      "min": [
+        -9.6,
+        97,
+        -2
+      ],
+      "max": [
+        -7.6,
+        99,
+        8
+      ]
+    },
+    {
+      "min": [
+        -9.38,
+        95.09,
+        -2
+      ],
+      "max": [
+        -7.38,
+        97.09,
+        8
+      ]
+    },
+    {
+      "min": [
+        -8.75,
+        93.27,
+        -2
+      ],
+      "max": [
+        -6.75,
+        95.27,
+        8
+      ]
+    },
+    {
+      "min": [
+        -7.72,
+        91.64,
+        -2
+      ],
+      "max": [
+        -5.72,
+        93.64,
+        8
+      ]
+    },
+    {
+      "min": [
+        -6.36,
+        90.28,
+        -2
+      ],
+      "max": [
+        -4.36,
+        92.28,
+        8
+      ]
+    },
+    {
+      "min": [
+        -4.73,
+        89.25,
+        -2
+      ],
+      "max": [
+        -2.73,
+        91.25,
+        8
+      ]
+    },
+    {
+      "min": [
+        2.73,
+        89.25,
+        -2
+      ],
+      "max": [
+        4.73,
+        91.25,
+        8
+      ]
+    },
+    {
+      "min": [
+        4.36,
+        90.28,
+        -2
+      ],
+      "max": [
+        6.36,
+        92.28,
+        8
+      ]
+    },
+    {
+      "min": [
+        5.72,
+        91.64,
+        -2
+      ],
+      "max": [
+        7.72,
+        93.64,
+        8
+      ]
+    },
+    {
+      "min": [
+        6.75,
+        93.27,
+        -2
+      ],
+      "max": [
+        8.75,
+        95.27,
+        8
+      ]
+    },
+    {
+      "min": [
+        7.38,
+        95.09,
+        -2
+      ],
+      "max": [
+        9.38,
+        97.09,
+        8
+      ]
+    },
+    {
+      "min": [
+        12.6,
+        61,
+        -2
+      ],
+      "max": [
+        14.6,
+        63,
+        10
+      ]
+    },
+    {
+      "min": [
+        12.46,
+        62.98,
+        -2
+      ],
+      "max": [
+        14.46,
+        64.98,
+        10
+      ]
+    },
+    {
+      "min": [
+        12.02,
+        64.92,
+        -2
+      ],
+      "max": [
+        14.02,
+        66.92,
+        10
+      ]
+    },
+    {
+      "min": [
+        11.31,
+        66.77,
+        -2
+      ],
+      "max": [
+        13.31,
+        68.77,
+        10
+      ]
+    },
+    {
+      "min": [
+        10.34,
+        68.5,
+        -2
+      ],
+      "max": [
+        12.34,
+        70.5,
+        10
+      ]
+    },
+    {
+      "min": [
+        9.13,
+        70.08,
+        -2
+      ],
+      "max": [
+        11.13,
+        72.08,
+        10
+      ]
+    },
+    {
+      "min": [
+        7.7,
+        71.45,
+        -2
+      ],
+      "max": [
+        9.7,
+        73.45,
+        10
+      ]
+    },
+    {
+      "min": [
+        6.08,
+        72.61,
+        -2
+      ],
+      "max": [
+        8.08,
+        74.61,
+        10
+      ]
+    },
+    {
+      "min": [
+        4.32,
+        73.52,
+        -2
+      ],
+      "max": [
+        6.32,
+        75.52,
+        10
+      ]
+    },
+    {
+      "min": [
+        2.44,
+        74.16,
+        -2
+      ],
+      "max": [
+        4.44,
+        76.16,
+        10
+      ]
+    },
+    {
+      "min": [
+        -5.39,
+        73.87,
+        -2
+      ],
+      "max": [
+        -3.39,
+        75.87,
+        10
+      ]
+    },
+    {
+      "min": [
+        -7.22,
+        73.1,
+        -2
+      ],
+      "max": [
+        -5.22,
+        75.1,
+        10
+      ]
+    },
+    {
+      "min": [
+        -8.91,
+        72.06,
+        -2
+      ],
+      "max": [
+        -6.91,
+        74.06,
+        10
+      ]
+    },
+    {
+      "min": [
+        -10.44,
+        70.79,
+        -2
+      ],
+      "max": [
+        -8.44,
+        72.79,
+        10
+      ]
+    },
+    {
+      "min": [
+        -11.76,
+        69.31,
+        -2
+      ],
+      "max": [
+        -9.76,
+        71.31,
+        10
+      ]
+    },
+    {
+      "min": [
+        -12.86,
+        67.66,
+        -2
+      ],
+      "max": [
+        -10.86,
+        69.66,
+        10
+      ]
+    },
+    {
+      "min": [
+        -13.7,
+        65.86,
+        -2
+      ],
+      "max": [
+        -11.7,
+        67.86,
+        10
+      ]
+    },
+    {
+      "min": [
+        -14.27,
+        63.96,
+        -2
+      ],
+      "max": [
+        -12.27,
+        65.96,
+        10
+      ]
+    },
+    {
+      "min": [
+        -14.27,
+        58.04,
+        -2
+      ],
+      "max": [
+        -12.27,
+        60.04,
+        10
+      ]
+    },
+    {
+      "min": [
+        -13.7,
+        56.14,
+        -2
+      ],
+      "max": [
+        -11.7,
+        58.14,
+        10
+      ]
+    },
+    {
+      "min": [
+        -12.86,
+        54.34,
+        -2
+      ],
+      "max": [
+        -10.86,
+        56.34,
+        10
+      ]
+    },
+    {
+      "min": [
+        -11.76,
+        52.69,
+        -2
+      ],
+      "max": [
+        -9.76,
+        54.69,
+        10
+      ]
+    },
+    {
+      "min": [
+        -10.44,
+        51.21,
+        -2
+      ],
+      "max": [
+        -8.44,
+        53.21,
+        10
+      ]
+    },
+    {
+      "min": [
+        -8.91,
+        49.94,
+        -2
+      ],
+      "max": [
+        -6.91,
+        51.94,
+        10
+      ]
+    },
+    {
+      "min": [
+        -7.22,
+        48.9,
+        -2
+      ],
+      "max": [
+        -5.22,
+        50.9,
+        10
+      ]
+    },
+    {
+      "min": [
+        -5.39,
+        48.13,
+        -2
+      ],
+      "max": [
+        -3.39,
+        50.13,
+        10
+      ]
+    },
+    {
+      "min": [
+        2.44,
+        47.84,
+        -2
+      ],
+      "max": [
+        4.44,
+        49.84,
+        10
+      ]
+    },
+    {
+      "min": [
+        4.32,
+        48.48,
+        -2
+      ],
+      "max": [
+        6.32,
+        50.48,
+        10
+      ]
+    },
+    {
+      "min": [
+        6.08,
+        49.39,
+        -2
+      ],
+      "max": [
+        8.08,
+        51.39,
+        10
+      ]
+    },
+    {
+      "min": [
+        7.7,
+        50.55,
+        -2
+      ],
+      "max": [
+        9.7,
+        52.55,
+        10
+      ]
+    },
+    {
+      "min": [
+        9.13,
+        51.92,
+        -2
+      ],
+      "max": [
+        11.13,
+        53.92,
+        10
+      ]
+    },
+    {
+      "min": [
+        10.34,
+        53.5,
+        -2
+      ],
+      "max": [
+        12.34,
+        55.5,
+        10
+      ]
+    },
+    {
+      "min": [
+        11.31,
+        55.23,
+        -2
+      ],
+      "max": [
+        13.31,
+        57.23,
+        10
+      ]
+    },
+    {
+      "min": [
+        12.02,
+        57.08,
+        -2
+      ],
+      "max": [
+        14.02,
+        59.08,
+        10
+      ]
+    },
+    {
+      "min": [
+        12.46,
+        59.02,
+        -2
+      ],
+      "max": [
+        14.46,
+        61.02,
+        10
+      ]
+    },
+    {
+      "min": [
+        -20.55,
+        64.72,
+        -2
+      ],
+      "max": [
+        -18.55,
+        66.72,
+        7
+      ]
+    },
+    {
+      "min": [
+        -21.88,
+        66.16,
+        -2
+      ],
+      "max": [
+        -19.88,
+        68.16,
+        7
+      ]
+    },
+    {
+      "min": [
+        -23.59,
+        67.14,
+        -2
+      ],
+      "max": [
+        -21.59,
+        69.14,
+        7
+      ]
+    },
+    {
+      "min": [
+        -25.51,
+        67.58,
+        -2
+      ],
+      "max": [
+        -23.51,
+        69.58,
+        7
+      ]
+    },
+    {
+      "min": [
+        -27.47,
+        67.43,
+        -2
+      ],
+      "max": [
+        -25.47,
+        69.43,
+        7
+      ]
+    },
+    {
+      "min": [
+        -29.3,
+        66.72,
+        -2
+      ],
+      "max": [
+        -27.3,
+        68.72,
+        7
+      ]
+    },
+    {
+      "min": [
+        -30.84,
+        65.49,
+        -2
+      ],
+      "max": [
+        -28.84,
+        67.49,
+        7
+      ]
+    },
+    {
+      "min": [
+        -31.95,
+        63.86,
+        -2
+      ],
+      "max": [
+        -29.95,
+        65.86,
+        7
+      ]
+    },
+    {
+      "min": [
+        -32.53,
+        61.98,
+        -2
+      ],
+      "max": [
+        -30.53,
+        63.98,
+        7
+      ]
+    },
+    {
+      "min": [
+        -32.53,
+        60.02,
+        -2
+      ],
+      "max": [
+        -30.53,
+        62.02,
+        7
+      ]
+    },
+    {
+      "min": [
+        -31.95,
+        58.14,
+        -2
+      ],
+      "max": [
+        -29.95,
+        60.14,
+        7
+      ]
+    },
+    {
+      "min": [
+        -30.84,
+        56.51,
+        -2
+      ],
+      "max": [
+        -28.84,
+        58.51,
+        7
+      ]
+    },
+    {
+      "min": [
+        -29.3,
+        55.28,
+        -2
+      ],
+      "max": [
+        -27.3,
+        57.28,
+        7
+      ]
+    },
+    {
+      "min": [
+        -27.47,
+        54.57,
+        -2
+      ],
+      "max": [
+        -25.47,
+        56.57,
+        7
+      ]
+    },
+    {
+      "min": [
+        -25.51,
+        54.42,
+        -2
+      ],
+      "max": [
+        -23.51,
+        56.42,
+        7
+      ]
+    },
+    {
+      "min": [
+        -23.59,
+        54.86,
+        -2
+      ],
+      "max": [
+        -21.59,
+        56.86,
+        7
+      ]
+    },
+    {
+      "min": [
+        -21.88,
+        55.84,
+        -2
+      ],
+      "max": [
+        -19.88,
+        57.84,
+        7
+      ]
+    },
+    {
+      "min": [
+        -20.55,
+        57.28,
+        -2
+      ],
+      "max": [
+        -18.55,
+        59.28,
+        7
+      ]
+    },
+    {
+      "min": [
+        -3.82,
+        73,
+        -2
+      ],
+      "max": [
+        -1.82,
+        92,
+        10
+      ]
+    },
+    {
+      "min": [
+        1.82,
+        73,
+        -2
+      ],
+      "max": [
+        3.82,
+        92,
+        10
+      ]
+    },
+    {
+      "min": [
+        -21,
+        58.46,
+        -2
+      ],
+      "max": [
+        -11,
+        60.46,
+        10
+      ]
+    },
+    {
+      "min": [
+        -21,
+        63.54,
+        -2
+      ],
+      "max": [
+        -11,
+        65.54,
+        10
+      ]
+    },
+    {
+      "min": [
+        -4.24,
+        26,
+        -2
+      ],
+      "max": [
+        -2.24,
+        51,
+        22
+      ]
+    },
+    {
+      "min": [
+        2.24,
+        26,
+        -2
+      ],
+      "max": [
+        4.24,
+        51,
+        22
+      ]
+    }
+  ],
+  "style": {
+    "palette": {
+      "floor": "#59606c",
+      "wall": "#666e7c",
+      "ceiling": "#474c56"
+    },
+    "texture": "rock-cave"
+  },
+  "lighting": {
+    "ambient": 0.34,
+    "fireIntensity": 3.2,
+    "tint": [
+      0.92,
+      0.96,
+      1.08
+    ]
+  },
+  "fire": true,
+  "castLight": {
+    "cave": {
+      "fire": "#ffb070",
+      "key": 0.8,
+      "ambient": 0.3,
+      "tint": [
+        0.92,
+        0.96,
+        1.08
+      ],
+      "floor": "#59606c",
+      "wall": "#666e7c",
+      "toLight": [
+        0.2,
+        0.6,
+        0.78
+      ],
+      "rim": 0.18
+    }
+  },
+  "title": "The Storm Drake's lair",
+  "audio": {
+    "sfx": {
+      "sheet": {
+        "style": "mouth",
+        "slots": {
+          "step": "step-grass",
+          "jump": "jump",
+          "land": "land",
+          "dodge": "dodge",
+          "swing": "blade-swing",
+          "strike": "blade-hit"
+        },
+        "on": {
+          "door": "latch",
+          "alarm": "roar-lion"
+        },
+        "steps": {
+          "gain": 0.15
+        },
+        "mix": {
+          "space": "open"
+        },
+        "moves": {
+          "swing": {
+            "sword": {
+              "light": "blade-swing",
+              "heavy": "blunt-swing",
+              "finisher": "blunt-swing"
+            }
+          },
+          "hit": {
+            "sword": {
+              "light": "blade-hit",
+              "heavy": "blade-hit",
+              "finisher": "knockout-blow"
+            }
+          },
+          "block": "block",
+          "parry": "blade-clash",
+          "break": "wood-break",
+          "draw": "bow-draw",
+          "loose": "bow-shot",
+          "arrow": "arrow-target",
+          "felled": "down",
+          "cycle": "weapon-switch",
+          "foeSwing": "blade-swing",
+          "hurt": "flesh-impact"
+        },
+        "foes": {
+          "grunt": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "harrier": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "elite": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "boss": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-spear": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "skeleton": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-brawler": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "centaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-shield": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "minotaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-skulker": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "manticore": {
+            "attack": "roar-lion",
+            "hurt": "roar-lion-short"
+          },
+          "goblin-slinger": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-stomper": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "captain": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
+        }
+      }
+    },
+    "soundtrack": {
+      "score": {
+        "mood": "plains",
+        "game": 2004680074
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
+        "game": 2004680074
+      }
+    }
+  },
+  "figures": {
+    "hero": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "foe-dragon-storm": {
+      "dragon": {
+        "id": "storm",
+        "form": "primary"
+      }
+    },
+    "foe-dragon-storm-risen": {
+      "dragon": {
+        "id": "storm",
+        "form": "risen"
+      }
+    },
+    "foe-grunt": {
+      "heroRef": "sk_gyuts0ynug-foes-grunt",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "hitHigh",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
+      }
+    },
+    "hero~parade": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~tidewalker": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~exile": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed~parade": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~tidewalker": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    },
+    "hero-sheathed~exile": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 5.5,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 7.45,
+        "jumpWindup": 0.075,
+        "stride": 3.3,
+        "gaitFit": {
+          "reach": 1
+        },
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.659,
+        "step": 0.3,
+        "accel": 30,
+        "decel": 40,
+        "faceRate": 18.8496,
+        "stamina": true,
+        "boostSpeed": 7.5,
+        "boostMax": 5,
+        "boostRegen": 1.6667,
+        "overheatRegen": 1.1111,
+        "boostUnlockFrac": 0.3,
+        "boostDelay": 0.6,
+        "dodge": true,
+        "dodgeDur": 0.7333,
+        "dodgeSpeed": 4.93,
+        "dodgeBoostCost": 1.25,
+        "dodgeOverheat": false,
+        "dodgeCooldown": 0.2,
+        "rollClip": "diveRoll",
+        "gravity": 22,
+        "fallGravity": 32,
+        "maxFall": 25,
+        "coyote": 0.1,
+        "buffer": 0.1333,
+        "airControl": 0.85,
+        "jumpCut": 4.47,
+        "strikeContact": [
+          0.2963,
+          0.4074
+        ],
+        "combo": 1,
+        "hitstop": {
+          "base": 3,
+          "perMs": 0.5,
+          "max": 10
+        },
+        "guard": {
+          "move": 0.5,
+          "push": 1.5,
+          "stun": 0.2,
+          "parry": 0.1333,
+          "riposte": 0.6667
+        },
+        "move": "camera",
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
+        },
+        "combat": {
+          "near": 10,
+          "far": 15,
+          "linger": 3,
+          "speed": 2.4,
+          "stride": 1.6,
+          "run": true,
+          "drawn": "hero",
+          "sheathed": "hero-sheathed"
+        },
+        "weapons": [
+          {
+            "id": "sword",
+            "name": "Sword",
+            "figure": "drawn",
+            "guard": {
+              "clip": "mv_guard_sword",
+              "pose": "shield",
+              "prop": "ward"
+            },
+            "sidearm": {
+              "id": "bow",
+              "name": "Bow",
+              "mode": "draw",
+              "weapon": {
+                "fireClass": "lob",
+                "auto": false,
+                "chargeTime": 0.45,
+                "early": "none",
+                "magazine": 1,
+                "reload": 0.3,
+                "reserve": 30,
+                "projectileSpeed": 45,
+                "projectileGravity": 9,
+                "lobAngle": 1,
+                "projRadius": 0.12,
+                "splashRadius": 0,
+                "armTime": 0.04,
+                "fuse": 3,
+                "smokeTrail": false,
+                "cooldown": 0.1,
+                "eye": 1.25,
+                "hand": "left",
+                "damage": 0,
+                "impact": 0,
+                "chargedDamage": 3,
+                "chargedImpact": 30,
+                "chargedRangeMul": 1
+              },
+              "aim": "mv_aim_bow",
+              "pose": "archer",
+              "hand": "left"
+            },
+            "moveset": {
+              "moves": {
+                "cut-1": {
+                  "clip": "mv_sword_cut-1",
+                  "swing": "neutral",
+                  "role": "opener",
+                  "dur": 0.45,
+                  "cancel": 0.6667,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.25,
+                    "wait": 0.3333
+                  },
+                  "damage": 1
+                },
+                "cut-2": {
+                  "clip": "mv_sword_cut-2",
+                  "swing": "left",
+                  "role": "filler",
+                  "dur": 0.45,
+                  "cancel": 0.6667,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.25,
+                    "wait": 0.3333
+                  },
+                  "damage": 1
+                },
+                "cleave": {
+                  "clip": "mv_sword_cleave",
+                  "swing": "back",
+                  "role": "finisher",
+                  "dur": 0.7667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.5,
+                    "wait": 0.1957
+                  },
+                  "damage": 2,
+                  "impact": 3,
+                  "topple": true
+                },
+                "thrust": {
+                  "clip": "mv_sword_thrust",
+                  "swing": "forward",
+                  "role": "opener",
+                  "dur": 0.5667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.6,
+                    "wait": 0.2647
+                  },
+                  "damage": 1.5,
+                  "impact": 1.5,
+                  "cooldown": 0.6667
+                },
+                "lunge-thrust": {
+                  "clip": "mv_sword_lunge-thrust",
+                  "swing": "forward",
+                  "role": "finisher",
+                  "dur": 0.6667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.7,
+                    "wait": 0.225
+                  },
+                  "damage": 2,
+                  "impact": 2.5
+                },
+                "upcut": {
+                  "clip": "mv_sword_upcut",
+                  "swing": "up",
+                  "role": "finisher",
+                  "dur": 0.6,
+                  "contact": [
+                    0.34,
+                    0.64
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.25
+                  },
+                  "damage": 1.5,
+                  "impact": 3,
+                  "topple": true
+                },
+                "rising-cut": {
+                  "clip": "mv_sword_rising-cut",
+                  "swing": "right",
+                  "role": "filler",
+                  "dur": 0.4667,
+                  "cancel": 0.6786,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.3214
+                  },
+                  "damage": 1
+                },
+                "spin": {
+                  "clip": "mv_sword_spin",
+                  "swing": "around",
+                  "role": "finisher",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.3,
+                    0.72
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 1.5,
+                  "impact": 3,
+                  "cooldown": 0.8333,
+                  "arc": 360,
+                  "spin": 1
+                },
+                "leap-strike": {
+                  "clip": "mv_sword_leap-strike",
+                  "swing": "back",
+                  "role": "opener",
+                  "dur": 0.6,
+                  "contact": [
+                    0.44,
+                    0.6
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "dash",
+                    "m": 2,
+                    "wait": 0.25
+                  },
+                  "damage": 2,
+                  "impact": 2.5,
+                  "cooldown": 0.6667
+                },
+                "rising-slash": {
+                  "clip": "mv_sword_rising-slash",
+                  "swing": "up",
+                  "role": "opener",
+                  "dur": 0.5667,
+                  "contact": [
+                    0.34,
+                    0.66
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 1.5,
+                  "impact": 3,
+                  "topple": true,
+                  "cooldown": 0.6667
+                },
+                "fire-burst": {
+                  "clip": "mv_sword_fire-burst",
+                  "swing": "around",
+                  "role": "finisher",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.36,
+                    0.7
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 3,
+                  "impact": 4,
+                  "topple": true,
+                  "cooldown": 0.5,
+                  "arc": 360,
+                  "mp": 50,
+                  "reach": 4
+                }
+              },
+              "tree": {
+                "L": {
+                  "move": "cut-1",
+                  "depth": 1,
+                  "combos": [
+                    "three-cuts",
+                    "cuts-thrust",
+                    "upcut",
+                    "turning-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-2",
+                      "depth": 2,
+                      "combos": [
+                        "three-cuts",
+                        "cuts-thrust"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cleave",
+                          "depth": 3,
+                          "combos": [
+                            "three-cuts"
+                          ],
+                          "ends": [
+                            "three-cuts"
+                          ]
+                        },
+                        "H": {
+                          "move": "lunge-thrust",
+                          "depth": 3,
+                          "combos": [
+                            "cuts-thrust"
+                          ],
+                          "ends": [
+                            "cuts-thrust"
+                          ]
+                        }
+                      }
+                    },
+                    "H": {
+                      "move": "upcut",
+                      "depth": 2,
+                      "combos": [
+                        "upcut"
+                      ],
+                      "ends": [
+                        "upcut"
+                      ]
+                    }
+                  },
+                  "pause": {
+                    "L": {
+                      "move": "rising-cut",
+                      "depth": 2,
+                      "combos": [
+                        "turning-cuts"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cleave",
+                          "depth": 3,
+                          "combos": [
+                            "turning-cuts"
+                          ],
+                          "ends": [
+                            "turning-cuts"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "H": {
+                  "move": "thrust",
+                  "depth": 1,
+                  "combos": [
+                    "thrust"
+                  ],
+                  "ends": [
+                    "thrust"
+                  ]
+                },
+                "L+": {
+                  "move": "spin",
+                  "depth": 1,
+                  "combos": [
+                    "spin"
+                  ],
+                  "ends": [
+                    "spin"
+                  ]
+                },
+                "mL": {
+                  "move": "leap-strike",
+                  "depth": 1,
+                  "combos": [
+                    "leap-strike"
+                  ],
+                  "ends": [
+                    "leap-strike"
+                  ]
+                },
+                "mH": {
+                  "move": "rising-slash",
+                  "depth": 1,
+                  "combos": [
+                    "rising-slash"
+                  ],
+                  "ends": [
+                    "rising-slash"
+                  ]
+                },
+                "mS": {
+                  "move": "fire-burst",
+                  "depth": 1,
+                  "combos": [
+                    "fire-burst"
+                  ],
+                  "ends": [
+                    "fire-burst"
+                  ]
+                }
+              },
+              "specials": {
+                "mL": {
+                  "move": "leap-strike",
+                  "name": "Leaping strike"
+                },
+                "mH": {
+                  "move": "rising-slash",
+                  "name": "Rising slash"
+                },
+                "mS": {
+                  "move": "fire-burst",
+                  "name": "Fire burst",
+                  "mp": 50
+                }
+              },
+              "ready": "mv_sword_ready",
+              "buffer": 0.2333,
+              "late": 0.3,
+              "pause": [
+                0.3,
+                0.9
+              ],
+              "blend": 0.15,
+              "rest": 0.6,
+              "art": "inspired",
+              "mp": {
+                "max": 100,
+                "regen": 4,
+                "onHit": 0
+              },
+              "charge": {
+                "at": 0.75,
+                "show": 0.5,
+                "move": 0.35
+              }
+            }
+          }
+        ],
+        "moveset": {
+          "moves": {
+            "cut-1": {
+              "clip": "mv_sword_cut-1",
+              "swing": "neutral",
+              "role": "opener",
+              "dur": 0.45,
+              "cancel": 0.6667,
+              "travel": {
+                "kind": "step",
+                "m": 0.25,
+                "wait": 0.3333
+              },
+              "damage": 1
+            },
+            "cut-2": {
+              "clip": "mv_sword_cut-2",
+              "swing": "left",
+              "role": "filler",
+              "dur": 0.45,
+              "cancel": 0.6667,
+              "travel": {
+                "kind": "step",
+                "m": 0.25,
+                "wait": 0.3333
+              },
+              "damage": 1
+            },
+            "cleave": {
+              "clip": "mv_sword_cleave",
+              "swing": "back",
+              "role": "finisher",
+              "dur": 0.7667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.5,
+                "wait": 0.1957
+              },
+              "damage": 2,
+              "impact": 3,
+              "topple": true
+            },
+            "thrust": {
+              "clip": "mv_sword_thrust",
+              "swing": "forward",
+              "role": "opener",
+              "dur": 0.5667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.6,
+                "wait": 0.2647
+              },
+              "damage": 1.5,
+              "impact": 1.5,
+              "cooldown": 0.6667
+            },
+            "lunge-thrust": {
+              "clip": "mv_sword_lunge-thrust",
+              "swing": "forward",
+              "role": "finisher",
+              "dur": 0.6667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.7,
+                "wait": 0.225
+              },
+              "damage": 2,
+              "impact": 2.5
+            },
+            "upcut": {
+              "clip": "mv_sword_upcut",
+              "swing": "up",
+              "role": "finisher",
+              "dur": 0.6,
+              "contact": [
+                0.34,
+                0.64
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.25
+              },
+              "damage": 1.5,
+              "impact": 3,
+              "topple": true
+            },
+            "rising-cut": {
+              "clip": "mv_sword_rising-cut",
+              "swing": "right",
+              "role": "filler",
+              "dur": 0.4667,
+              "cancel": 0.6786,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.3214
+              },
+              "damage": 1
+            },
+            "spin": {
+              "clip": "mv_sword_spin",
+              "swing": "around",
+              "role": "finisher",
+              "dur": 0.7333,
+              "contact": [
+                0.3,
+                0.72
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 1.5,
+              "impact": 3,
+              "cooldown": 0.8333,
+              "arc": 360,
+              "spin": 1
+            },
+            "leap-strike": {
+              "clip": "mv_sword_leap-strike",
+              "swing": "back",
+              "role": "opener",
+              "dur": 0.6,
+              "contact": [
+                0.44,
+                0.6
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "dash",
+                "m": 2,
+                "wait": 0.25
+              },
+              "damage": 2,
+              "impact": 2.5,
+              "cooldown": 0.6667
+            },
+            "rising-slash": {
+              "clip": "mv_sword_rising-slash",
+              "swing": "up",
+              "role": "opener",
+              "dur": 0.5667,
+              "contact": [
+                0.34,
+                0.66
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 1.5,
+              "impact": 3,
+              "topple": true,
+              "cooldown": 0.6667
+            },
+            "fire-burst": {
+              "clip": "mv_sword_fire-burst",
+              "swing": "around",
+              "role": "finisher",
+              "dur": 0.7333,
+              "contact": [
+                0.36,
+                0.7
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 3,
+              "impact": 4,
+              "topple": true,
+              "cooldown": 0.5,
+              "arc": 360,
+              "mp": 50,
+              "reach": 4
+            }
+          },
+          "tree": {
+            "L": {
+              "move": "cut-1",
+              "depth": 1,
+              "combos": [
+                "three-cuts",
+                "cuts-thrust",
+                "upcut",
+                "turning-cuts"
+              ],
+              "next": {
+                "L": {
+                  "move": "cut-2",
+                  "depth": 2,
+                  "combos": [
+                    "three-cuts",
+                    "cuts-thrust"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cleave",
+                      "depth": 3,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "ends": [
+                        "three-cuts"
+                      ]
+                    },
+                    "H": {
+                      "move": "lunge-thrust",
+                      "depth": 3,
+                      "combos": [
+                        "cuts-thrust"
+                      ],
+                      "ends": [
+                        "cuts-thrust"
+                      ]
+                    }
+                  }
+                },
+                "H": {
+                  "move": "upcut",
+                  "depth": 2,
+                  "combos": [
+                    "upcut"
+                  ],
+                  "ends": [
+                    "upcut"
+                  ]
+                }
+              },
+              "pause": {
+                "L": {
+                  "move": "rising-cut",
+                  "depth": 2,
+                  "combos": [
+                    "turning-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cleave",
+                      "depth": 3,
+                      "combos": [
+                        "turning-cuts"
+                      ],
+                      "ends": [
+                        "turning-cuts"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "H": {
+              "move": "thrust",
+              "depth": 1,
+              "combos": [
+                "thrust"
+              ],
+              "ends": [
+                "thrust"
+              ]
+            },
+            "L+": {
+              "move": "spin",
+              "depth": 1,
+              "combos": [
+                "spin"
+              ],
+              "ends": [
+                "spin"
+              ]
+            },
+            "mL": {
+              "move": "leap-strike",
+              "depth": 1,
+              "combos": [
+                "leap-strike"
+              ],
+              "ends": [
+                "leap-strike"
+              ]
+            },
+            "mH": {
+              "move": "rising-slash",
+              "depth": 1,
+              "combos": [
+                "rising-slash"
+              ],
+              "ends": [
+                "rising-slash"
+              ]
+            },
+            "mS": {
+              "move": "fire-burst",
+              "depth": 1,
+              "combos": [
+                "fire-burst"
+              ],
+              "ends": [
+                "fire-burst"
+              ]
+            }
+          },
+          "specials": {
+            "mL": {
+              "move": "leap-strike",
+              "name": "Leaping strike"
+            },
+            "mH": {
+              "move": "rising-slash",
+              "name": "Rising slash"
+            },
+            "mS": {
+              "move": "fire-burst",
+              "name": "Fire burst",
+              "mp": 50
+            }
+          },
+          "ready": "mv_sword_ready",
+          "buffer": 0.2333,
+          "late": 0.3,
+          "pause": [
+            0.3,
+            0.9
+          ],
+          "blend": 0.15,
+          "rest": 0.6,
+          "art": "inspired",
+          "mp": {
+            "max": 100,
+            "regen": 4,
+            "onHit": 0
+          },
+          "charge": {
+            "at": 0.75,
+            "show": 0.5,
+            "move": 0.35
+          }
+        },
+        "weapon": {
+          "fireClass": "lob",
+          "auto": false,
+          "chargeTime": 0.45,
+          "early": "none",
+          "magazine": 1,
+          "reload": 0.3,
+          "reserve": 30,
+          "projectileSpeed": 45,
+          "projectileGravity": 9,
+          "lobAngle": 1,
+          "projRadius": 0.12,
+          "splashRadius": 0,
+          "armTime": 0.04,
+          "fuse": 3,
+          "smokeTrail": false,
+          "cooldown": 0.1,
+          "eye": 1.25,
+          "hand": "left",
+          "damage": 0,
+          "impact": 0,
+          "chargedDamage": 3,
+          "chargedImpact": 30,
+          "chargedRangeMul": 1
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero-sheathed",
+        "plant": true,
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        },
+        "layers": {
+          "combat": [
+            {
+              "pivot": "lumbar",
+              "chain": [
+                "torso",
+                "neck",
+                "head",
+                "jaw",
+                "clavicleR",
+                "upperArmR",
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR",
+                "shoulderFoldR",
+                "clavicleL",
+                "upperArmL",
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL",
+                "shoulderFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -8
+            },
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 40
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 45
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 25
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 30
+            },
+            {
+              "pivot": "thighR",
+              "chain": [
+                "shankR",
+                "kneeFoldR",
+                "footR",
+                "toesR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -9
+            },
+            {
+              "pivot": "thighL",
+              "chain": [
+                "shankL",
+                "kneeFoldL",
+                "footL",
+                "toesL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 9
+            }
+          ],
+          "surrender": [
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -80
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -85
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 80
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 85
+            },
+            {
+              "pivot": "neck",
+              "chain": [
+                "head",
+                "jaw"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -28
+            }
+          ]
+        }
+      },
+      "transform": {
+        "pos": [
+          0,
+          98,
+          3
+        ],
+        "heading": -1.5707963267948966
+      },
+      "skins": {
+        "parade": {
+          "hero": "hero~parade",
+          "hero-sheathed": "hero-sheathed~parade"
+        },
+        "tidewalker": {
+          "hero": "hero~tidewalker",
+          "hero-sheathed": "hero-sheathed~tidewalker"
+        },
+        "exile": {
+          "hero": "hero~exile",
+          "hero-sheathed": "hero-sheathed~exile"
+        }
+      }
+    },
+    {
+      "id": "foe-boss-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "guard",
+          "aggressiveness": "bold",
+          "rank": "boss",
+          "skill": "regular",
+          "phases": [
+            {
+              "below": 0.55,
+              "aggressiveness": "opportunist",
+              "shift": 1.2
+            },
+            {
+              "below": 0.25,
+              "aggressiveness": "relentless",
+              "shift": 1.2
+            }
+          ]
+        },
+        "speed": 2.4,
+        "foe": {
+          "move": "chase",
+          "stomp": "bounce"
+        },
+        "standoff": 5,
+        "collideHeight": 1.2,
+        "collideRadius": 2.2,
+        "boss": {
+          "kind": "human",
+          "name": "The Storm Drake",
+          "title": "the thunder over the crags",
+          "look": {
+            "tell": "#fff27a",
+            "hazard": "#fffbd0"
+          },
+          "seed": 1,
+          "first": 2.5,
+          "moves": {
+            "tail-sweep": {
+              "reach": 5,
+              "tell": {
+                "for": 1.2,
+                "says": "turns its flank to you, its tail drawn back low; the tail cracks the floor like thunder and the clap rolls out across it"
+              },
+              "hazards": [
+                {
+                  "shape": "ring",
+                  "from": 1,
+                  "to": 14,
+                  "band": 1.2,
+                  "rise": 1.1,
+                  "at": 1.2,
+                  "for": 1.4,
+                  "harm": 0.16
+                }
+              ],
+              "open": {
+                "at": 2.8,
+                "for": 1.6
+              },
+              "reads": "a toll rolling out across the room: jump it as it passes",
+              "id": "tail-sweep",
+              "says": "turns its flank to you, its tail drawn back low; the tail cracks the floor like thunder and the clap rolls out across it",
+              "answer": "jump",
+              "tellColour": "#4ab3ff",
+              "pattern": "toll"
+            },
+            "charge": {
+              "reach": 9,
+              "tell": {
+                "for": 1,
+                "says": "drops its head horns first and paws the floor; it comes down the lane as a bolt does"
+              },
+              "hazards": [
+                {
+                  "shape": "line",
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    16,
+                    0
+                  ],
+                  "width": 2.4,
+                  "at": 1,
+                  "for": 0.7,
+                  "harm": 0.25,
+                  "says": "the boss along it"
+                }
+              ],
+              "open": {
+                "at": 1.9,
+                "for": 2.2
+              },
+              "reads": "a charge down a lane: out of its side; it overruns and stands winded",
+              "id": "charge",
+              "says": "drops its head horns first and paws the floor; it comes down the lane as a bolt does",
+              "answer": "roll",
+              "tellColour": "#ffc23a",
+              "pattern": "charge"
+            },
+            "breath": {
+              "reach": 12,
+              "tell": {
+                "for": 1.6,
+                "says": "draws its head back, its throat lit crackling; its breath walked down the line through you, strike after strike"
+              },
+              "hazards": [
+                {
+                  "shape": "strafe",
+                  "from": [
+                    -14,
+                    0
+                  ],
+                  "to": [
+                    14,
+                    0
+                  ],
+                  "r": 2.2,
+                  "step": 2,
+                  "track": 0.8,
+                  "at": 1.6,
+                  "for": 1.4,
+                  "harm": 0.25,
+                  "cover": true
+                }
+              ],
+              "open": {
+                "at": 3.4,
+                "for": 2.4
+              },
+              "reads": "a run walked down a line through the body: out of its side, or under hard cover",
+              "id": "breath",
+              "says": "draws its head back, its throat lit crackling; its breath walked down the line through you, strike after strike",
+              "answer": "roll",
+              "tellColour": "#ffc23a",
+              "pattern": "strafe"
+            },
+            "wing-buffet": {
+              "reach": 5,
+              "tell": {
+                "for": 1.1,
+                "says": "spreads its wings wide over you; the beat looses a ring of static across the floor"
+              },
+              "hazards": [
+                {
+                  "shape": "ring",
+                  "from": 1,
+                  "to": 11,
+                  "band": 1.1,
+                  "at": 1.1,
+                  "for": 1.1,
+                  "harm": 0.2
+                }
+              ],
+              "open": {
+                "at": 2.3,
+                "for": 2
+              },
+              "reads": "a front rolling out: be past its reach, or dive through it as it comes",
+              "id": "wing-buffet",
+              "says": "spreads its wings wide over you; the beat looses a ring of static across the floor",
+              "answer": "back",
+              "tellColour": "#ff4a3a",
+              "pattern": "ring"
+            },
+            "dive": {
+              "reach": 5,
+              "tell": {
+                "for": 1.7,
+                "says": "beats up into the air and hangs over you, its shadow on the floor; it falls with the thunder"
+              },
+              "flies": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0.5,
+                  1.2,
+                  2.4
+                ],
+                [
+                  1.05,
+                  5,
+                  3.6
+                ],
+                [
+                  1.4,
+                  5,
+                  3.7
+                ],
+                [
+                  1.7,
+                  5,
+                  0
+                ],
+                [
+                  2.6,
+                  5,
+                  0
+                ]
+              ],
+              "hazards": [
+                {
+                  "shape": "disc",
+                  "origin": "target",
+                  "c": [
+                    0,
+                    0
+                  ],
+                  "r": 1.6,
+                  "mark": 0.6,
+                  "at": 1.7,
+                  "for": 0.3,
+                  "harm": 0.18,
+                  "says": "its weight, dropped"
+                },
+                {
+                  "shape": "ring",
+                  "origin": "target",
+                  "from": 1.2,
+                  "to": 8,
+                  "band": 0.9,
+                  "rise": 0.7,
+                  "at": 1.75,
+                  "for": 0.9,
+                  "harm": 0.12,
+                  "says": "the floor's front"
+                }
+              ],
+              "open": {
+                "at": 2.65,
+                "for": 2
+              },
+              "reads": "a plunge out of the air onto where the body stood: out from under its shadow, then jump the front",
+              "id": "dive",
+              "says": "beats up into the air and hangs over you, its shadow on the floor; it falls with the thunder",
+              "answer": "roll",
+              "tellColour": "#ffc23a",
+              "pattern": "dive"
+            },
+            "lightning": {
+              "reach": 14,
+              "tell": {
+                "for": 1.6,
+                "says": "raises its crest; the light crawls along it, follows you, holds, and strikes"
+              },
+              "hazards": [
+                {
+                  "shape": "line",
+                  "from": [
+                    0,
+                    0
+                  ],
+                  "to": [
+                    30,
+                    0
+                  ],
+                  "width": 0.9,
+                  "track": 1.25,
+                  "at": 1.75,
+                  "for": 0.12,
+                  "harm": 0.25,
+                  "cover": true
+                }
+              ],
+              "open": {
+                "at": 2.1,
+                "for": 1.5
+              },
+              "reads": "a lock that follows and holds before it fires: off its line once it holds, or behind cover",
+              "id": "lightning",
+              "says": "raises its crest; the light crawls along it, follows you, holds, and strikes",
+              "answer": "roll",
+              "tellColour": "#ffc23a",
+              "pattern": "lock"
+            }
+          },
+          "phases": [
+            {
+              "moves": {
+                "tail-sweep": 2,
+                "charge": 1,
+                "breath": 2
+              },
+              "tempo": 2.4
+            },
+            {
+              "moves": {
+                "wing-buffet": 1,
+                "breath": 2,
+                "dive": 1,
+                "lightning": 2
+              },
+              "tempo": 2,
+              "figure": "foe-dragon-storm-risen"
+            },
+            {
+              "moves": {
+                "wing-buffet": 2,
+                "breath": 2,
+                "dive": 2,
+                "lightning": 3
+              },
+              "tempo": 1.5,
+              "figure": "foe-dragon-storm-risen"
+            }
+          ],
+          "figures": [
+            "foe-dragon-storm-risen"
+          ],
+          "arena": {
+            "center": [
+              0,
+              0
+            ],
+            "r": 28,
+            "z": 0
+          },
+          "room": [
+            -28,
+            28,
+            -10,
+            22
+          ],
+          "counts": true,
+          "meet": true
+        },
+        "post": [
+          0,
+          -8,
+          0
+        ],
+        "guardRadius": 30
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-dragon-storm",
+        "hittable": true,
+        "hp": 132,
+        "poise": 2,
+        "radius": 2.2,
+        "egg": {
+          "a": 2.6,
+          "c": 2.4,
+          "cz": 2.4
+        },
+        "hpBar": "none",
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        }
+      },
+      "transform": {
+        "pos": [
+          0,
+          -8,
+          0
+        ],
+        "heading": 1.5707963267948966
+      }
+    },
+    {
+      "id": "foe-grunt-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-lair-hall",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          0,
+          62,
+          3
+        ],
+        "heading": 1.571
+      }
+    },
+    {
+      "id": "foe-grunt-2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-lair-hall",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          -1.25,
+          64.165,
+          3
+        ],
+        "heading": 1.571
+      }
+    },
+    {
+      "id": "foe-grunt-3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-lair-hall",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          -1.25,
+          59.835,
+          3
+        ],
+        "heading": 1.571
+      }
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 4.2,
+    "height": 0.9,
+    "lookH": 1.4,
+    "lead": 1.5,
+    "steer": "orbit",
+    "mouseLook": true,
+    "lockTrack": true,
+    "shoulder": 1.1,
+    "faceH": 7.5,
+    "faceMix": 0.6,
+    "faceIn": {
+      "id": "foe-boss-1",
+      "y": [
+        -28,
+        28
+      ]
+    }
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W / S  run · Z  walk · A / D  turn · Space  jump · F  sprint (stamina) · F F  dodge · click  strike",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ]
+  },
+  "lock": true,
+  "game": {
+    "levelRef": "sk_gyuts0ynug-level-lagoona-3",
+    "mechanics": [
+      {
+        "kind": "defeat-all",
+        "who": "foe-boss-*",
+        "count": 1,
+        "label": "Down"
+      },
+      {
+        "kind": "fail-on-death",
+        "startHp": 20,
+        "hits": 2,
+        "bar": true
+      },
+      {
+        "kind": "collect",
+        "into": "bag",
+        "pickups": [
+          {
+            "item": "healing draught",
+            "at": [
+              -25,
+              62,
+              0
+            ],
+            "radius": 1.6
+          }
+        ]
+      }
+    ],
+    "fall": {
+      "mode": "respawn"
+    },
+    "wins": [
+      {
+        "type": "grant",
+        "slice": "bag",
+        "item": "storm-shard",
+        "count": 1
+      }
+    ],
+    "produces": {
+      "events": [
+        {
+          "type": "grant",
+          "slice": "bag"
+        }
+      ]
+    },
+    "title": "Fable of Artesia",
+    "name": "Lagoona"
+  },
+  "fxStyle": {
+    "register": "anime",
+    "look": "isekai",
+    "flavor": "action",
+    "fidelity": "era",
+    "trail": 0,
+    "trailColor": [
+      0.784,
+      0.227,
+      0.22
+    ]
+  },
+  "figureGrade": "play",
+  "manaHud": {
+    "rows": "events",
+    "theme": {
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    }
+  }
+}

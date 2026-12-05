@@ -3,29 +3,30 @@
 **[Play in the browser](https://zombico.github.io/fable-of-artesia-mojulo-demo/)**
 
 An action adventure in the world of Ceres. Artesia, chief of the royal guard and second in line to the throne, was cast
-out by a false prince. She comes home alone, in an exile's cloak with only her sword, to free the dragons a wizard has
-bound. This is its first region: the coast road in, Lagoona's harbour village, the shore road and the drowned ruins, the
-dune plains and the reed flats, the lagoon town, and the storm drake's reef.
+out by a false prince. She comes home alone with only her sword to free the dragons a wizard has bound. This demo is
+her first region, played all the way to its dragon: the coast road in, Lagoona's harbour village, the shore road and the
+drowned ruins, the storm reef, and the cave under it to the storm drake's lair. The lagoon town and the reed flats stand
+on the horizon.
 
-- It opens on a cutscene: a man in trouble on the coast road, and Artesia casting off her cloak.
-- A sword hero with a three-cut string, a guard, a dodge and a lock-on; Seimos, her horse, on the plains.
-- Towns of named people with their own lines, which change once the drake is freed; a world map with pins and radar.
-- Ramba, a fairy who joins her at the harbour village and follows as a light.
-- A wardrobe of cosmetic outfits for Artesia, chosen between levels from the level list. The Parade Dress is worn from
-  the start; Lagoona's Tidewalker once the storm shard is carried.
+- A sword hero with a three-cut string, a guard, a dodge roll, a sprint on a stamina bar, and a lock-on.
+- A goblin camp on the coast road; a captain in the drowned ruins with a lantern that burns blue.
+- Ramba, a fairy who joins her and follows as a light; villagers with their own lines, which change as the story moves.
+- A world map with pins and radar: the places ahead named from afar before they are reached.
+- Under the reef, a short cave: goblins in its hall, a healing draught in a niche, and the storm drake in its lair.
+  Bring it down to free the storm shard; its blows can bring her down too.
 
 Plays on desktop with a keyboard and mouse or a gamepad; the controls are shown in the game.
 
-<sub>Made with [mojulo](https://github.com/zombico/mojulo): 3.2.0 and the unreleased work after it (the 1129 release
-candidate and the 1126 bestiary branch).</sub>
+<sub>Made with [mojulo](https://github.com/zombico/mojulo): 3.2.0 and the unreleased work after it (the
+`1203-artesia-v3` branch, 892015c97).</sub>
 
 ---
 
 ## Provenance
 
-- game ref: `artesia-level-1`
-- manifest sha256/16: `b1db0b52aab18943`
-- levels: 8 minted level worlds (one `recipe/<ref>.json` each)
+- game ref: `sk_gyuts0ynug-game`
+- manifest sha256/16: `e51095243f2966c9`
+- levels: 5 minted level worlds (one `recipe/<ref>.json` each)
 
 ## How to play
 
@@ -54,7 +55,7 @@ same game, byte-for-byte where it matters.
 
 ## Files
 
-- `game.html` — 434 KB
-- `recipe/` — 9 files, 453 KB
-- `assets/` — 90 files, 284 MB
-- `levels/` — 8 files, 29 MB
+- `assets/` — 58 files, 181 MB
+- `game.html` — 433 KB
+- `recipe/` — 6 files, 509 KB
+- `levels/` — 5 files, 80 MB

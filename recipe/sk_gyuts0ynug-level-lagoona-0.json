@@ -1,0 +1,5038 @@
+{
+  "kind": "map",
+  "level": {
+    "seed": 1412,
+    "grid": {
+      "tile": 24,
+      "plan": {
+        "size": 5,
+        "rows": [
+          "A B C",
+          ". . D"
+        ],
+        "route": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "key": {
+          "A": {
+            "name": "the harbour village",
+            "town": "storybook"
+          },
+          "B": {
+            "name": "the shore road",
+            "fill": "loop"
+          },
+          "C": {
+            "name": "the drowned ruins",
+            "fill": "crossroads"
+          },
+          "D": {
+            "name": "the storm reef",
+            "fill": "loop",
+            "goal": {
+              "use": "keep"
+            }
+          }
+        }
+      },
+      "segments": {
+        "C": {
+          "rows": [
+            ". . . # .",
+            ". . . # .",
+            "# # # # .",
+            ". . # . .",
+            ". . # . ."
+          ]
+        },
+        "A": {
+          "rows": [
+            ". . . . .",
+            ". i l . .",
+            "# # # # #",
+            ". . h . .",
+            ". . . . ."
+          ],
+          "key": {
+            "l": {
+              "use": "hall"
+            },
+            "h": {
+              "use": "dwelling"
+            },
+            "i": {
+              "use": "tavern"
+            }
+          }
+        }
+      }
+    },
+    "geocube": {
+      "from": "island-noon",
+      "palette": {
+        "intent": "the meadow card's own: lime grass under a clear blue sky, violet in the shade, a red and a gold for what matters",
+        "heat": 0.1,
+        "weight": -0.4,
+        "activity": 0.6,
+        "lock": {
+          "ground": "#70b038",
+          "foliage": "#60a43a",
+          "sky": "#78b0ec",
+          "rock": "#b4b2b0",
+          "soil": "#ceac78",
+          "bark": "#705a52",
+          "accent": "#c83a38",
+          "accent2": "#e2ba2c"
+        },
+        "hues": {},
+        "seed": 3451848
+      },
+      "biocube": "coast",
+      "light": {
+        "outsideFog": 0.375,
+        "sky": {
+          "zenith": "#286cdc",
+          "horizon": "#badef4",
+          "fog": "#b4d8f0"
+        }
+      },
+      "era": "gen-7"
+    },
+    "hour": "noon",
+    "sketch": {
+      "scenario": {
+        "beats": [
+          {
+            "id": "arrival",
+            "at": "A",
+            "kind": "arrival",
+            "say": "Into the harbour village",
+            "pace": "calm"
+          },
+          {
+            "id": "pair",
+            "at": "A",
+            "tile": [
+              2,
+              4
+            ],
+            "kind": "fight",
+            "say": "Foes on the way out of the harbour village",
+            "foes": {
+              "grunt": 4
+            },
+            "pace": "peak",
+            "opens": true
+          },
+          {
+            "at": "A",
+            "id": "a-meet",
+            "tile": [
+              3,
+              1
+            ],
+            "kind": "meet",
+            "say": "Someone in the harbour village has a word for you",
+            "pace": "calm"
+          },
+          {
+            "id": "road",
+            "at": "B",
+            "tile": [
+              2,
+              0
+            ],
+            "kind": "traverse",
+            "say": "Run the shore road",
+            "pace": "calm"
+          },
+          {
+            "at": "B",
+            "id": "b-ambush",
+            "tile": [
+              2,
+              0
+            ],
+            "kind": "fight",
+            "say": "An ambush where the way comes into the shore road",
+            "foes": {
+              "grunt": 4,
+              "goblin-spear": 2
+            },
+            "pace": "tension"
+          },
+          {
+            "id": "pack",
+            "at": "B",
+            "tile": [
+              2,
+              3
+            ],
+            "kind": "fight",
+            "say": "Foes hold the shore road",
+            "foes": {
+              "grunt": 4,
+              "harrier": 1,
+              "skeleton": 2
+            },
+            "pace": "peak"
+          },
+          {
+            "id": "cache",
+            "at": "B",
+            "tile": [
+              2,
+              2
+            ],
+            "kind": "find",
+            "say": "A cache off the shore road: a healing draught",
+            "item": "healing draught",
+            "pace": "rest"
+          },
+          {
+            "at": "C",
+            "id": "c-ambush",
+            "tile": [
+              2,
+              0
+            ],
+            "kind": "fight",
+            "say": "An ambush where the way comes into the drowned ruins",
+            "foes": {
+              "grunt": 4,
+              "goblin-brawler": 2
+            },
+            "pace": "tension"
+          },
+          {
+            "id": "gate-fight",
+            "at": "C",
+            "tile": [
+              2,
+              2
+            ],
+            "kind": "fight",
+            "say": "The first zone's captain holds the drowned ruins",
+            "foes": {
+              "captain": 1,
+              "grunt": 2
+            },
+            "own": true,
+            "pace": "peak",
+            "opens": true,
+            "spot": "The captain of the ruins"
+          },
+          {
+            "id": "ruins-find",
+            "at": "C",
+            "tile": [
+              3,
+              1
+            ],
+            "kind": "find",
+            "say": "The captain's spoils in the drowned ruins: a healing draught",
+            "item": "healing draught",
+            "pace": "rest"
+          },
+          {
+            "id": "c-top",
+            "at": "C",
+            "tile": [
+              0,
+              3
+            ],
+            "kind": "vista",
+            "say": "The top of the drowned ruins",
+            "pace": "calm",
+            "spot": "The top of the ruins"
+          },
+          {
+            "at": "C",
+            "id": "c-secret",
+            "tile": [
+              1,
+              1
+            ],
+            "kind": "secret",
+            "say": "Something hidden off the way in the drowned ruins: a sealed letter",
+            "item": "a sealed letter",
+            "pace": "rest"
+          },
+          {
+            "id": "climb",
+            "at": "D",
+            "tile": [
+              0,
+              2
+            ],
+            "kind": "climb",
+            "say": "Climb to the storm reef",
+            "pace": "tension"
+          },
+          {
+            "id": "climax",
+            "at": "D",
+            "tile": [
+              2,
+              2
+            ],
+            "kind": "climax",
+            "say": "What holds the storm reef waits before its keep",
+            "pace": "peak"
+          }
+        ]
+      },
+      "cliffs": true,
+      "segments": {
+        "A": {
+          "status": "approved",
+          "height": [
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0"
+          ]
+        },
+        "B": {
+          "status": "approved",
+          "height": [
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0",
+            "0 0 0 0 0"
+          ]
+        },
+        "C": {
+          "status": "approved",
+          "height": [
+            "1 1 2 4 3",
+            "1 1 2 3 3",
+            "1 1 1 2 2",
+            "1 1 1 1 1",
+            "1 1 1 1 1"
+          ]
+        },
+        "D": {
+          "status": "approved",
+          "height": [
+            "2 2 2 2 2",
+            "2 2 2 2 2",
+            "2 2 2 2 2",
+            "2 2 2 2 2",
+            "2 2 2 2 2"
+          ]
+        }
+      }
+    },
+    "far": true,
+    "shrubs": {
+      "count": 5
+    },
+    "play": {
+      "A": {
+        "pieces": [
+          {
+            "id": "cover-1",
+            "kind": "cover",
+            "at": [
+              109,
+              -52.39,
+              0
+            ],
+            "of": "wall",
+            "yaw": 172.5,
+            "beat": "pair",
+            "why": "something to fight round at pair"
+          },
+          {
+            "id": "cover-2",
+            "kind": "cover",
+            "at": [
+              100.9,
+              -62.94,
+              0
+            ],
+            "of": "barricade",
+            "yaw": 292.5,
+            "beat": "pair",
+            "why": "something to fight round at pair"
+          },
+          {
+            "id": "cover-3",
+            "kind": "cover",
+            "at": [
+              114.09,
+              -64.68,
+              0
+            ],
+            "of": "crate",
+            "yaw": 52.5,
+            "beat": "pair",
+            "why": "something to fight round at pair"
+          },
+          {
+            "id": "obstacle-1",
+            "kind": "obstacle",
+            "at": [
+              17.09,
+              -65.09,
+              0
+            ],
+            "of": "log",
+            "yaw": 77.28,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-2",
+            "kind": "obstacle",
+            "at": [
+              78.91,
+              -54.91,
+              0
+            ],
+            "of": "pillar",
+            "yaw": 54.62,
+            "why": "something on the way to go round or over"
+          }
+        ]
+      },
+      "B": {
+        "pieces": [
+          {
+            "id": "cover-1",
+            "kind": "cover",
+            "at": [
+              37.59,
+              -67.51,
+              0
+            ],
+            "of": "barricade",
+            "yaw": 11.92,
+            "beat": "b-ambush",
+            "why": "something to fight round at b-ambush"
+          },
+          {
+            "id": "cover-2",
+            "kind": "cover",
+            "at": [
+              41.71,
+              -54.87,
+              0
+            ],
+            "of": "crate",
+            "yaw": 131.92,
+            "beat": "b-ambush",
+            "why": "something to fight round at b-ambush"
+          },
+          {
+            "id": "cover-3",
+            "kind": "cover",
+            "at": [
+              28.7,
+              -57.62,
+              0
+            ],
+            "of": "log",
+            "yaw": 251.92,
+            "beat": "b-ambush",
+            "why": "something to fight round at b-ambush"
+          },
+          {
+            "id": "cover-4",
+            "kind": "cover",
+            "at": [
+              111.62,
+              -53.23,
+              0
+            ],
+            "of": "crate",
+            "yaw": 151.88,
+            "beat": "pack",
+            "why": "something to fight round at pack"
+          },
+          {
+            "id": "cover-5",
+            "kind": "cover",
+            "at": [
+              100.32,
+              -60.25,
+              0
+            ],
+            "of": "log",
+            "yaw": 271.88,
+            "beat": "pack",
+            "why": "something to fight round at pack"
+          },
+          {
+            "id": "cover-6",
+            "kind": "cover",
+            "at": [
+              112.06,
+              -66.52,
+              0
+            ],
+            "of": "wall",
+            "yaw": 31.88,
+            "beat": "pack",
+            "why": "something to fight round at pack"
+          },
+          {
+            "id": "obstacle-1",
+            "kind": "obstacle",
+            "at": [
+              65.09,
+              -41.09,
+              0
+            ],
+            "of": "log",
+            "yaw": 20.18,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-2",
+            "kind": "obstacle",
+            "at": [
+              89.09,
+              -30.91,
+              0
+            ],
+            "of": "crate",
+            "yaw": 22.7,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-3",
+            "kind": "obstacle",
+            "at": [
+              65.09,
+              -54.91,
+              0
+            ],
+            "of": "log",
+            "yaw": 95.64,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-4",
+            "kind": "obstacle",
+            "at": [
+              126.91,
+              -65.09,
+              0
+            ],
+            "of": "log",
+            "yaw": 17.98,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-5",
+            "kind": "obstacle",
+            "at": [
+              65.09,
+              -89.09,
+              0
+            ],
+            "of": "log",
+            "yaw": 147.24,
+            "why": "something on the way to go round or over"
+          }
+        ]
+      },
+      "C": {
+        "pieces": [
+          {
+            "id": "cover-1",
+            "kind": "cover",
+            "at": [
+              62.32,
+              -52.68,
+              0
+            ],
+            "of": "crate",
+            "yaw": 162.44,
+            "beat": "c-ambush",
+            "why": "something to fight round at c-ambush"
+          },
+          {
+            "id": "cover-2",
+            "kind": "cover",
+            "at": [
+              52.5,
+              -61.65,
+              0
+            ],
+            "of": "log",
+            "yaw": 282.44,
+            "beat": "c-ambush",
+            "why": "something to fight round at c-ambush"
+          },
+          {
+            "id": "cover-3",
+            "kind": "cover",
+            "at": [
+              65.18,
+              -65.67,
+              0
+            ],
+            "of": "wall",
+            "yaw": 42.44,
+            "beat": "c-ambush",
+            "why": "something to fight round at c-ambush"
+          },
+          {
+            "id": "cover-4",
+            "kind": "cover",
+            "at": [
+              110.2,
+              -67.36,
+              0
+            ],
+            "of": "wall",
+            "yaw": 16.63,
+            "beat": "gate-fight",
+            "why": "something to fight round at gate-fight"
+          },
+          {
+            "id": "cover-5",
+            "kind": "cover",
+            "at": [
+              113.27,
+              -54.42,
+              0
+            ],
+            "of": "barricade",
+            "yaw": 136.63,
+            "beat": "gate-fight",
+            "why": "something to fight round at gate-fight"
+          },
+          {
+            "id": "cover-6",
+            "kind": "cover",
+            "at": [
+              100.53,
+              -58.22,
+              0
+            ],
+            "of": "crate",
+            "yaw": 256.63,
+            "beat": "gate-fight",
+            "why": "something to fight round at gate-fight"
+          },
+          {
+            "id": "marker-1",
+            "kind": "marker",
+            "at": [
+              131.74,
+              -4.8,
+              0
+            ],
+            "of": "banner",
+            "beat": "c-top",
+            "why": "a banner the walk steers by"
+          },
+          {
+            "id": "obstacle-1",
+            "kind": "obstacle",
+            "at": [
+              126.91,
+              -41.09,
+              0
+            ],
+            "of": "log",
+            "yaw": 165.58,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-2",
+            "kind": "obstacle",
+            "at": [
+              126.91,
+              -65.09,
+              0
+            ],
+            "of": "crate",
+            "yaw": 75.66,
+            "why": "something on the way to go round or over"
+          }
+        ]
+      },
+      "D": {
+        "pieces": [
+          {
+            "id": "marker-1",
+            "kind": "marker",
+            "at": [
+              113.59,
+              -40.53,
+              0
+            ],
+            "of": "cairn",
+            "beat": "climb",
+            "why": "a cairn where the climb starts"
+          },
+          {
+            "id": "cover-1",
+            "kind": "cover",
+            "at": [
+              115.64,
+              -83.22,
+              0
+            ],
+            "of": "crate",
+            "yaw": 95.86,
+            "beat": "climax",
+            "why": "something to fight round at climax"
+          },
+          {
+            "id": "cover-2",
+            "kind": "cover",
+            "at": [
+              103.5,
+              -77.78,
+              0
+            ],
+            "of": "log",
+            "yaw": 215.86,
+            "beat": "climax",
+            "why": "something to fight round at climax"
+          },
+          {
+            "id": "cover-3",
+            "kind": "cover",
+            "at": [
+              104.86,
+              -91.01,
+              0
+            ],
+            "of": "wall",
+            "yaw": 335.86,
+            "beat": "climax",
+            "why": "something to fight round at climax"
+          },
+          {
+            "id": "hazard-1",
+            "kind": "hazard",
+            "at": [
+              112.12,
+              -74.8,
+              0
+            ],
+            "of": "fire",
+            "beat": "climax",
+            "why": "the climax ringed by fire"
+          },
+          {
+            "id": "hazard-2",
+            "kind": "hazard",
+            "at": [
+              103.88,
+              -93.2,
+              0
+            ],
+            "of": "fire",
+            "beat": "climax",
+            "why": "the climax ringed by fire"
+          },
+          {
+            "id": "obstacle-1",
+            "kind": "obstacle",
+            "at": [
+              78.91,
+              -54.91,
+              0
+            ],
+            "of": "pillar",
+            "yaw": 63.14,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-2",
+            "kind": "obstacle",
+            "at": [
+              102.91,
+              -54.91,
+              0
+            ],
+            "of": "pillar",
+            "yaw": 23.12,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-3",
+            "kind": "obstacle",
+            "at": [
+              137.09,
+              -54.91,
+              0
+            ],
+            "of": "crate",
+            "yaw": 45.07,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-4",
+            "kind": "obstacle",
+            "at": [
+              78.91,
+              -102.91,
+              0
+            ],
+            "of": "crate",
+            "yaw": 114.34,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-5",
+            "kind": "obstacle",
+            "at": [
+              113.09,
+              -102.91,
+              0
+            ],
+            "of": "crate",
+            "yaw": 147.97,
+            "why": "something on the way to go round or over"
+          },
+          {
+            "id": "obstacle-6",
+            "kind": "obstacle",
+            "at": [
+              137.09,
+              -113.09,
+              0
+            ],
+            "of": "pillar",
+            "yaw": 174.88,
+            "why": "something on the way to go round or over"
+          }
+        ]
+      }
+    },
+    "zone": "A",
+    "backdrop": {
+      "slots": [
+        {
+          "zone": "imperial-city",
+          "role": "core",
+          "bearing": -0.7867,
+          "turn": -0.1622,
+          "distance": 1280,
+          "rise": 160,
+          "angle": 0.1244,
+          "arc": 0.4426,
+          "signature": {
+            "look": {
+              "rock": [
+                "#241e24",
+                "#5f5154",
+                "#968d86",
+                "#b8b7b0",
+                "#cac9c5",
+                "#dddcda"
+              ],
+              "grass": [
+                "#1b2427",
+                "#3f6b60",
+                "#63af7c",
+                "#9ec7a5",
+                "#d4e3d4"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#1c2427",
+                "#3d625a",
+                "#58a275",
+                "#98c1a2",
+                "#d4e2d5"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "crag",
+            "landmark": "citadel",
+            "snow": false,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "zone": "coast-road",
+          "role": "neighbour",
+          "bearing": 2.3549,
+          "turn": 2.9794,
+          "distance": 640,
+          "rise": 40,
+          "angle": 0.0624,
+          "arc": 0.8457,
+          "signature": {
+            "look": {
+              "rock": [
+                "#231e24",
+                "#62545a",
+                "#9c8f8e",
+                "#bdbab8",
+                "#cccbc9",
+                "#dcdbda"
+              ],
+              "grass": [
+                "#182b29",
+                "#2d6937",
+                "#70b038",
+                "#aace82",
+                "#dee7cf"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#182a29",
+                "#2d643a",
+                "#60a43a",
+                "#a1c982",
+                "#dce6d0"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "peak",
+            "landmark": null,
+            "snow": false,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "zone": "letzo",
+          "role": "neighbour",
+          "bearing": -0.7867,
+          "turn": -0.1622,
+          "distance": 640,
+          "rise": 40,
+          "angle": 0.0624,
+          "arc": 0.8457,
+          "shut": true,
+          "signature": {
+            "look": {
+              "rock": [
+                "#1e2424",
+                "#536158",
+                "#8b998b",
+                "#b7bab4",
+                "#c9cbc7",
+                "#dbdcda"
+              ],
+              "grass": [
+                "#1b2227",
+                "#426a6b",
+                "#69b09b",
+                "#a1c8b6",
+                "#d4e2d9"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#1c2226",
+                "#406061",
+                "#60a391",
+                "#9dc1b1",
+                "#d5e1d9"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "peak",
+            "landmark": "keep",
+            "snow": true,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "zone": "athlan",
+          "role": "neighbour",
+          "bearing": -0.6245,
+          "turn": 0,
+          "distance": 657.5,
+          "rise": 40,
+          "angle": 0.0608,
+          "arc": 0.8257,
+          "shut": true,
+          "signature": {
+            "look": {
+              "rock": [
+                "#241e24",
+                "#605257",
+                "#998a88",
+                "#bbb6b0",
+                "#ccc9c5",
+                "#dddcd9"
+              ],
+              "grass": [
+                "#0f332c",
+                "#1e6915",
+                "#91a800",
+                "#dcee41",
+                "#eff3c4"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#0f332d",
+                "#1b6416",
+                "#819d00",
+                "#d3ec3e",
+                "#eef3c4"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "massif",
+            "landmark": "keep",
+            "snow": false,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "zone": "lagoona",
+          "role": "edge",
+          "bearing": -2.0208,
+          "turn": -1.3963,
+          "distance": 1600,
+          "rise": 100,
+          "angle": 0.0624,
+          "arc": 0.7,
+          "signature": {
+            "look": {
+              "rock": [
+                "#231e24",
+                "#62545a",
+                "#9c8f8e",
+                "#bdbab8",
+                "#cccbc9",
+                "#dcdbda"
+              ],
+              "grass": [
+                "#182b29",
+                "#2d6937",
+                "#70b038",
+                "#aace82",
+                "#dee7cf"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#182a29",
+                "#2d643a",
+                "#60a43a",
+                "#a1c982",
+                "#dce6d0"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "peak",
+            "landmark": null,
+            "snow": false,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        },
+        {
+          "zone": "lagoona",
+          "role": "edge",
+          "bearing": 0.7718,
+          "turn": 1.3963,
+          "distance": 1600,
+          "rise": 100,
+          "angle": 0.0624,
+          "arc": 0.7,
+          "signature": {
+            "look": {
+              "rock": [
+                "#231e24",
+                "#62545a",
+                "#9c8f8e",
+                "#bdbab8",
+                "#cccbc9",
+                "#dcdbda"
+              ],
+              "grass": [
+                "#182b29",
+                "#2d6937",
+                "#70b038",
+                "#aace82",
+                "#dee7cf"
+              ],
+              "far": [
+                "#71a5e8",
+                "#a2cbf0",
+                "#badef4",
+                "#badef4"
+              ],
+              "foliage": [
+                "#182a29",
+                "#2d643a",
+                "#60a43a",
+                "#a1c982",
+                "#dce6d0"
+              ],
+              "sky": [
+                "#286cdc",
+                "#71a5e8",
+                "#badef4"
+              ],
+              "roof": [
+                "#46225c",
+                "#92283c",
+                "#c83a38",
+                "#ec684e",
+                "#fca880"
+              ]
+            },
+            "green": true,
+            "silhouette": "peak",
+            "landmark": null,
+            "snow": false,
+            "water": null,
+            "trees": [
+              6,
+              10
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "title": "Fable of Artesia · The harbour village",
+  "figures": {
+    "hero": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      }
+    },
+    "folk-3b5cff5e": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-u7zilk",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "folk-192d4de1": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-1ludxdl",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "idle": "gesture"
+      }
+    },
+    "folk-35c88723": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-1p86wj7",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "idle": "gesture"
+      }
+    },
+    "folk-1bca9ccc": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-1pi6i86",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "folk-75b0f130": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-1ttw18y",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "idle": "gesture"
+      }
+    },
+    "folk-adeeba67": {
+      "heroRef": "sk_gyuts0ynug-folk-339aa650-folk-1ooaz33",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Walk_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "foe-grunt": {
+      "heroRef": "sk_gyuts0ynug-foes-grunt",
+      "library": "quaternius-ual",
+      "clips": {
+        "walk": "Walk_Loop",
+        "forward": "Jog_Fwd_Loop",
+        "idle": "Idle_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "turn": "Walk_Loop",
+        "strafe": "Jog_Fwd_Loop",
+        "sprint": "Sprint_Loop"
+      },
+      "moves": {
+        "stagger": "hitHigh",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp",
+        "swing_neutral": "cross",
+        "swing_forward": "cross",
+        "forward": "jog",
+        "strafe": "jog",
+        "walk": "walk"
+      }
+    },
+    "hero~parade": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~tidewalker": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero~exile": {
+      "heroRef": "sk_gyuts0ynug-hero-equipped-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      },
+      "moves": {
+        "stagger": "stagger",
+        "topple": "knockedOutDown",
+        "getup": "knockedOutUp"
+      }
+    },
+    "hero-sheathed~parade": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-parade",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      }
+    },
+    "hero-sheathed~tidewalker": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-tidewalker",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      }
+    },
+    "hero-sheathed~exile": {
+      "heroRef": "sk_gyuts0ynug-hero-sheathed-skin-exile",
+      "library": "quaternius-ual",
+      "clips": {
+        "forward": "Sprint_Loop",
+        "idle": "Idle_Loop",
+        "turn": "Walk_Loop",
+        "strafe": "Sprint_Loop",
+        "walk": "Walk_Loop",
+        "leap": "Jump_Loop",
+        "boost": "Jump_Loop",
+        "squat": "Jump_Start",
+        "sprint": "Sprint_Loop",
+        "guard": "walk",
+        "dodge_roll": "diveRoll"
+      }
+    }
+  },
+  "entities": [
+    {
+      "id": "hero",
+      "pilotable": true,
+      "rule": {
+        "type": "platform",
+        "speed": 5.5,
+        "walkSpeed": 1.6,
+        "walkStride": 2,
+        "turn": 2.6,
+        "jumpSpeed": 7.45,
+        "jumpWindup": 0.075,
+        "stride": 3.3,
+        "gaitFit": {
+          "reach": 1
+        },
+        "eye": 0,
+        "collideRadius": 0.3,
+        "collideHeight": 1.659,
+        "step": 0.3,
+        "accel": 30,
+        "decel": 40,
+        "faceRate": 18.8496,
+        "stamina": true,
+        "boostSpeed": 7.5,
+        "boostMax": 5,
+        "boostRegen": 1.6667,
+        "overheatRegen": 1.1111,
+        "boostUnlockFrac": 0.3,
+        "boostDelay": 0.6,
+        "dodge": true,
+        "dodgeDur": 0.7333,
+        "dodgeSpeed": 4.93,
+        "dodgeBoostCost": 1.25,
+        "dodgeOverheat": false,
+        "dodgeCooldown": 0.2,
+        "rollClip": "diveRoll",
+        "gravity": 22,
+        "fallGravity": 32,
+        "maxFall": 25,
+        "coyote": 0.1,
+        "buffer": 0.1333,
+        "airControl": 0.85,
+        "jumpCut": 4.47,
+        "strikeContact": [
+          0.2963,
+          0.4074
+        ],
+        "combo": 1,
+        "hitstop": {
+          "base": 3,
+          "perMs": 0.5,
+          "max": 10
+        },
+        "guard": {
+          "move": 0.5,
+          "push": 1.5,
+          "stun": 0.2,
+          "parry": 0.1333,
+          "riposte": 0.6667
+        },
+        "move": "camera",
+        "combat": {
+          "near": 10,
+          "far": 15,
+          "linger": 3,
+          "speed": 2.4,
+          "stride": 1.6,
+          "run": true,
+          "drawn": "hero",
+          "sheathed": "hero-sheathed"
+        },
+        "stomp": {
+          "low": 0.6,
+          "high": 1.806,
+          "blow": 20,
+          "mercy": 1
+        },
+        "guardHeld": "flag-freed-ramba",
+        "guardTint": "#8cc8ff",
+        "weapons": [
+          {
+            "id": "sword",
+            "name": "Sword",
+            "figure": "drawn",
+            "guard": {
+              "clip": "mv_guard_sword",
+              "pose": "shield",
+              "prop": "ward"
+            },
+            "sidearm": {
+              "id": "bow",
+              "name": "Bow",
+              "mode": "draw",
+              "weapon": {
+                "fireClass": "lob",
+                "auto": false,
+                "chargeTime": 0.45,
+                "early": "none",
+                "magazine": 1,
+                "reload": 0.3,
+                "reserve": 30,
+                "projectileSpeed": 45,
+                "projectileGravity": 9,
+                "lobAngle": 1,
+                "projRadius": 0.12,
+                "splashRadius": 0,
+                "armTime": 0.04,
+                "fuse": 3,
+                "smokeTrail": false,
+                "cooldown": 0.1,
+                "eye": 1.25,
+                "hand": "left",
+                "damage": 0,
+                "impact": 0,
+                "chargedDamage": 3,
+                "chargedImpact": 30,
+                "chargedRangeMul": 1
+              },
+              "aim": "mv_aim_bow",
+              "pose": "archer",
+              "hand": "left"
+            },
+            "moveset": {
+              "moves": {
+                "cut-1": {
+                  "clip": "mv_sword_cut-1",
+                  "swing": "neutral",
+                  "role": "opener",
+                  "dur": 0.45,
+                  "cancel": 0.6667,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.25,
+                    "wait": 0.3333
+                  },
+                  "damage": 1
+                },
+                "cut-2": {
+                  "clip": "mv_sword_cut-2",
+                  "swing": "left",
+                  "role": "filler",
+                  "dur": 0.45,
+                  "cancel": 0.6667,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.25,
+                    "wait": 0.3333
+                  },
+                  "damage": 1
+                },
+                "cleave": {
+                  "clip": "mv_sword_cleave",
+                  "swing": "back",
+                  "role": "finisher",
+                  "dur": 0.7667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.5,
+                    "wait": 0.1957
+                  },
+                  "damage": 2,
+                  "impact": 3,
+                  "topple": true
+                },
+                "thrust": {
+                  "clip": "mv_sword_thrust",
+                  "swing": "forward",
+                  "role": "opener",
+                  "dur": 0.5667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.6,
+                    "wait": 0.2647
+                  },
+                  "damage": 1.5,
+                  "impact": 1.5,
+                  "cooldown": 0.6667
+                },
+                "lunge-thrust": {
+                  "clip": "mv_sword_lunge-thrust",
+                  "swing": "forward",
+                  "role": "finisher",
+                  "dur": 0.6667,
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "lunge",
+                    "m": 0.7,
+                    "wait": 0.225
+                  },
+                  "damage": 2,
+                  "impact": 2.5
+                },
+                "upcut": {
+                  "clip": "mv_sword_upcut",
+                  "swing": "up",
+                  "role": "finisher",
+                  "dur": 0.6,
+                  "contact": [
+                    0.34,
+                    0.64
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.25
+                  },
+                  "damage": 1.5,
+                  "impact": 3,
+                  "topple": true
+                },
+                "rising-cut": {
+                  "clip": "mv_sword_rising-cut",
+                  "swing": "right",
+                  "role": "filler",
+                  "dur": 0.4667,
+                  "cancel": 0.6786,
+                  "travel": {
+                    "kind": "step",
+                    "m": 0.2,
+                    "wait": 0.3214
+                  },
+                  "damage": 1
+                },
+                "spin": {
+                  "clip": "mv_sword_spin",
+                  "swing": "around",
+                  "role": "finisher",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.3,
+                    0.72
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 1.5,
+                  "impact": 3,
+                  "cooldown": 0.8333,
+                  "arc": 360,
+                  "spin": 1
+                },
+                "leap-strike": {
+                  "clip": "mv_sword_leap-strike",
+                  "swing": "back",
+                  "role": "opener",
+                  "dur": 0.6,
+                  "contact": [
+                    0.44,
+                    0.6
+                  ],
+                  "cancel": 1,
+                  "travel": {
+                    "kind": "dash",
+                    "m": 2,
+                    "wait": 0.25
+                  },
+                  "damage": 2,
+                  "impact": 2.5,
+                  "cooldown": 0.6667
+                },
+                "rising-slash": {
+                  "clip": "mv_sword_rising-slash",
+                  "swing": "up",
+                  "role": "opener",
+                  "dur": 0.5667,
+                  "contact": [
+                    0.34,
+                    0.66
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 1.5,
+                  "impact": 3,
+                  "topple": true,
+                  "cooldown": 0.6667
+                },
+                "fire-burst": {
+                  "clip": "mv_sword_fire-burst",
+                  "swing": "around",
+                  "role": "finisher",
+                  "dur": 0.7333,
+                  "contact": [
+                    0.36,
+                    0.7
+                  ],
+                  "cancel": 1,
+                  "travel": null,
+                  "damage": 3,
+                  "impact": 4,
+                  "topple": true,
+                  "cooldown": 0.5,
+                  "arc": 360,
+                  "mp": 50,
+                  "reach": 4
+                }
+              },
+              "tree": {
+                "L": {
+                  "move": "cut-1",
+                  "depth": 1,
+                  "combos": [
+                    "three-cuts",
+                    "cuts-thrust",
+                    "upcut",
+                    "turning-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cut-2",
+                      "depth": 2,
+                      "combos": [
+                        "three-cuts",
+                        "cuts-thrust"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cleave",
+                          "depth": 3,
+                          "combos": [
+                            "three-cuts"
+                          ],
+                          "ends": [
+                            "three-cuts"
+                          ]
+                        },
+                        "H": {
+                          "move": "lunge-thrust",
+                          "depth": 3,
+                          "combos": [
+                            "cuts-thrust"
+                          ],
+                          "ends": [
+                            "cuts-thrust"
+                          ]
+                        }
+                      }
+                    },
+                    "H": {
+                      "move": "upcut",
+                      "depth": 2,
+                      "combos": [
+                        "upcut"
+                      ],
+                      "ends": [
+                        "upcut"
+                      ]
+                    }
+                  },
+                  "pause": {
+                    "L": {
+                      "move": "rising-cut",
+                      "depth": 2,
+                      "combos": [
+                        "turning-cuts"
+                      ],
+                      "next": {
+                        "L": {
+                          "move": "cleave",
+                          "depth": 3,
+                          "combos": [
+                            "turning-cuts"
+                          ],
+                          "ends": [
+                            "turning-cuts"
+                          ]
+                        }
+                      }
+                    }
+                  }
+                },
+                "H": {
+                  "move": "thrust",
+                  "depth": 1,
+                  "combos": [
+                    "thrust"
+                  ],
+                  "ends": [
+                    "thrust"
+                  ]
+                },
+                "L+": {
+                  "move": "spin",
+                  "depth": 1,
+                  "combos": [
+                    "spin"
+                  ],
+                  "ends": [
+                    "spin"
+                  ]
+                },
+                "mL": {
+                  "move": "leap-strike",
+                  "depth": 1,
+                  "combos": [
+                    "leap-strike"
+                  ],
+                  "ends": [
+                    "leap-strike"
+                  ]
+                },
+                "mH": {
+                  "move": "rising-slash",
+                  "depth": 1,
+                  "combos": [
+                    "rising-slash"
+                  ],
+                  "ends": [
+                    "rising-slash"
+                  ]
+                },
+                "mS": {
+                  "move": "fire-burst",
+                  "depth": 1,
+                  "combos": [
+                    "fire-burst"
+                  ],
+                  "ends": [
+                    "fire-burst"
+                  ]
+                }
+              },
+              "specials": {
+                "mL": {
+                  "move": "leap-strike",
+                  "name": "Leaping strike"
+                },
+                "mH": {
+                  "move": "rising-slash",
+                  "name": "Rising slash"
+                },
+                "mS": {
+                  "move": "fire-burst",
+                  "name": "Fire burst",
+                  "mp": 50
+                }
+              },
+              "ready": "mv_sword_ready",
+              "buffer": 0.2333,
+              "late": 0.3,
+              "pause": [
+                0.3,
+                0.9
+              ],
+              "blend": 0.15,
+              "rest": 0.6,
+              "art": "inspired",
+              "mp": {
+                "max": 100,
+                "regen": 4,
+                "onHit": 0
+              },
+              "charge": {
+                "at": 0.75,
+                "show": 0.5,
+                "move": 0.35
+              }
+            }
+          }
+        ],
+        "moveset": {
+          "moves": {
+            "cut-1": {
+              "clip": "mv_sword_cut-1",
+              "swing": "neutral",
+              "role": "opener",
+              "dur": 0.45,
+              "cancel": 0.6667,
+              "travel": {
+                "kind": "step",
+                "m": 0.25,
+                "wait": 0.3333
+              },
+              "damage": 1
+            },
+            "cut-2": {
+              "clip": "mv_sword_cut-2",
+              "swing": "left",
+              "role": "filler",
+              "dur": 0.45,
+              "cancel": 0.6667,
+              "travel": {
+                "kind": "step",
+                "m": 0.25,
+                "wait": 0.3333
+              },
+              "damage": 1
+            },
+            "cleave": {
+              "clip": "mv_sword_cleave",
+              "swing": "back",
+              "role": "finisher",
+              "dur": 0.7667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.5,
+                "wait": 0.1957
+              },
+              "damage": 2,
+              "impact": 3,
+              "topple": true
+            },
+            "thrust": {
+              "clip": "mv_sword_thrust",
+              "swing": "forward",
+              "role": "opener",
+              "dur": 0.5667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.6,
+                "wait": 0.2647
+              },
+              "damage": 1.5,
+              "impact": 1.5,
+              "cooldown": 0.6667
+            },
+            "lunge-thrust": {
+              "clip": "mv_sword_lunge-thrust",
+              "swing": "forward",
+              "role": "finisher",
+              "dur": 0.6667,
+              "cancel": 1,
+              "travel": {
+                "kind": "lunge",
+                "m": 0.7,
+                "wait": 0.225
+              },
+              "damage": 2,
+              "impact": 2.5
+            },
+            "upcut": {
+              "clip": "mv_sword_upcut",
+              "swing": "up",
+              "role": "finisher",
+              "dur": 0.6,
+              "contact": [
+                0.34,
+                0.64
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.25
+              },
+              "damage": 1.5,
+              "impact": 3,
+              "topple": true
+            },
+            "rising-cut": {
+              "clip": "mv_sword_rising-cut",
+              "swing": "right",
+              "role": "filler",
+              "dur": 0.4667,
+              "cancel": 0.6786,
+              "travel": {
+                "kind": "step",
+                "m": 0.2,
+                "wait": 0.3214
+              },
+              "damage": 1
+            },
+            "spin": {
+              "clip": "mv_sword_spin",
+              "swing": "around",
+              "role": "finisher",
+              "dur": 0.7333,
+              "contact": [
+                0.3,
+                0.72
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 1.5,
+              "impact": 3,
+              "cooldown": 0.8333,
+              "arc": 360,
+              "spin": 1
+            },
+            "leap-strike": {
+              "clip": "mv_sword_leap-strike",
+              "swing": "back",
+              "role": "opener",
+              "dur": 0.6,
+              "contact": [
+                0.44,
+                0.6
+              ],
+              "cancel": 1,
+              "travel": {
+                "kind": "dash",
+                "m": 2,
+                "wait": 0.25
+              },
+              "damage": 2,
+              "impact": 2.5,
+              "cooldown": 0.6667
+            },
+            "rising-slash": {
+              "clip": "mv_sword_rising-slash",
+              "swing": "up",
+              "role": "opener",
+              "dur": 0.5667,
+              "contact": [
+                0.34,
+                0.66
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 1.5,
+              "impact": 3,
+              "topple": true,
+              "cooldown": 0.6667
+            },
+            "fire-burst": {
+              "clip": "mv_sword_fire-burst",
+              "swing": "around",
+              "role": "finisher",
+              "dur": 0.7333,
+              "contact": [
+                0.36,
+                0.7
+              ],
+              "cancel": 1,
+              "travel": null,
+              "damage": 3,
+              "impact": 4,
+              "topple": true,
+              "cooldown": 0.5,
+              "arc": 360,
+              "mp": 50,
+              "reach": 4
+            }
+          },
+          "tree": {
+            "L": {
+              "move": "cut-1",
+              "depth": 1,
+              "combos": [
+                "three-cuts",
+                "cuts-thrust",
+                "upcut",
+                "turning-cuts"
+              ],
+              "next": {
+                "L": {
+                  "move": "cut-2",
+                  "depth": 2,
+                  "combos": [
+                    "three-cuts",
+                    "cuts-thrust"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cleave",
+                      "depth": 3,
+                      "combos": [
+                        "three-cuts"
+                      ],
+                      "ends": [
+                        "three-cuts"
+                      ]
+                    },
+                    "H": {
+                      "move": "lunge-thrust",
+                      "depth": 3,
+                      "combos": [
+                        "cuts-thrust"
+                      ],
+                      "ends": [
+                        "cuts-thrust"
+                      ]
+                    }
+                  }
+                },
+                "H": {
+                  "move": "upcut",
+                  "depth": 2,
+                  "combos": [
+                    "upcut"
+                  ],
+                  "ends": [
+                    "upcut"
+                  ]
+                }
+              },
+              "pause": {
+                "L": {
+                  "move": "rising-cut",
+                  "depth": 2,
+                  "combos": [
+                    "turning-cuts"
+                  ],
+                  "next": {
+                    "L": {
+                      "move": "cleave",
+                      "depth": 3,
+                      "combos": [
+                        "turning-cuts"
+                      ],
+                      "ends": [
+                        "turning-cuts"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "H": {
+              "move": "thrust",
+              "depth": 1,
+              "combos": [
+                "thrust"
+              ],
+              "ends": [
+                "thrust"
+              ]
+            },
+            "L+": {
+              "move": "spin",
+              "depth": 1,
+              "combos": [
+                "spin"
+              ],
+              "ends": [
+                "spin"
+              ]
+            },
+            "mL": {
+              "move": "leap-strike",
+              "depth": 1,
+              "combos": [
+                "leap-strike"
+              ],
+              "ends": [
+                "leap-strike"
+              ]
+            },
+            "mH": {
+              "move": "rising-slash",
+              "depth": 1,
+              "combos": [
+                "rising-slash"
+              ],
+              "ends": [
+                "rising-slash"
+              ]
+            },
+            "mS": {
+              "move": "fire-burst",
+              "depth": 1,
+              "combos": [
+                "fire-burst"
+              ],
+              "ends": [
+                "fire-burst"
+              ]
+            }
+          },
+          "specials": {
+            "mL": {
+              "move": "leap-strike",
+              "name": "Leaping strike"
+            },
+            "mH": {
+              "move": "rising-slash",
+              "name": "Rising slash"
+            },
+            "mS": {
+              "move": "fire-burst",
+              "name": "Fire burst",
+              "mp": 50
+            }
+          },
+          "ready": "mv_sword_ready",
+          "buffer": 0.2333,
+          "late": 0.3,
+          "pause": [
+            0.3,
+            0.9
+          ],
+          "blend": 0.15,
+          "rest": 0.6,
+          "art": "inspired",
+          "mp": {
+            "max": 100,
+            "regen": 4,
+            "onHit": 0
+          },
+          "charge": {
+            "at": 0.75,
+            "show": 0.5,
+            "move": 0.35
+          }
+        },
+        "weapon": {
+          "fireClass": "lob",
+          "auto": false,
+          "chargeTime": 0.45,
+          "early": "none",
+          "magazine": 1,
+          "reload": 0.3,
+          "reserve": 30,
+          "projectileSpeed": 45,
+          "projectileGravity": 9,
+          "lobAngle": 1,
+          "projRadius": 0.12,
+          "splashRadius": 0,
+          "armTime": 0.04,
+          "fuse": 3,
+          "smokeTrail": false,
+          "cooldown": 0.1,
+          "eye": 1.25,
+          "hand": "left",
+          "damage": 0,
+          "impact": 0,
+          "chargedDamage": 3,
+          "chargedImpact": 30,
+          "chargedRangeMul": 1
+        },
+        "dodgeTurns": 0,
+        "dive": {
+          "boost": true,
+          "clip": true
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "hero-sheathed",
+        "plant": true,
+        "layers": {
+          "combat": [
+            {
+              "pivot": "lumbar",
+              "chain": [
+                "torso",
+                "neck",
+                "head",
+                "jaw",
+                "clavicleR",
+                "upperArmR",
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR",
+                "shoulderFoldR",
+                "clavicleL",
+                "upperArmL",
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL",
+                "shoulderFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -8
+            },
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 40
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 45
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 25
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": 30
+            },
+            {
+              "pivot": "thighR",
+              "chain": [
+                "shankR",
+                "kneeFoldR",
+                "footR",
+                "toesR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -9
+            },
+            {
+              "pivot": "thighL",
+              "chain": [
+                "shankL",
+                "kneeFoldL",
+                "footL",
+                "toesL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 9
+            }
+          ],
+          "surrender": [
+            {
+              "pivot": "upperArmR",
+              "chain": [
+                "foreArmR",
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R",
+                "elbowFoldR"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -80
+            },
+            {
+              "pivot": "foreArmR",
+              "chain": [
+                "handR",
+                "thumb1R",
+                "thumb2R",
+                "thumb3R",
+                "index1R",
+                "index2R",
+                "index3R",
+                "middle1R",
+                "middle2R",
+                "middle3R",
+                "ring1R",
+                "ring2R",
+                "ring3R",
+                "little1R",
+                "little2R",
+                "little3R"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": -85
+            },
+            {
+              "pivot": "upperArmL",
+              "chain": [
+                "foreArmL",
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L",
+                "elbowFoldL"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 80
+            },
+            {
+              "pivot": "foreArmL",
+              "chain": [
+                "handL",
+                "thumb1L",
+                "thumb2L",
+                "thumb3L",
+                "index1L",
+                "index2L",
+                "index3L",
+                "middle1L",
+                "middle2L",
+                "middle3L",
+                "ring1L",
+                "ring2L",
+                "ring3L",
+                "little1L",
+                "little2L",
+                "little3L"
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "deg": 85
+            },
+            {
+              "pivot": "neck",
+              "chain": [
+                "head",
+                "jaw"
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "deg": -28
+            }
+          ]
+        },
+        "hittable": true,
+        "radius": 0.5,
+        "egg": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9
+        },
+        "collide": {
+          "a": 0.35,
+          "c": 0.9,
+          "cz": 0.9,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          12,
+          -60,
+          0.033
+        ],
+        "heading": 0
+      },
+      "skins": {
+        "parade": {
+          "hero": "hero~parade",
+          "hero-sheathed": "hero-sheathed~parade"
+        },
+        "tidewalker": {
+          "hero": "hero~tidewalker",
+          "hero-sheathed": "hero-sheathed~tidewalker"
+        },
+        "exile": {
+          "hero": "hero~exile",
+          "hero-sheathed": "hero-sheathed~exile"
+        }
+      }
+    },
+    {
+      "id": "folk-3b5cff5e",
+      "rule": {
+        "type": "static",
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-3b5cff5e"
+      },
+      "transform": {
+        "pos": [
+          37.6,
+          -44.4,
+          -0.021
+        ],
+        "heading": -1.571
+      }
+    },
+    {
+      "id": "folk-192d4de1",
+      "rule": {
+        "type": "static",
+        "speed": 0.85,
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-192d4de1"
+      },
+      "transform": {
+        "pos": [
+          34.4,
+          -44.4,
+          -0.022
+        ],
+        "heading": -1.571
+      }
+    },
+    {
+      "id": "folk-35c88723",
+      "rule": {
+        "type": "static",
+        "speed": 0.85,
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-35c88723"
+      },
+      "transform": {
+        "pos": [
+          38.7,
+          -44.4,
+          -0.02
+        ],
+        "heading": -1.571
+      }
+    },
+    {
+      "id": "folk-1bca9ccc",
+      "rule": {
+        "type": "static",
+        "speed": 0.85,
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-1bca9ccc"
+      },
+      "transform": {
+        "pos": [
+          33.3,
+          -44.4,
+          -0.02
+        ],
+        "heading": -1.571
+      }
+    },
+    {
+      "id": "folk-75b0f130",
+      "rule": {
+        "type": "static",
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-75b0f130"
+      },
+      "transform": {
+        "pos": [
+          61.6,
+          -44.4,
+          0
+        ],
+        "heading": -1.571
+      }
+    },
+    {
+      "id": "folk-adeeba67",
+      "rule": {
+        "type": "static",
+        "speed": 0.85,
+        "eye": 0,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.7,
+        "step": 0.3
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "folk-adeeba67"
+      },
+      "transform": {
+        "pos": [
+          58.4,
+          -75.6,
+          -0.036
+        ],
+        "heading": 1.571
+      }
+    },
+    {
+      "id": "foe-grunt-1",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-pair",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          108,
+          -60,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "foe-grunt-2",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-pair",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          108,
+          -57.5,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "foe-grunt-3",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-pair",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          105.5,
+          -60,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "foe-grunt-4",
+      "team": "foes",
+      "rule": {
+        "type": "ai",
+        "dodge": false,
+        "mind": {
+          "motivation": "hunt",
+          "aggressiveness": "relentless",
+          "rank": "minion",
+          "skill": "veteran",
+          "perception": "sight",
+          "group": {
+            "id": "band-lagoona-pair",
+            "plan": [
+              {
+                "pattern": "encircle",
+                "radius": 6
+              }
+            ],
+            "attackers": 2,
+            "shareSight": true,
+            "travel": "hold",
+            "spacing": 2.5
+          }
+        },
+        "speed": 4.1,
+        "sightRange": 30,
+        "sightCone": 1.1,
+        "meleeSeek": true,
+        "meleeCombo": true,
+        "loadout": [
+          {
+            "name": "blow",
+            "strike": "melee",
+            "strikeReach": 1.3,
+            "strikeDamage": 10,
+            "strikeDur": 0.883,
+            "strikeContact": [
+              0.4906,
+              0.5849
+            ],
+            "swing": "chop",
+            "art": "action",
+            "figure": "foe-grunt",
+            "zone": {
+              "id": "legs",
+              "band": [
+                0.17,
+                0.85
+              ]
+            },
+            "words": {
+              "neutral": "forehand",
+              "left": "forehand",
+              "right": "backhand",
+              "forward": "forehand",
+              "back": "backhand"
+            },
+            "aim": {
+              "pitch": 69.6,
+              "height": 0.51,
+              "sink": 0.14,
+              "bend": 14
+            },
+            "strikeLunge": 1.6,
+            "strikeLungeStop": 0.8
+          }
+        ],
+        "eye": 0,
+        "step": 0.3,
+        "stride": 1.6,
+        "collideRadius": 0.3,
+        "collideHeight": 1.088,
+        "gaitFit": true,
+        "topple": false,
+        "near": {
+          "r": 20,
+          "back": 0
+        }
+      },
+      "body": {
+        "type": "figure-rig",
+        "figure": "foe-grunt",
+        "hittable": true,
+        "hp": 12,
+        "poise": 2,
+        "radius": 0.3,
+        "egg": {
+          "a": 0.35,
+          "c": 0.544,
+          "cz": 0.544
+        },
+        "hpBar": "target",
+        "targetRim": [
+          0.784,
+          0.227,
+          0.22
+        ],
+        "targetRimOn": "lock",
+        "vanish": {
+          "is": "motes",
+          "linger": 0.7,
+          "die": "launch",
+          "rgb": [
+            0.784,
+            0.227,
+            0.22
+          ]
+        },
+        "hitTint": "#ff3b30",
+        "hitWash": 0.9,
+        "jolt": {
+          "s": 0.3,
+          "deg": 12,
+          "back": 0.1
+        },
+        "collide": {
+          "a": 0.3,
+          "c": 0.544,
+          "cz": 0.544,
+          "ground": true
+        }
+      },
+      "transform": {
+        "pos": [
+          108,
+          -62.5,
+          0.023
+        ],
+        "heading": 3.142
+      }
+    },
+    {
+      "id": "ramba",
+      "rule": {
+        "type": "ai",
+        "mind": {
+          "motivation": "escort",
+          "aggressiveness": "passive"
+        },
+        "trail": true,
+        "escort": "hero",
+        "followDist": 0.7,
+        "flank": 0.45,
+        "eye": 1.35,
+        "stride": 1,
+        "collideRadius": 0.02,
+        "collideHeight": 0.02,
+        "step": 0.3,
+        "turn": 6,
+        "speed": 5.5
+      },
+      "team": "party",
+      "dormant": true,
+      "body": {
+        "type": "mesh",
+        "orb": true,
+        "color": "#8cc8ff",
+        "radius": 0.08,
+        "marker": false
+      },
+      "transform": {
+        "pos": [
+          11.3,
+          -59.55,
+          1.383
+        ],
+        "heading": 0
+      }
+    },
+    {
+      "id": "amara",
+      "rule": {
+        "type": "ai",
+        "mind": {
+          "motivation": "escort",
+          "aggressiveness": "passive"
+        },
+        "trail": true,
+        "escort": "hero",
+        "followDist": 0.7,
+        "flank": -0.45,
+        "eye": 1.35,
+        "stride": 1,
+        "collideRadius": 0.02,
+        "collideHeight": 0.02,
+        "step": 0.3,
+        "turn": 6,
+        "speed": 5.5
+      },
+      "team": "party",
+      "dormant": true,
+      "body": {
+        "type": "mesh",
+        "orb": true,
+        "color": "#ffb43c",
+        "radius": 0.08,
+        "marker": false
+      },
+      "transform": {
+        "pos": [
+          11.3,
+          -60.45,
+          1.383
+        ],
+        "heading": 0
+      }
+    }
+  ],
+  "camera": {
+    "rule": "follow",
+    "target": "hero",
+    "dist": 8.45,
+    "height": 2.948,
+    "lookH": 1.1,
+    "lead": 1.5,
+    "steer": "orbit",
+    "mouseLook": true,
+    "lockTrack": true
+  },
+  "events": {
+    "hud": [
+      {
+        "text": "W A S D  move · mouse  look · Space  jump · click  light · right click  heavy · Q  bow (hold) · Ctrl  specials (hold, with an attack) · Shift  guard (hold) · F  sprint (stamina) · F F  dodge · C  lock on",
+        "slot": "bottom",
+        "ttl": 12
+      }
+    ],
+    "reactions": [
+      {
+        "on": "arrive:sk_gyuts0ynug-level-lagoona-1",
+        "do": "move",
+        "target": "hero",
+        "to": [
+          114,
+          -60,
+          1.1
+        ]
+      }
+    ],
+    "inputs": [
+      {
+        "on": "key",
+        "key": "i",
+        "once": true,
+        "emit": {
+          "type": "bag"
+        }
+      },
+      {
+        "on": "key",
+        "key": "x",
+        "once": true,
+        "emit": {
+          "type": "quick-item"
+        }
+      }
+    ],
+    "grammar": {
+      "hearts": {
+        "var": "hp",
+        "per": 4,
+        "max": 5
+      },
+      "slots": [
+        {
+          "id": "weapon",
+          "name": "Sword",
+          "keys": "click",
+          "pad": "X"
+        },
+        {
+          "id": "sidearm",
+          "name": "Bow",
+          "keys": "Q",
+          "pad": "B"
+        },
+        {
+          "id": "item",
+          "name": "Healing draught",
+          "keys": "X",
+          "var": "held:bag:healing-draught",
+          "icon": "potion"
+        },
+        {
+          "id": "guard",
+          "name": "Guard",
+          "icon": "shield",
+          "keys": "Shift",
+          "pad": "LB"
+        },
+        {
+          "id": "sprint",
+          "name": "Sprint",
+          "icon": "dash",
+          "keys": "F",
+          "pad": "LT"
+        },
+        {
+          "id": "lock",
+          "name": "Lock on",
+          "icon": "target",
+          "keys": "C",
+          "pad": "R3"
+        }
+      ],
+      "theme": {
+        "from": {
+          "name": "Fable of Artesia's look",
+          "from": "storybook"
+        },
+        "overlay": "none",
+        "tokens": {
+          "ink": "#122229",
+          "panel": "#fff9f3",
+          "line": "#a8c2d0",
+          "accent": "#c83a38",
+          "accent2": "#786000"
+        }
+      },
+      "places": [
+        {
+          "name": "The harbour village",
+          "box": [
+            0,
+            -120,
+            120,
+            0
+          ]
+        }
+      ],
+      "goal": [
+        118.5,
+        -60
+      ],
+      "objective": "Defeat the foes that hold the way"
+    }
+  },
+  "lock": true,
+  "play": {
+    "menus": [
+      {
+        "id": "talk-folk-3b5cff5e",
+        "kind": "talk",
+        "who": "Tobin",
+        "lines": [
+          "The Salt Gull has rooms to spare while the boats are idle. Cheap, too."
+        ]
+      },
+      {
+        "id": "talk-folk-75b0f130",
+        "kind": "talk",
+        "who": "Old Gwenna",
+        "lines": [
+          "The storm has kept the boats in for a season. My grandmother never saw the like."
+        ]
+      },
+      {
+        "id": "sq-harbour-beacon-offer",
+        "kind": "talk",
+        "who": "Old Gwenna",
+        "lines": [
+          "The beacon on the point has been dark since the storm drake turned. The inn keeps the lamp oil. Would you fetch a cask?"
+        ],
+        "choices": [
+          {
+            "say": "I'll help.",
+            "then": {
+              "emit": "flag:sq-harbour-beacon"
+            }
+          },
+          {
+            "say": "Not now."
+          }
+        ]
+      },
+      {
+        "id": "sq-harbour-beacon-thanks",
+        "kind": "talk",
+        "who": "Old Gwenna",
+        "lines": [
+          "The beacon burns again. The boats will find the harbour tonight."
+        ]
+      },
+      {
+        "id": "sq-harbour-beacon-1",
+        "kind": "talk",
+        "who": "Tobin",
+        "lines": [
+          "Oil for the beacon? Take this cask, and mind the reef road."
+        ]
+      },
+      {
+        "id": "bag",
+        "kind": "inventory",
+        "title": "Bag"
+      }
+    ],
+    "cues": [
+      {
+        "id": "folk-3b5cff5e-talk",
+        "when": {
+          "use": {
+            "at": [
+              37.6,
+              -44.4
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "then": {
+          "emit": "folk-talk:folk-3b5cff5e"
+        }
+      },
+      {
+        "id": "folk-3b5cff5e-re-0",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "emit": "folk-re:folk-3b5cff5e"
+        }
+      },
+      {
+        "id": "folk-3b5cff5e-re-1",
+        "when": {
+          "var": "flag-sq-harbour-beacon",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-re:folk-3b5cff5e"
+        }
+      },
+      {
+        "id": "folk-3b5cff5e-re-2",
+        "when": {
+          "var": "flag-sq-harbour-beacon-1",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-re:folk-3b5cff5e"
+        }
+      },
+      {
+        "id": "folk-3b5cff5e-hold-1",
+        "when": {
+          "on": "folk-re:folk-3b5cff5e"
+        },
+        "if": [
+          {
+            "var": "flag-sq-harbour-beacon",
+            "eq": 1
+          },
+          {
+            "var": "flag-sq-harbour-beacon",
+            "eq": 1
+          },
+          {
+            "var": "flag-sq-harbour-beacon-1",
+            "eq": 0
+          }
+        ],
+        "then": {
+          "set": "folk-hold-folk-3b5cff5e-1",
+          "to": 1
+        },
+        "else": {
+          "set": "folk-hold-folk-3b5cff5e-1",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-3b5cff5e-open-1",
+        "when": {
+          "on": "cue:folk-3b5cff5e-talk"
+        },
+        "if": [
+          {
+            "var": "folk-hold-folk-3b5cff5e-1",
+            "eq": 1
+          }
+        ],
+        "then": [
+          {
+            "open": "sq-harbour-beacon-1"
+          },
+          {
+            "emit": "flag:sq-harbour-beacon-1"
+          }
+        ]
+      },
+      {
+        "id": "folk-3b5cff5e-open-chat",
+        "when": {
+          "on": "cue:folk-3b5cff5e-talk"
+        },
+        "if": [
+          {
+            "var": "folk-hold-folk-3b5cff5e-1",
+            "ne": 1
+          }
+        ],
+        "then": {
+          "open": "talk-folk-3b5cff5e"
+        }
+      },
+      {
+        "id": "folk-192d4de1-home-first",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "set": "folk-at-folk-192d4de1",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-192d4de1-go-0",
+        "when": {
+          "every": 12
+        },
+        "if": {
+          "var": "folk-at-folk-192d4de1",
+          "eq": 0
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-192d4de1",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-192d4de1",
+              "to": "folk-192d4de1-out",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-192d4de1-on-0",
+        "when": {
+          "arrive": {
+            "who": "folk-192d4de1",
+            "at": "folk-192d4de1-home"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-192d4de1",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-192d4de1-talk",
+        "when": {
+          "use": {
+            "at": [
+              34.4,
+              -44.4
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-192d4de1",
+          "eq": 0
+        },
+        "then": {
+          "emit": "folk-say:folk-192d4de1"
+        }
+      },
+      {
+        "id": "folk-192d4de1-go-1",
+        "when": {
+          "every": 12
+        },
+        "if": {
+          "var": "folk-at-folk-192d4de1",
+          "eq": 1
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-192d4de1",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-192d4de1",
+              "to": "folk-192d4de1-home",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-192d4de1-on-1",
+        "when": {
+          "arrive": {
+            "who": "folk-192d4de1",
+            "at": "folk-192d4de1-out"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-192d4de1",
+          "to": 1
+        }
+      },
+      {
+        "id": "folk-192d4de1-talk-1",
+        "when": {
+          "use": {
+            "at": [
+              33.074,
+              -46.145
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-192d4de1",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-say:folk-192d4de1"
+        }
+      },
+      {
+        "id": "folk-35c88723-home-first",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "set": "folk-at-folk-35c88723",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-35c88723-go-0",
+        "when": {
+          "every": 13
+        },
+        "if": {
+          "var": "folk-at-folk-35c88723",
+          "eq": 0
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-35c88723",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-35c88723",
+              "to": "folk-35c88723-out",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-35c88723-on-0",
+        "when": {
+          "arrive": {
+            "who": "folk-35c88723",
+            "at": "folk-35c88723-home"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-35c88723",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-35c88723-talk",
+        "when": {
+          "use": {
+            "at": [
+              38.7,
+              -44.4
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-35c88723",
+          "eq": 0
+        },
+        "then": {
+          "emit": "folk-say:folk-35c88723"
+        }
+      },
+      {
+        "id": "folk-35c88723-go-1",
+        "when": {
+          "every": 13
+        },
+        "if": {
+          "var": "folk-at-folk-35c88723",
+          "eq": 1
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-35c88723",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-35c88723",
+              "to": "folk-35c88723-home",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-35c88723-on-1",
+        "when": {
+          "arrive": {
+            "who": "folk-35c88723",
+            "at": "folk-35c88723-out"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-35c88723",
+          "to": 1
+        }
+      },
+      {
+        "id": "folk-35c88723-talk-1",
+        "when": {
+          "use": {
+            "at": [
+              40.215,
+              -46.217
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-35c88723",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-say:folk-35c88723"
+        }
+      },
+      {
+        "id": "folk-1bca9ccc-home-first",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "set": "folk-at-folk-1bca9ccc",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-1bca9ccc-go-0",
+        "when": {
+          "every": 10
+        },
+        "if": {
+          "var": "folk-at-folk-1bca9ccc",
+          "eq": 0
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-1bca9ccc",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-1bca9ccc",
+              "to": "folk-1bca9ccc-out",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-1bca9ccc-on-0",
+        "when": {
+          "arrive": {
+            "who": "folk-1bca9ccc",
+            "at": "folk-1bca9ccc-home"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-1bca9ccc",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-1bca9ccc-talk",
+        "when": {
+          "use": {
+            "at": [
+              33.3,
+              -44.4
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-1bca9ccc",
+          "eq": 0
+        },
+        "then": {
+          "emit": "folk-say:folk-1bca9ccc"
+        }
+      },
+      {
+        "id": "folk-1bca9ccc-go-1",
+        "when": {
+          "every": 10
+        },
+        "if": {
+          "var": "folk-at-folk-1bca9ccc",
+          "eq": 1
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-1bca9ccc",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-1bca9ccc",
+              "to": "folk-1bca9ccc-home",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-1bca9ccc-on-1",
+        "when": {
+          "arrive": {
+            "who": "folk-1bca9ccc",
+            "at": "folk-1bca9ccc-out"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-1bca9ccc",
+          "to": 1
+        }
+      },
+      {
+        "id": "folk-1bca9ccc-talk-1",
+        "when": {
+          "use": {
+            "at": [
+              34.521,
+              -45.872
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-1bca9ccc",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-say:folk-1bca9ccc"
+        }
+      },
+      {
+        "id": "folk-75b0f130-talk",
+        "when": {
+          "use": {
+            "at": [
+              61.6,
+              -44.4
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "then": {
+          "emit": "folk-talk:folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-75b0f130-re-0",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "emit": "folk-re:folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-75b0f130-re-1",
+        "when": {
+          "var": "flag-sq-harbour-beacon",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-re:folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-75b0f130-re-2",
+        "when": {
+          "var": "flag-sq-harbour-beacon-1",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-re:folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-75b0f130-re-3",
+        "when": {
+          "var": "flag-sq-harbour-beacon-back",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-re:folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-75b0f130-hold-1",
+        "when": {
+          "on": "folk-re:folk-75b0f130"
+        },
+        "if": [
+          {
+            "var": "flag-sq-harbour-beacon",
+            "eq": 1
+          },
+          {
+            "var": "flag-sq-harbour-beacon-1",
+            "eq": 1
+          },
+          {
+            "var": "flag-sq-harbour-beacon-back",
+            "eq": 0
+          }
+        ],
+        "then": {
+          "set": "folk-hold-folk-75b0f130-1",
+          "to": 1
+        },
+        "else": {
+          "set": "folk-hold-folk-75b0f130-1",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-75b0f130-hold-2",
+        "when": {
+          "on": "folk-re:folk-75b0f130"
+        },
+        "if": [
+          {
+            "var": "flag-sq-harbour-beacon",
+            "eq": 0
+          }
+        ],
+        "then": {
+          "set": "folk-hold-folk-75b0f130-2",
+          "to": 1
+        },
+        "else": {
+          "set": "folk-hold-folk-75b0f130-2",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-75b0f130-open-1",
+        "when": {
+          "on": "cue:folk-75b0f130-talk"
+        },
+        "if": [
+          {
+            "var": "folk-hold-folk-75b0f130-1",
+            "eq": 1
+          }
+        ],
+        "then": [
+          {
+            "open": "sq-harbour-beacon-thanks"
+          },
+          {
+            "emit": "flag:sq-harbour-beacon-back"
+          }
+        ]
+      },
+      {
+        "id": "folk-75b0f130-open-2",
+        "when": {
+          "on": "cue:folk-75b0f130-talk"
+        },
+        "if": [
+          {
+            "var": "folk-hold-folk-75b0f130-2",
+            "eq": 1
+          },
+          {
+            "var": "folk-hold-folk-75b0f130-1",
+            "ne": 1
+          }
+        ],
+        "then": [
+          {
+            "open": "sq-harbour-beacon-offer"
+          }
+        ]
+      },
+      {
+        "id": "folk-75b0f130-open-chat",
+        "when": {
+          "on": "cue:folk-75b0f130-talk"
+        },
+        "if": [
+          {
+            "var": "folk-hold-folk-75b0f130-1",
+            "ne": 1
+          },
+          {
+            "var": "folk-hold-folk-75b0f130-2",
+            "ne": 1
+          }
+        ],
+        "then": {
+          "open": "talk-folk-75b0f130"
+        }
+      },
+      {
+        "id": "folk-adeeba67-home-first",
+        "when": {
+          "start": true
+        },
+        "then": {
+          "set": "folk-at-folk-adeeba67",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-adeeba67-go-0",
+        "when": {
+          "every": 12
+        },
+        "if": {
+          "var": "folk-at-folk-adeeba67",
+          "eq": 0
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-adeeba67",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-adeeba67",
+              "to": "folk-adeeba67-out",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-adeeba67-on-0",
+        "when": {
+          "arrive": {
+            "who": "folk-adeeba67",
+            "at": "folk-adeeba67-home"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-adeeba67",
+          "to": 0
+        }
+      },
+      {
+        "id": "folk-adeeba67-talk",
+        "when": {
+          "use": {
+            "at": [
+              58.4,
+              -75.6
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-adeeba67",
+          "eq": 0
+        },
+        "then": {
+          "emit": "folk-say:folk-adeeba67"
+        }
+      },
+      {
+        "id": "folk-adeeba67-go-1",
+        "when": {
+          "every": 12
+        },
+        "if": {
+          "var": "folk-at-folk-adeeba67",
+          "eq": 1
+        },
+        "then": [
+          {
+            "set": "folk-at-folk-adeeba67",
+            "to": -1
+          },
+          {
+            "walk": {
+              "who": "folk-adeeba67",
+              "to": "folk-adeeba67-home",
+              "then": "stay"
+            }
+          }
+        ]
+      },
+      {
+        "id": "folk-adeeba67-on-1",
+        "when": {
+          "arrive": {
+            "who": "folk-adeeba67",
+            "at": "folk-adeeba67-out"
+          }
+        },
+        "then": {
+          "set": "folk-at-folk-adeeba67",
+          "to": 1
+        }
+      },
+      {
+        "id": "folk-adeeba67-talk-1",
+        "when": {
+          "use": {
+            "at": [
+              59.356,
+              -73.667
+            ],
+            "r": 1.6
+          },
+          "prompt": "Talk"
+        },
+        "if": {
+          "var": "folk-at-folk-adeeba67",
+          "eq": 1
+        },
+        "then": {
+          "emit": "folk-say:folk-adeeba67"
+        }
+      },
+      {
+        "id": "open-bag",
+        "when": {
+          "on": "bag"
+        },
+        "then": {
+          "open": "bag"
+        }
+      },
+      {
+        "id": "quick-item",
+        "when": {
+          "on": "quick-item"
+        },
+        "then": {
+          "use": "healing draught"
+        }
+      }
+    ],
+    "scenes": [
+      {
+        "id": "talk-folk-192d4de1-p1",
+        "when": {
+          "on": "folk-say:folk-192d4de1"
+        },
+        "if": [
+          {
+            "has": "storm-shard"
+          }
+        ],
+        "once": false,
+        "names": {
+          "folk-192d4de1": "Carys"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-192d4de1",
+              "say": "Out at first light tomorrow. First time since the drake turned."
+            }
+          }
+        ]
+      },
+      {
+        "id": "talk-folk-192d4de1-p2",
+        "when": {
+          "on": "folk-say:folk-192d4de1"
+        },
+        "if": [
+          {
+            "var": "has-storm-shard",
+            "ne": 1
+          },
+          {
+            "flag": "freed-ramba"
+          }
+        ],
+        "once": false,
+        "names": {
+          "folk-192d4de1": "Carys"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-192d4de1",
+              "say": "The blue light has gone out of the ruins. Whatever burned in that lantern, I hope it is free."
+            }
+          }
+        ]
+      },
+      {
+        "id": "talk-folk-192d4de1-p3",
+        "when": {
+          "on": "folk-say:folk-192d4de1"
+        },
+        "if": [
+          {
+            "var": "has-storm-shard",
+            "ne": 1
+          },
+          {
+            "not": "freed-ramba"
+          }
+        ],
+        "once": false,
+        "names": {
+          "folk-192d4de1": "Carys"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-192d4de1",
+              "say": "Goblins in the drowned ruins, and their captain carries a lantern that burns blue. No oil I know burns that colour."
+            }
+          }
+        ]
+      },
+      {
+        "id": "talk-folk-35c88723",
+        "when": {
+          "on": "folk-say:folk-35c88723"
+        },
+        "once": false,
+        "names": {
+          "folk-35c88723": "Villager"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-35c88723",
+              "say": "Well met."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-35c88723",
+              "say": "Market days are the best days."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-35c88723",
+              "say": "Nobody here sells anything. We trade over the fence."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-35c88723",
+              "say": "Take care of yourself."
+            }
+          }
+        ]
+      },
+      {
+        "id": "talk-folk-1bca9ccc",
+        "when": {
+          "on": "folk-say:folk-1bca9ccc"
+        },
+        "once": false,
+        "names": {
+          "folk-1bca9ccc": "Villager"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-1bca9ccc",
+              "say": "A new face! Good."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-1bca9ccc",
+              "say": "Market days are the best days."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-1bca9ccc",
+              "say": "Nobody here sells anything. Folk trade over the fence."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-1bca9ccc",
+              "say": "Take care of yourself."
+            }
+          }
+        ]
+      },
+      {
+        "id": "talk-folk-adeeba67",
+        "when": {
+          "on": "folk-say:folk-adeeba67"
+        },
+        "once": false,
+        "names": {
+          "folk-adeeba67": "Villager"
+        },
+        "beats": [
+          {
+            "line": {
+              "who": "folk-adeeba67",
+              "say": "A new face! Good."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-adeeba67",
+              "say": "The road brings all sorts through here."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-adeeba67",
+              "say": "Nobody here sells anything. We trade over the fence."
+            }
+          },
+          {
+            "line": {
+              "who": "folk-adeeba67",
+              "say": "Good luck out there."
+            }
+          }
+        ]
+      }
+    ],
+    "quests": [
+      {
+        "id": "sq-harbour-beacon",
+        "name": "The harbour beacon",
+        "starts": "sq-harbour-beacon",
+        "steps": [
+          {
+            "log": "Fetch lamp oil from the inn",
+            "done": "sq-harbour-beacon-1"
+          },
+          {
+            "log": "Return to the Old Gwenna",
+            "done": "sq-harbour-beacon-back"
+          }
+        ]
+      },
+      {
+        "id": "free-ramba",
+        "name": "Free Ramba",
+        "steps": [
+          {
+            "log": "Free Ramba from the goblins in the drowned ruins",
+            "done": "freed-ramba"
+          }
+        ]
+      }
+    ],
+    "spots": [
+      {
+        "id": "folk-192d4de1-home",
+        "at": [
+          34.4,
+          -44.4
+        ],
+        "face": -90.012
+      },
+      {
+        "id": "folk-192d4de1-out",
+        "at": [
+          33.074,
+          -46.145
+        ],
+        "face": -113.247
+      },
+      {
+        "id": "folk-35c88723-home",
+        "at": [
+          38.7,
+          -44.4
+        ],
+        "face": -90.012
+      },
+      {
+        "id": "folk-35c88723-out",
+        "at": [
+          40.215,
+          -46.217
+        ],
+        "face": 2.673
+      },
+      {
+        "id": "folk-1bca9ccc-home",
+        "at": [
+          33.3,
+          -44.4
+        ],
+        "face": -90.012
+      },
+      {
+        "id": "folk-1bca9ccc-out",
+        "at": [
+          34.521,
+          -45.872
+        ],
+        "face": -40.473
+      },
+      {
+        "id": "folk-adeeba67-home",
+        "at": [
+          58.4,
+          -75.6
+        ],
+        "face": 90.012
+      },
+      {
+        "id": "folk-adeeba67-out",
+        "at": [
+          59.356,
+          -73.667
+        ],
+        "face": 109.002
+      }
+    ],
+    "lights": [
+      {
+        "who": "ramba",
+        "joins": "freed-ramba",
+        "leaves": "ramba-falls"
+      },
+      {
+        "who": "amara",
+        "joins": "freed-amara"
+      }
+    ],
+    "carry": "story",
+    "carryFrom": {
+      "items": [
+        "gear",
+        "bag"
+      ],
+      "campaign": "campaign",
+      "levels": {
+        "coast-road": "sk_gyuts0ynug-level-coast-road-0",
+        "lagoona": "sk_gyuts0ynug-level-lagoona-3"
+      }
+    },
+    "held": [
+      "freed-ramba"
+    ],
+    "ui": {
+      "ask": {},
+      "seed": 1751951414,
+      "guide": {
+        "register": 0,
+        "stop": "modern",
+        "dials": {
+          "type": "system",
+          "frame": "none",
+          "plate": "clear",
+          "surface": "overlay",
+          "layout": "fluid",
+          "motion": "ease",
+          "sound": "silent",
+          "cursor": "system",
+          "light": "unlit"
+        },
+        "font": "system",
+        "tokens": {
+          "accent": "#5fb0ff",
+          "accent2": "#e8b96a",
+          "ink": "#ffffff",
+          "bg": "#0b1220",
+          "panel": "#0c101a",
+          "line": "#2a3b58"
+        },
+        "border": null,
+        "pixel": 0,
+        "pace": "scan",
+        "sources": {
+          "register": "default",
+          "tokens": "default",
+          "dials": {
+            "type": "register",
+            "frame": "register",
+            "plate": "register",
+            "surface": "register",
+            "layout": "register",
+            "motion": "register",
+            "sound": "register",
+            "cursor": "register",
+            "light": "register"
+          },
+          "font": "register",
+          "border": "default",
+          "pixel": "default",
+          "pace": "default"
+        }
+      },
+      "motion": {
+        "snap": 3,
+        "punch": 10,
+        "roll": 13,
+        "shake": 11,
+        "pulse": 45,
+        "hold-fade": 58,
+        "slide": 9,
+        "sway": 117
+      },
+      "status": {
+        "guide": "proposed",
+        "motion": "proposed",
+        "parts": "proposed",
+        "layout": "proposed",
+        "wireframes": "proposed"
+      }
+    },
+    "items": {
+      "healing draught": {
+        "name": "Healing draught",
+        "icon": "potion",
+        "about": "Restores two hearts",
+        "kind": "consumable",
+        "use": [
+          {
+            "add": "hp",
+            "by": 8,
+            "max": 20
+          },
+          {
+            "say": "Healing draught: 2 hearts restored",
+            "as": "toast"
+          }
+        ]
+      }
+    }
+  },
+  "audio": {
+    "sfx": {
+      "sheet": {
+        "style": "mouth",
+        "slots": {
+          "step": "step-grass",
+          "jump": "jump",
+          "land": "land",
+          "dodge": "dodge",
+          "swing": "blade-swing",
+          "strike": "blade-hit"
+        },
+        "on": {
+          "door": "latch",
+          "alarm": "roar-lion"
+        },
+        "steps": {
+          "gain": 0.15
+        },
+        "mix": {
+          "space": "open"
+        },
+        "moves": {
+          "swing": {
+            "sword": {
+              "light": "blade-swing",
+              "heavy": "blunt-swing",
+              "finisher": "blunt-swing"
+            }
+          },
+          "hit": {
+            "sword": {
+              "light": "blade-hit",
+              "heavy": "blade-hit",
+              "finisher": "knockout-blow"
+            }
+          },
+          "block": "block",
+          "parry": "blade-clash",
+          "break": "wood-break",
+          "draw": "bow-draw",
+          "loose": "bow-shot",
+          "arrow": "arrow-target",
+          "felled": "down",
+          "cycle": "weapon-switch",
+          "foeSwing": "blade-swing",
+          "hurt": "flesh-impact"
+        },
+        "foes": {
+          "grunt": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "harrier": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "elite": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "boss": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-spear": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "skeleton": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-brawler": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "centaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-shield": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "minotaur": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "goblin-skulker": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "manticore": {
+            "attack": "roar-lion",
+            "hurt": "roar-lion-short"
+          },
+          "goblin-slinger": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "orc-stomper": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          },
+          "captain": {
+            "attack": "attack-shout",
+            "hurt": "hurt-grunt",
+            "down": "hurt-heavy"
+          }
+        }
+      }
+    },
+    "soundtrack": {
+      "score": {
+        "mood": "plains",
+        "game": 2004680074
+      }
+    },
+    "combat": {
+      "score": {
+        "mood": "battle",
+        "game": 2004680074
+      }
+    }
+  },
+  "fxStyle": {
+    "register": "anime",
+    "look": "isekai",
+    "flavor": "action",
+    "fidelity": "era",
+    "trail": 0,
+    "trailColor": [
+      0.784,
+      0.227,
+      0.22
+    ]
+  },
+  "figureGrade": "play",
+  "game": {
+    "levelRef": "sk_gyuts0ynug-level-lagoona-0",
+    "mechanics": [
+      {
+        "kind": "fail-on-death",
+        "startHp": 20,
+        "hits": 2,
+        "bar": true
+      },
+      {
+        "kind": "reach-exit",
+        "exit": "gate-e",
+        "at": [
+          118.5,
+          -60,
+          0.179
+        ],
+        "radius": 2.5,
+        "holds": {
+          "who": "foe-*",
+          "count": 4
+        }
+      },
+      {
+        "kind": "reach-exit",
+        "exit": "back",
+        "at": [
+          9.6,
+          -60,
+          0.033
+        ],
+        "radius": 1.2,
+        "holds": {
+          "who": "foe-*",
+          "count": 4
+        }
+      },
+      {
+        "kind": "bag",
+        "slice": "bag"
+      },
+      {
+        "kind": "pins",
+        "slice": "pins"
+      }
+    ],
+    "fall": {
+      "mode": "respawn"
+    },
+    "arrive": [
+      "sk_gyuts0ynug-level-lagoona-1"
+    ],
+    "title": "Fable of Artesia",
+    "name": "Lagoona"
+  },
+  "mapUi": {
+    "theme": {
+      "from": {
+        "name": "Fable of Artesia's look",
+        "from": "storybook"
+      },
+      "overlay": "none",
+      "tokens": {
+        "ink": "#122229",
+        "panel": "#fff9f3",
+        "line": "#a8c2d0",
+        "accent": "#c83a38",
+        "accent2": "#786000"
+      }
+    },
+    "pins": "lagoona"
+  },
+  "castLight": false
+}
