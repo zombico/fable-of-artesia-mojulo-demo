@@ -4641,6 +4641,7 @@
     "fall": {
       "mode": "respawn"
     },
+    "complete": false,
     "wins": [
       {
         "type": "grant",

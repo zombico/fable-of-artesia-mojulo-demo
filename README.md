@@ -17,14 +17,15 @@ on the horizon.
 - Under the reef, a short cave: goblins in its hall, a healing draught in a niche, and the storm drake in its lair.
   Its name is called as she comes in, its health runs along the foot of the screen in three phases, and each blow it
   lands takes a whole heart: drink the draught (X) mid-fight. Bring it down to free the storm shard.
-- After the dragon, a short ending, then the end card and the credits.
+- One journey: walking out of one place loads the next, with no "level complete" between them. The game is complete
+  only after the dragon: a short ending, then the end card and the credits.
 
 It opens on a start screen (press any key, then start, levels, options, credits) before any level loads.
 
 Plays on desktop with a keyboard and mouse or a gamepad; the controls are shown in the game.
 
 <sub>Made with [mojulo](https://github.com/zombico/mojulo): 3.2.0 and the unreleased work after it (the
-`1203-artesia-v3` branch, 1fc1e5976).</sub>
+`1203-artesia-v3` branch, 45361dec8).</sub>
 
 ---
 
