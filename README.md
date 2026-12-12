@@ -66,3 +66,9 @@ same game, byte-for-byte where it matters.
 - `recipe/` — 6 files, 514 KB
 - `levels/` — 5 files, 80 MB
 - `game.html` — 451 KB
+
+### Rebuilding the illustrated menus
+
+The checked-in game runs as a static site. The transparent title, scenery and per-level illustrations are packaged in `assets/ui/`. The mappings in `recipe/ui.json` use paths relative to the exported page. Mana draws the text, controls and progress.
+
+To repaint the current export, run `node build-ui.mjs ../mojulo` from this folder with Mojulo's `1212-astra-recos-mana-ui` branch. The script reads the resolved contracts and media paths from the current `game.html`, checks the flow and rewrites only that page. After a fresh game export, keep the illustration folder and run the script again.
