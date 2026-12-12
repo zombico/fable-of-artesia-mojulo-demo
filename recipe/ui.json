@@ -2,11 +2,11 @@
   "direction": {
     "style": "adventure",
     "focus": [
-      0.72,
-      0.52
+      0.75,
+      0.2
     ]
   },
-  "background": "assets/ui/coast.webp",
+  "background": "assets/ui/artesia.webp",
   "titleArt": {
     "locales": {
       "en": "assets/ui/title.webp"

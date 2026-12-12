@@ -14,14 +14,21 @@ const c = config(readFileSync('game.html', 'utf8'));
 const { direction, background, titleArt, art } = JSON.parse(readFileSync('recipe/ui.json'));
 for (const path of [background, ...Object.values(titleArt.locales), ...Object.values(art).map(a => a.image)]) accessSync(path);
 const game = structuredClone(c.manifest);
-game.front.stage = { composition: 'hero-pose', ...game.front.stage, direction };
+game.front.stage = { composition: 'hero-pose', direction };
 const html = emitPlayShell(game, c.levels, {
   stingers: { ...c.stingers, menu: c.screens },
-  frontStage: { plates: c.stage?.plates || [], warm: c.stage?.warm, background, titleArt },
+  frontStage: { plates: [], warm: c.stage?.warm, background, titleArt },
   uiArt: art
 });
 const next = config(html);
+assert.deepEqual(next.stage.plates, []);
 for (const key of ['levels', 'links', 'flow', 'screens', 'stingers', 'wire']) assert.deepEqual(next[key], c[key], key);
 assert.deepEqual(next.manifest.store, c.manifest.store);
 assert.ok(html.includes('assets/ui/title.webp') && html.includes('mana-scenery'));
-writeFileSync('game.html', html.replace(/^ +$/gm, ''));
+// The portrait's eyes sit high in the frame. Place the title over the cape on narrow screens.
+const portrait = `@media (max-aspect-ratio: 4/5) {
+  #stage .st-ground.pic {background-image:linear-gradient(180deg, transparent 39%, var(--bg) 98%),var(--st-pic)}
+  #stage .st-title {top:42%}
+  body:is([data-screen=title],[data-screen=attract]) #mana .mana-screen>.mana-stack {top:61%;max-height:33%}
+}`;
+writeFileSync('game.html', html.replace('</style>', portrait + '</style>').replace(/^ +$/gm, ''));
