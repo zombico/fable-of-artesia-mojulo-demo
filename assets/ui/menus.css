@@ -1,0 +1,12 @@
+#mana {
+  --crest:url(assets/ui/crest.webp);
+  --face:Georgia,"Times New Roman",serif;--heading:700 clamp(28px,5.6cqh,68px)/1.06 Georgia,serif;
+  --case:none;--spacing:.01em;--shadow:0 1px 4px #fff5d6;
+  --ink-ui:#202942;--signal:#a12838;--trim:#b28b48;--selected:#641627;
+  --paper:linear-gradient(120deg,#fff9e9fa,#f6e6c5fa);--frame:3px double var(--trim);
+  --edge:inset 0 0 18px #b3833538,0 6px 20px #48342238;--curve:5px;
+  --wash:linear-gradient(95deg,#f3cd8d,#fff4d7);
+  --rule:linear-gradient(90deg,#ad7737,transparent) center/100% 2px no-repeat;
+  --meter:linear-gradient(90deg,#7b122c,#e24640,#f9b85a);
+}
+#mana .mana-screen[data-illustrated=screen] .mana-scenery::after {background:linear-gradient(135deg,#fff7e6eb,#fff0cd52)}

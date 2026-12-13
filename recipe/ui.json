@@ -1,0 +1,113 @@
+{
+  "direction": {
+    "style": "adventure",
+    "focus": [
+      0.75,
+      0.2
+    ]
+  },
+  "background": "assets/ui/artesia.webp",
+  "titleArt": {
+    "locales": {
+      "en": "assets/ui/title.webp"
+    },
+    "effect": "sheen",
+    "entrance": "fade"
+  },
+  "art": {
+    "screen.levels": {
+      "image": "assets/ui/coast.webp"
+    },
+    "screen.options": {
+      "image": "assets/ui/region-0.webp"
+    },
+    "screen.end": {
+      "image": "assets/ui/coast.webp"
+    },
+    "screen.result": {
+      "image": "assets/ui/meadow.webp"
+    },
+    "screen.credits": {
+      "image": "assets/ui/coast.webp"
+    },
+    "loading.sk_gyuts0ynug-level-coast-road-0": {
+      "image": "assets/ui/meadow.webp",
+      "focus": [
+        0.86,
+        0.4
+      ]
+    },
+    "loading.sk_gyuts0ynug-level-lagoona-0": {
+      "image": "assets/ui/region-0.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "loading.sk_gyuts0ynug-level-lagoona-1": {
+      "image": "assets/ui/region-1.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "loading.sk_gyuts0ynug-level-lagoona-2": {
+      "image": "assets/ui/region-2.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "loading.sk_gyuts0ynug-level-lagoona-3": {
+      "image": "assets/ui/region-3.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "preview.sk_gyuts0ynug-level-coast-road-0": {
+      "image": "assets/ui/meadow.webp",
+      "focus": [
+        0.86,
+        0.4
+      ]
+    },
+    "preview.sk_gyuts0ynug-level-lagoona-0": {
+      "image": "assets/ui/region-0.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "preview.sk_gyuts0ynug-level-lagoona-1": {
+      "image": "assets/ui/region-1.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "preview.sk_gyuts0ynug-level-lagoona-2": {
+      "image": "assets/ui/region-2.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    },
+    "preview.sk_gyuts0ynug-level-lagoona-3": {
+      "image": "assets/ui/region-3.webp",
+      "focus": [
+        0.5,
+        0.4
+      ]
+    }
+  },
+  "words": {
+    "levels": "Travel journal",
+    "options": "Settings",
+    "about.sk_gyuts0ynug-level-coast-road-0": "Beyond the meadow, the road winds back to Ceres.",
+    "about.sk_gyuts0ynug-level-lagoona-0": "Follow the waterfront through the village of Lagoona.",
+    "about.sk_gyuts0ynug-level-lagoona-1": "The old road disappears beneath the tide.",
+    "about.sk_gyuts0ynug-level-lagoona-2": "Cross the reef beneath the gathering storm.",
+    "about.sk_gyuts0ynug-level-lagoona-3": "A bound dragon waits in the dark beyond the stone halls."
+  }
+}

@@ -1,0 +1,19 @@
+/* The overland hearts, stamina and map use the same brass and garnet as the journal. */
+body .mana-root .mana-hud .mana-region[data-at=top-left]:has(.mana-pips) {
+  background:linear-gradient(100deg,#171d37d9,#2625439c);
+  color:#fff2ce;border-left:3px solid #ffd37a;border-radius:4px;
+  padding:.28em .6em;box-shadow:0 2px 8px #17243245;
+}
+body .mana-root .mana-hud .mana-pips[data-shape=heart] .mana-glyphs {
+  color:#ff5454;letter-spacing:.12em;text-shadow:0 1px 1px #570a1a;
+  -webkit-text-stroke:.6px #ffda84;
+}
+body .mana-root .mana-hud .mana-bar[data-variant=stamina] .mana-track i {background:linear-gradient(90deg,#26ad87,#cef285)}
+body .mana-root .mana-hud .mana-map[data-size=corner],
+body .mana-root .mana-screen[data-key=map] .mana-map {
+  border:3px double #ffdb87;border-radius:6px;box-shadow:0 0 0 2px #402d26,0 4px 14px #12192c70;
+}
+body .mana-root .mana-screen[data-key=map] .mana-title {
+  font-family:Georgia,serif;letter-spacing:.04em;color:#282441;
+  background:linear-gradient(90deg,#fff5db,#efd3a8);border-bottom:2px solid #b68d45;padding:.2em .6em;
+}
